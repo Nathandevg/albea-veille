@@ -1,5 +1,5 @@
 {
-  "date_fr": "Wednesday 02 December 2026",
+  "date_fr": "Thursday 03 December 2026",
   "compte_articles": 250,
   "compte_forts": 0,
   "compte_moyens": 250,
@@ -12,59 +12,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Dans l’enfer carcéral israélien : « Les gardiens veulent briser votre âme »",
-          "analyse": "Le pouvoir israélien assume une politique de déshumanisation des détenus palestiniens depuis le 7-Octobre. Victimes de tortures répétées, certains d’entre eux témoignent des violences physiques, psychologiques ou sexuelles qu’ils ont subies.",
+          "titre": "Guerre en Ukraine : en semant la terreur dans le quartier des ambassades à Kiev,",
+          "analyse": "Une frappe russe a embrasé le quartier de l’Opéra, mercredi après-midi, endommageant l’ambassade d’Allemagne, la troisième représentation diplomatique européenne touchée en quinze jours. Poutine cherche à décourager le soutien à l’Ukraine, alors que le débat monte en Europe sur son coût.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/01/dans-l-enfer-carceral-israelien-les-gardiens-veulent-briser-votre-ame_6817277_3210.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/guerre-en-ukraine-en-semant-la-terreur-dans-le-quartier-des-ambassades-a-kiev-moscou-provoque-les-allies-de-zelensky_6817812_3210.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Manifestations du 1ᵉʳ décembre : entre épuisement et espoir de rebond, des cortè",
-          "analyse": "Mardi 1ᵉʳ décembre, la mobilisation à l’appel de l’intersyndicale de la fonction publique, rejointe par les salariés du privé, a rassemblé 48 000 personnes, selon le ministère de l’intérieur, plus de 100 000, selon la CGT. La participation s’effondre depuis le pic du 5 novembre, lorsque de 575 000 à",
+          "titre": "Comment les futurs data centers en France risquent d’accaparer l’eau et l’électr",
+          "analyse": "« Black-out : la face cachée des data centers » (1/5). « Le Monde », en collaboration avec l’ONG Data for Good et le consortium Investigate Europe, a évalué l’empreinte potentielle sur l’environnement de l’ensemble des centres de données connus et surtout en projet. Les projections de cette enquête ",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/01/mobilisations-sociales-entre-epuisement-et-espoir-de-rebond-des-corteges-gagnes-par-l-essoufflement_6817282_823448.html",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/comment-les-futurs-data-centers-en-france-risquent-d-accaparer-l-eau-et-l-electricite_6817826_4355771.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Warren Buffett, le grand oracle de la finance, est mort",
-          "analyse": "L’homme d’affaires, investisseur de génie, grand donateur à des œuvres philanthropiques, dont le parcours reflète l’évolution du capitalisme américain depuis plus d’un demi-siècle, s’est éteint, mardi, à l’âge de 96 ans.",
+          "titre": "Présidentielle 2027 : attaquées par les candidats, les régions répliquent",
+          "analyse": "Marine Le Pen, Jean-Luc Mélenchon ou encore David Lisnard imaginent un redécoupage territorial qui mettrait fin à l’échelon régional. Les élus de l’association Régions de France publient un Livre blanc, jeudi 3 décembre, à l’occasion de leur 22ᵉ congrès, qui s’ouvre à Dijon.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/02/warren-buffett-le-grand-oracle-de-la-finance-est-mort_6817310_3382.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-attaquees-par-les-candidats-les-regions-repliquent_6817808_823448.html",
           "niveau": "moyen"
         },
         {
-          "titre": "L’Observatoire des inégalités met en cause la responsabilité des politiques publ",
-          "analyse": "Dans son rapport bisannuel qu’il publie mardi 2 décembre, l’organisme indépendant évoque plusieurs causes à l’augmentation de la part de population qui vit sous le seuil de pauvreté, dont la démographie, mais aussi la faible revalorisation des aides sociales, voire leur diminution.",
+          "titre": "Aux Etats-Unis, la Cour suprême se penche sur l’actuelle interdiction des fusils",
+          "analyse": "Des groupes de défense des armes à feu, soutenus par la Maison Blanche, demandent dans un comté de l’Illinois et dans le Connecticut l’annulation des mesures empêchant d’acheter ou de posséder ces fusils semi-automatiques très répandus dans le pays. A terme, une douzaine d’Etats pourrait être concer",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/01/l-observatoire-des-inegalites-met-en-cause-la-responsabilite-des-politiques-publiques-dans-la-hausse-de-la-pauvrete-en-france_6817259_3224.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/etats-unis-la-cour-supreme-se-penche-sur-l-interdiction-des-fusils-ar-15-des-armes-d-assaut-utilisees-dans-plusieurs-tueries-de-masse_6817819_3210.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Présidentielle 2027 : dans leur accord avec LFI, Les Ecologistes décrochent des ",
-          "analyse": "L’« accord de coalition », présenté lundi 30 novembre, promet certes de maintenir l’aide à l’Ukraine et met de côté « la désobéissance » aux traités européens, mais prévoit bien une sortie de la France de l’alliance militaire.",
+          "titre": "« Ça risque d’être la plus grande épidémie d’Ebola jamais observée » : des modél",
+          "analyse": "L’épidémie qui fait rage actuellement en République démocratique du Congo menace onze pays de la région, et notamment les plus fragiles (Soudan du Sud, Burundi, République centrafricaine), d’après des modélisations publiées dans « Nature Health ».",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-dans-leur-accord-avec-lfi-les-verts-decrochent-des-concessions-sur-l-europe-mais-ont-du-accepter-une-sortie-de-l-otan_6817267_823448.html",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/03/ca-risque-d-etre-la-plus-grande-epidemie-d-ebola-jamais-observee-des-modelisations-alertent-sur-une-contagion-regionale-en-afrique_6817824_3244.html",
           "niveau": "moyen"
         },
         {
-          "titre": "EN DIRECT, guerre en Ukraine : l’OTAN est « plus puissante » que la Russie, affi",
-          "analyse": "« Nous sommes plus puissants que vous, vous ne pouvez rien contre notre unité, et vous ne pouvez pas vaincre nos forces armées », a assuré le secrétaire général de l’Alliance atlantique lors d’une conférence de presse à Bruxelles, mardi.",
+          "titre": "A Suzhou, l’essor des « One Person Company », ou autoentrepreneurs appuyés par l",
+          "analyse": "De plus en plus de municipalités chinoises misent sur l’IA générative et l’autoentrepreneuriat pour éloigner une jeunesse diplômée du spectre du chômage. Comme à Suzhou, qui finance le bureau, le lit et les « tokens » de ceux optant pour ce statut précaire.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-otan-est-plus-puissante-que-la-russie-affirme-mark-rutte-dans-un-message-adresse-directement-au-kremlin_6816226_3210.html",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Michael Caine, acteur britannique doublement oscarisé, est mort, à l’âge de 93 a",
-          "analyse": "Plébiscité par les plus jeunes pour son rôle de majordome ironique dans la trilogie « The Dark Knight » (2005-2012) de Christopher Nolan, l’acteur britannique à la longue et prolifique carrière fut un pilier du cinéma hollywoodien. Figure des « swinging sixties », il tourna avec les plus grands, de ",
+          "titre": "Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’e",
+          "analyse": "Après l’audition du patron de Nvidia, c’était au tour de Tim Teter, directeur juridique de la société, d’être entendu, mercredi, par les élus du Congrès américain. Les révélations issues de cet échange mettent dans l’embarras Jensen Huang, toujours plus embourbé dans ce scandale.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/01/michael-caine-acteur-britannique-doublement-oscarise-est-mort-a-l-age-de-93-ans_6817264_3382.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Sébastien Lecornu prêt à recourir au 49.3 pour faire passer les budgets de l’Eta",
-          "analyse": "Le premier ministre répète vouloir un budget « dans les temps, avant Noël », conforme à l’objectif que s’est fixé le gouvernement de ramener le déficit public à 5 % en 2027, malgré un contexte économique dégradé.",
+          "titre": "En Espagne, Pedro Sanchez rattrapé par une enquête visant le PSOE",
+          "analyse": "Dans un rapport rendu public mercredi, la garde civile espagnole pointe le rôle du premier ministre sortant dans une présumée officine interférant dans les dossiers judiciaires concernant ses proches. Le chef du gouvernement, battu lors des législatives de dimanche, a dénoncé des mises en cause « ab",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/02/sebastien-lecornu-pret-a-recourir-au-49-3-pour-faire-passer-les-budgets-de-l-etat-et-de-la-securite-sociale_6817375_823448.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/en-espagne-pedro-sanchez-rattrape-par-une-enquete-visant-le-parti-socialiste_6817672_3210.html",
           "niveau": "moyen"
         }
       ]
@@ -75,59 +75,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "China’s communists have too much faith in the stock market",
-          "analyse": "They see share prices as a test of their “performance legitimacy”",
-          "source": "Finance & economics",
-          "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+          "titre": "Leopold Aschenbrenner’s letter is wacky—and important",
+          "analyse": "It encapsulates the diverging views of Silicon Valley and Wall Street",
+          "source": "Business",
+          "url": "https://www.economist.com/business/2026/12/02/leopold-aschenbrenners-letter-is-wacky-and-important",
           "niveau": "moyen"
         },
         {
-          "titre": "Youngsters are AI-proofing their future careers",
-          "analyse": "Even before the technology disrupts the jobs market, they are changing what they learn",
-          "source": "Finance & economics",
-          "url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+          "titre": "Not all America’s new chip curbs on China are well-advised",
+          "analyse": "The MATCH Act will harm companies such as ASML—and achieve little",
+          "source": "Business",
+          "url": "https://www.economist.com/business/2026/12/02/not-all-americas-new-chip-curbs-on-china-are-well-advised",
           "niveau": "moyen"
         },
         {
-          "titre": "My husband covers his dad’s housing costs while his sister lives there rent-free",
-          "analyse": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+          "titre": "I have a $700,000 investment account. My adviser wants me to sell my mutual fund",
+          "analyse": "“I’ve read that this strategy is not always as successful as it sounds.”",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire",
-          "analyse": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
+          "titre": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do",
+          "analyse": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas fl",
-          "analyse": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+          "titre": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+          "analyse": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "Treasury yields and oil prices are surging: Why this time it could actually sign",
-          "analyse": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
+          "titre": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+          "analyse": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "I used air miles to purchase flights for my partner and me. He insists that’s fr",
-          "analyse": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+          "titre": "What Warren Buffett can teach families about estate planning",
+          "analyse": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. ",
-          "analyse": "“She had unmonitored access to their entire estate but denied taking anything.”",
+          "titre": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+          "analyse": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
           "niveau": "moyen"
         }
       ]
@@ -138,10 +138,24 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Piero Cipollone: Interview with The Banker",
+          "titre": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
           "analyse": "",
           "source": "ECB - European Central Bank",
-          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "ECB publishes new digital euro progress report",
+          "analyse": "",
+          "source": "ECB - European Central Bank",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+          "analyse": "",
+          "source": "ECB - European Central Bank",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
           "niveau": "moyen"
         }
       ]
@@ -152,59 +166,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "La SCPI Atream Atwin lancera sa phase sponsor avec une décote de 5 %",
-          "analyse": "La SCPI Atream Atwin ouvrira sa phase sponsor le 3 décembre 2026 avec une décote de 5 %. Découvrez ses modalités et sa stratégie immobilière.",
+          "titre": "Sogenial Immobilier revalorise les prix de part de deux fonds",
+          "analyse": "Sogenial Immobilier revalorise les prix de part de la SCPI Cœur d’Europe (+2,70 %) et du GFI CœurForest (+2,75 %) au 1er décembre 2026.",
           "source": "MeilleureSCPI.com",
-          "url": "https://www.meilleurescpi.com/actualites/la-scpi-atream-atwin-lancera-sa-phase-sponsor-avec-une-decote-de-5/",
+          "url": "https://www.meilleurescpi.com/actualites/sogenial-immobilier-hausse-des-prix-de-part-de-coeur-d-europe-et-coeurforest/",
           "niveau": "moyen"
         },
         {
-          "titre": "SCPI Alta Convictions : une 3e hausse porte le prix de part à 312 €",
-          "analyse": "La SCPI Alta Convictions revalorise son prix de part au 1er décembre 2026. Découvrez les éléments qui accompagnent cette troisième hausse.",
+          "titre": "SCPI Épargne Pierre Sophia : le prix de part passe de 22 à 22,50 €",
+          "analyse": "La SCPI Épargne Pierre Sophia revalorise son prix de part à 22,50 € au 1er décembre 2026. Découvrez les nouvelles conditions de souscription.",
           "source": "MeilleureSCPI.com",
-          "url": "https://www.meilleurescpi.com/actualites/scpi-alta-convictions-pourquoi-une-nouvelle-hausse-du-prix-de-part/",
+          "url": "https://www.meilleurescpi.com/actualites/scpi-epargne-pierre-sophia-le-prix-de-part-passe-de-22-a-22-50-eur/",
           "niveau": "moyen"
         },
         {
-          "titre": "La SCPI Comète acquiert un actif « light industrial » à Montréal",
-          "analyse": "La SCPI Comète investit dans des locaux d’activités à Montréal, occupés à 100 %, avec une visibilité locative de 10,2 ans.",
+          "titre": "La SCPI MomenTime revalorise son prix de part de 1 %",
+          "analyse": "La SCPI MomenTime revalorise son prix de part de 1 % à 202 € au 1er décembre 2026, avec une décote de 2,3 % sur sa valeur de reconstitution.",
           "source": "MeilleureSCPI.com",
-          "url": "https://www.meilleurescpi.com/actualites/la-scpi-comete-acquiert-un-actif-light-industrial-a-montreal/",
+          "url": "https://www.meilleurescpi.com/actualites/la-scpi-momentime-revalorise-son-prix-de-part-de-1/",
           "niveau": "moyen"
         },
         {
-          "titre": "Présidentielle 2027 : l’ASPIM veut faire de l’immobilier « un projet collectif »",
-          "analyse": "3 priorités, 6 propositions : l&#8217;ASPIM met sur la table des solutions pour mieux mobiliser l&#8217;épargne vers « les besoins immobiliers essentiels». Parmi les pistes évoquées, plus d’immobilier dans l’épargne retraite. Des fonds immobiliers aux missions plus larges. Et l’ancrage des capitaux ",
+          "titre": "SCPI : cinq hausses de prix de part au 1er décembre",
+          "analyse": "Elialys, Cœur d’Europe, Épargne Pierre Sophia, Alta Convictions et MomenTime ont revalorisé leurs parts au 1er décembre. Des hausses comprises entre +1% et +4,90%. Qui laissent toutes subsister une décote. Mais ne reposent pas toutes sur la progression des expertises. Etat des lieux. Un mois après C",
           "source": "Pierrepapier.fr",
-          "url": "https://pierrepapier.fr/marche-gestion-actifs/presidentielle-2027-aspim-veut-faire-de-immobilier-un-projet-collectif/",
+          "url": "https://pierrepapier.fr/scpi/scpi-cinq-hausses-de-prix-de-part-au-1er-decembre/",
           "niveau": "moyen"
         },
         {
-          "titre": "Elialys revalorise son prix de part de 4,9 % grâce à son patrimoine ibérique",
-          "analyse": "Advenis REIM porte le prix de souscription de la SCPI Elialys de 204 € à 214 € à compter du 1er décembre 2026, soit une hausse de 4,9 %. Cette revalorisation traduit la progression de la valeur du patrimoine constitué depuis 2019 en Espagne et au Portugal. Un prix ajusté à la valeur de reconstitutio",
-          "source": "Pierrepapier.fr",
-          "url": "https://pierrepapier.fr/communique/elialys-revalorise-son-prix-de-part-de-49-grace-a-son-patrimoine-iberique/",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Alta Convictions relève son prix de part à 312 euros et ouvre son portefeuille a",
-          "analyse": "Altarea Investment Managers relève le prix de souscription de la SCPI Alta Convictions de 308 € à 312 € à compter du 1er décembre 2026. Il s’agit de la troisième hausse depuis le lancement du fonds en octobre 2023, soit 4 % de progression cumulée en trois ans. Une décote maintenue face à la valeur [",
-          "source": "Pierrepapier.fr",
-          "url": "https://pierrepapier.fr/communique/alta-convictions-releve-son-prix-de-part-a-312-euros-et-ouvre-son-portefeuille-au-bureau/",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Agent immobilier : Pourquoi vous n’avez rien à gagner à flatter les vendeurs",
-          "analyse": "Pour décrocher un mandat, certains agents immobiliers n’hésitent pas à surestimer un bien pour flatter les vendeurs. Pourtant, ils n’ont rien à y gagner. On vous explique pourquoi.\nCet article Agent immobilier : Pourquoi vous n’avez rien à gagner à flatter les vendeurs est apparu en premier sur MySw",
+          "titre": "Immobilier : Pas de sursis pour les propriétaires de passoires thermiques",
+          "analyse": "Jusqu’à 700 000 logements auraient pu être maintenus ou remis sur le marché locatif d’ici à 2028, selon le gouvernement. Mais députés et sénateurs ont échoué cette nuit à s’entendre sur la loi logement. Charles Marinakis, président de Century 21, ne cache pas sa colère.\nCet article Immobilier : Pas ",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/01/agent-immobilier-pourquoi-surestimer-un-bien-coute-cher/",
+          "url": "https://www.mysweetimmo.com/2026/12/03/loi-logement-echec-passoires-thermiques/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier en 2027 : Pourquoi BPCE prévoit près de 100 000 ventes de moins dans ",
-          "analyse": "Et si la baisse des prix ne suffisait pas à relancer les ventes ? Avec les taux anticipés par BPCE L’Observatoire pour 2027, un ménage disposant de 1 200 euros par mois pour rembourser son crédit sur 25 ans pourrait perdre près de 17 000 euros de capacité d’emprunt.\nCet article Immobilier en 2027 : ",
+          "titre": "Frais d’agence immobilière : Qui paie et combien lors d’une vente ?",
+          "analyse": "Sur un achat à 300 000 €, mettre les frais d’agence à la charge de l’acheteur plutôt que du vendeur peut lui faire économiser près de 950 € de frais de notaire. Qui paie, combien, et que peut-on négocier ? Nos simulations.\nCet article Frais d&rsquo;agence immobilière : Qui paie et combien lors d&rsq",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/01/immobilier-2027-100000-ventes-de-moins/",
+          "url": "https://www.mysweetimmo.com/2026/12/03/frais-agence-immobiliere-vente/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Crédit immobilier : Avec des taux à plus de 4 %, les banques réclament aussi dav",
+          "analyse": "Décrocher un crédit immobilier à moins de 4 % reste possible. Mais encore faut-il convaincre son banquier… Vousfinancer alerte sur un durcissement des exigences en matière d’apport personnel, qui pourrait particulièrement pénaliser les primo-accédants.\nCet article Crédit immobilier : Avec des taux à",
+          "source": "MySweetImmo",
+          "url": "https://www.mysweetimmo.com/2026/12/03/credit-immobilier-la-hausse-des-taux-ralentit-en-decembre/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "RENT 2026 : « Une IA sans data, c’est comme une voiture sans essence », Steve Ma",
+          "analyse": "Deux utilisateurs sur trois ont le réflexe portail, selon une étude de SeLoger. Au micro d'Ariane Artinian pour Mon Podcast Immo, Steve Mayenobe, responsable produit SEO et GEO, donne trois conseils aux agents pour être vus des IA.\nCet article RENT 2026 : « Une IA sans data, c&rsquo;est comme une vo",
+          "source": "MySweetImmo",
+          "url": "https://www.mysweetimmo.com/2026/12/03/geo-immobilier-annonces-visibles-ia-seloger/",
           "niveau": "moyen"
         }
       ]
@@ -215,59 +229,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Cancer: le Viagra pourrait-il freiner les métastases? Ce que révèle une étude pr",
-          "analyse": "Une étude israélienne publiée dans la revue Cancer Research suggère que le Viagra pourrait limiter la formation de métastases. Des résultats prometteurs, encore préliminaires, qui ouvrent la voie à de nouvelles pistes thérapeutiques contre le cancer.",
+          "titre": "Prix du fioul commandé plus cher que prévu: pouvez-vous contester?",
+          "analyse": "J&#039;ai commandé du fioul par téléphone à un tarif annoncé par le vendeur. Mais au moment de la livraison, le prix facturé était plus élevé. Puis-je contester? Quels sont les recours possibles et les démarches à effectuer pour obtenir un remboursement?",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/sante-bien-etre/medecine/cancer-le-viagra-pourrait-il-freiner-les-metastases-ce-que-revele-une-etude-prometteuse-143648",
+          "url": "https://www.notretemps.com/droit-argent/droit-du-consommateur/le-fioul-que-jai-commande-est-plus-cher-que-prevu-que-puis-je-faire-140827",
           "niveau": "moyen"
         },
         {
-          "titre": "Les aliments fétiches pour soutenir son immunité naturellement en automne-hiver",
-          "analyse": "Le retour en force des virus hivernaux met au défi les organismes. Remplir son assiette en nutriments utiles est un des remparts naturels pour parer leurs assauts. Zoom sur les aliments coups de pouce pour l&#039;immunité avec une diététicienne-nutritionniste.",
+          "titre": "Accusé de viols, l'ex-instituteur d'une école catholique bordelaise face à ses v",
+          "analyse": "L&#039;ex-instituteur d&#039;une école catholique bordelaise jugé pour viols et agressions sexuelles sur des élèves, durant des séjours scolaires ou lors d&#039;un \"jeu du goût\" en classe, sera confronté jeudi à une...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/sante-bien-etre/nutrition/les-aliments-fetiches-pour-soutenir-son-immunite-naturellement-en-automne-hiver-140490",
+          "url": "https://www.notretemps.com/depeches/accuse-de-viols-l-ex-instituteur-d-une-ecole-catholique-bordelaise-face-a-ses-victimes-144283",
           "niveau": "moyen"
         },
         {
-          "titre": "Mini fléchés gratuits - 2 décembre 2026 Grille n°3797",
-          "analyse": "Remplissez la grille de mini fléchés ci-dessous. Il vous suffit de cliquer sur une case pour pouvoir y entrer la lettre de votre choix. Grille n°3797  du 2 décembre 2026.",
+          "titre": "Lois casseurs-payeurs et légitime défense : la France épinglée",
+          "analyse": "Le Conseil de l&#039;Europe a mis en garde jeudi la France à propos de deux textes législatifs à l&#039;origine de polémiques, sur le principe \"casseurs-payeurs\" et la présomption de légitime défense des forces...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/mini-fleches/mini-fleches-gratuits-2-decembre-2026-grille-3797",
+          "url": "https://www.notretemps.com/depeches/lois-casseurs-payeurs-et-legitime-defense-la-france-epinglee-144282",
           "niveau": "moyen"
         },
         {
-          "titre": "Mini fléchés gratuits - 2 décembre 2026 Grille n°3796",
-          "analyse": "Remplissez la grille de mini fléchés ci-dessous. Il vous suffit de cliquer sur une case pour pouvoir y entrer la lettre de votre choix. Grille n°3796  du 2 décembre 2026.",
+          "titre": "Cake aux poires fondantes: la recette de Roxane, jury du Meilleur pâtissier",
+          "analyse": "Une recette simple et gourmande à tester sans attendre!",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/mini-fleches/mini-fleches-gratuits-2-decembre-2026-grille-3796",
+          "url": "https://www.notretemps.com/vie-pratique/cuisine/cake-aux-poires-fondantes-la-recette-de-roxane-jury-du-meilleur-patissier-144145",
           "niveau": "moyen"
         },
         {
-          "titre": "Mots fléchés gratuits - Force 4 - 2 décembre 2026 Grille n°4142",
-          "analyse": "Remplissez la grille de mots fléchés Force 4 ci-dessous. Il vous suffit de cliquer sur une case pour pouvoir y entrer la lettre de votre choix. Grille n°4142  du 2 décembre 2026",
+          "titre": "Ces 4 familles de médicaments courants peuvent nuire à votre santé",
+          "analyse": "Une étude américaine dévoile les effets néfastes à long terme de certains médicaments couramment pris par les seniors. Quels sont ces traitements?",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/mots-fleches/force-4/mots-fleches-gratuits-force-4-2-decembre-2026-grille-4142",
+          "url": "https://www.notretemps.com/sante-bien-etre/prevention/ces-4-familles-de-medicaments-courants-peuvent-nuire-a-la-sante-des-seniors-144116",
           "niveau": "moyen"
         },
         {
-          "titre": "Mots fléchés gratuits - Force 3 - 2 décembre 2026 Grille n°4141",
-          "analyse": "Remplissez la grille de mots fléchés Force 3 ci-dessous. Il vous suffit de cliquer sur une case pour pouvoir y entrer la lettre de votre choix. Grille n°4141  du 2 décembre 2026",
+          "titre": "Mini fléchés gratuits - 3 décembre 2026 Grille n°3799",
+          "analyse": "Remplissez la grille de mini fléchés ci-dessous. Il vous suffit de cliquer sur une case pour pouvoir y entrer la lettre de votre choix. Grille n°3799  du 3 décembre 2026.",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/mots-fleches/force-3/mots-fleches-gratuits-force-3-2-decembre-2026-grille-4141",
+          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/mini-fleches/mini-fleches-gratuits-3-decembre-2026-grille-3799",
           "niveau": "moyen"
         },
         {
-          "titre": "Mots fléchés gratuits - Force 2 - 2 décembre 2026 Grille n°4142",
-          "analyse": "Remplissez la grille de mots fléchés Force 2 ci-dessous. Il vous suffit de cliquer sur une case pour pouvoir y entrer la lettre de votre choix. Grille n°4142  du 2 décembre 2026",
+          "titre": "Mini fléchés gratuits - 3 décembre 2026 Grille n°3798",
+          "analyse": "Remplissez la grille de mini fléchés ci-dessous. Il vous suffit de cliquer sur une case pour pouvoir y entrer la lettre de votre choix. Grille n°3798  du 3 décembre 2026.",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/mots-fleches/force-2/mots-fleches-gratuits-force-2-2-decembre-2026-grille-4142",
+          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/mini-fleches/mini-fleches-gratuits-3-decembre-2026-grille-3798",
           "niveau": "moyen"
         },
         {
-          "titre": "Mots fléchés gratuits - Force 1 - 2 décembre 2026 Grille n°4142",
-          "analyse": "Remplissez la grille de mots fléchés Force 1 ci-dessous. Il vous suffit de cliquer sur une case pour pouvoir y entrer la lettre de votre choix. Grille n°4142  du 2 décembre 2026",
+          "titre": "Mots codés gratuits - 3 décembre 2026 Grille n°1273",
+          "analyse": "Le but du jeu est de remplir la grille en remplaçant les chiffres par des lettres. Un même chiffre représentant toujours la même lettre. Reconstituez les mots au fur et à mesure que certaines lettres apparaissent dans la grille. Grille n°1273 du 3 décembre 2026",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/mots-fleches/force-1/mots-fleches-gratuits-force-1-2-decembre-2026-grille-4142",
+          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/mots-codes/mots-codes-gratuits-3-decembre-2026-grille-1273",
           "niveau": "moyen"
         }
       ]
@@ -278,129 +292,31 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Mérieux Innovation 2 dépassera sa taille cible de 150 M€",
-          "analyse": "Mérieux Equity Partners dévoilera début 2027 l’atterrissage exact de son deuxième fonds de capital-risque mais a d’ores et déjà fait part d’engagements supérieurs à son objectif de 150 millions d’euros.",
-          "source": "PE Magazine",
-          "url": "https://www.pemagazine.fr/merieux-innovation-2-depassera-sa-taille-cible-de-150-me/",
-          "niveau": "moyen"
-        }
-      ]
-    },
-    {
-      "titre": "ESG",
-      "icone": "🌱",
-      "niveau_global": "moyen",
-      "items": [
-        {
-          "titre": "Avions, paquebots… Bpifrance Assurance Export assignée en justice pour son souti",
-          "analyse": "Notre affaire à tous et Opportunity green accusent Bpifrance Assurance Export de soutenir des projets climaticides. Les deux ONG ont saisi le tribunal administratif contre l’agence française de crédit à l’export pour non-respect des engagements climatiques de l’Etat. En cause, les garanties octroyée",
-          "source": "Novethic",
-          "url": "https://www.novethic.fr/finance-durable/finance-verte/avions-paquebots-bpifrance-assurance-export-assignee-en-justice-pour-son-soutien-aux-projets-tres-emetteurs",
+          "titre": "MiCA : 1 an après, 102 acteurs agréés et la France pousse pour les stablecoins e",
+          "analyse": "Un an après la fin de la période transitoire du règlement MiCA (1er juillet 2026), le registre ESMA comptabilise 102 prestataires de services sur crypto-actifs (CASPs) agréés dans l&rsquo;Union européenne, dont 12 établissements de crédit. Le segment des stablecoins reste en retrait : seuls 30 émett",
+          "source": "Finyear",
+          "url": "https://finyear.com/mica-1-an-apres-102-acteurs-agrees-et-la-france-pousse-pour-les-stablecoins-euro/",
           "niveau": "moyen"
         },
         {
-          "titre": "Dix ans après son lancement, le label ISR à la croisée des chemins",
-          "analyse": "Créé en 2016 pour rendre l'investissement responsable plus lisible auprès des épargnants, le label ISR (Investissement socialement responsable) fêtait ses dix ans ce 27 novembre à Paris. À cette occasion, le comité du label avait souhaité réunir lors des premiers Rendez-vous du label ISR les acteurs",
-          "source": "Novethic",
-          "url": "https://www.novethic.fr/finance-durable/finance-verte/dix-ans-label-isr-defis-challenges",
+          "titre": "Gel de la facturation électronique pour les PME : serait-ce une erreur ?",
+          "analyse": "Tribune exclusive pour Finyear, par Greg Chapman, GM International chez Avalara.\nLe 4 novembre, l&rsquo;Assemblée a rejeté le projet de budget 2027. Une proposition de loi veut geler la facturation électronique des PME : leurs difficultés sont réelles, mais le gel ne les résout pas.\nEt si donner plu",
+          "source": "Finyear",
+          "url": "https://finyear.com/gel-de-la-facturation-electronique-pour-les-pme-serait-ce-une-erreur/",
           "niveau": "moyen"
         },
         {
-          "titre": "PFAS : Bruxelles pris en étau pour adopter une restriction forte de ces polluant",
-          "analyse": "C’est l’une des mesures les plus attendues de la rentrée 2027. Dans le cadre du règlement REACH sur les produits chimiques, la Commission européenne doit présenter en début d’année prochaine un projet de restriction des PFAS, ces molécules chimiques utilisées dans des milliers de produits industriel",
-          "source": "Novethic",
-          "url": "https://www.novethic.fr/environnement/biodiversite/pfas-bruxelles-pris-en-etau-pour-adopter-une-restriction-forte-de-ces-polluants-eternels",
+          "titre": "Mérieux Innovation 2 dépasse 150 M€ avant son closing final prévu au T1 2027",
+          "analyse": "Mérieux Equity Partners (MxEP) annonce que son fonds Mérieux Innovation 2 (MI2) a dépassé son objectif de levée initialement fixé à 150 millions d&rsquo;euros, en amont de son closing final prévu au premier trimestre 2027. Le fonds a réuni un groupe diversifié d&rsquo;investisseurs — institutionnels",
+          "source": "Finyear",
+          "url": "https://finyear.com/merieux-innovation-2-depasse-150-me-avant-son-closing-final-prevu-au-t1-2027/",
           "niveau": "moyen"
         },
         {
-          "titre": "Eiffel Investment Group s’installe durablement en Amérique du Nord",
-          "analyse": "Eiffel Investment Group (Eiffel) acquiert l’investisseur américain GDEV Management, qui sera renommé Eiffel North America. La société de gestion\nL’article Eiffel Investment Group s&rsquo;installe durablement en Amérique du Nord est apparu en premier sur GreenUnivers.",
-          "source": "GreenUnivers",
-          "url": "https://www.greenunivers.com/2026/12/eiffel-investment-group-sinstalle-durablement-en-amerique-du-nord-440378/",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Andera Partners investit dans le solaire et le stockage en Italie",
-          "analyse": "Andera Partners cofonde avec le fonds chypriote Foundersfirst la société Meridius. La nouvelle entité développera, construira et exploitera des installations solaires et des unités de stockage dans le centre et le nord de l’Italie. Interrogé par GreenUnivers, Andera précise mobiliser pour cela\nL’art",
-          "source": "GreenUnivers",
-          "url": "https://www.greenunivers.com/2026/12/andera-partners-investit-dans-le-solaire-et-le-stockage-en-italie-440307/",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "L’Union européenne va étendre sa taxe carbone aux frontières",
-          "analyse": "Le Conseil et le Parlement européen ont trouvé un accord pour renforcer le mécanisme d&#8217;ajustement carbone aux frontières (MACF), ou CBAM en anglais. L’objectif affiché est\nL’article L&rsquo;Union européenne va étendre sa taxe carbone aux frontières est apparu en premier sur GreenUnivers.",
-          "source": "GreenUnivers",
-          "url": "https://www.greenunivers.com/2026/12/lunion-europeenne-va-etendre-sa-taxe-carbone-aux-frontieres-440268/",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Renner Energies pourrait se séparer de ses salariés en France",
-          "analyse": "En parallèle de sa cession, lequel a failli récemment aboutir, Renner Energies a saisi la semaine dernière son Comité social et économique d’un projet de suppression d&#8217;effectifs. L’ensemble des salariés de sa filiale française pourrait être concerné. Une première vague de licenciements\nL’artic",
-          "source": "GreenUnivers",
-          "url": "https://www.greenunivers.com/2026/12/renner-energies-pourrait-se-separer-de-ses-salaries-en-france-440319/",
-          "niveau": "moyen"
-        }
-      ]
-    },
-    {
-      "titre": "Fintech",
-      "icone": "📰",
-      "niveau_global": "moyen",
-      "items": [
-        {
-          "titre": "Olivier Levy et Clément Hollander quittent SHOPPINGFEED, trois ans après sa cess",
-          "analyse": "Olivier Levy et Clément Hollander quittent SHOPPINGFEED, trois ans après sa cession",
-          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
-          "url": "https://www.frenchweb.fr/breaking-news/olivier-levy-et-clement-hollander-quittent-shoppingfeed-trois-ans-apres-sa-cession/5ec8ba56-3d4e-42aa-93cb-eb1856462258?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "OOAK vend aux laboratoires d’IA les processus de travail des entreprises",
-          "analyse": "AI SHIFT · La rédaction · 01/12/2026Vérifier le stock, déterminer combien d’unités commander, puis rapprocher la livraison du bon de commande. Pour apprendre à un agent IA à enchaîner ces opérations, OOAK reconstitue des situations de travail à partir de données obtenues sous licence auprès d’entrep",
-          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
-          "url": "https://www.frenchweb.fr/ooak-vend-aux-laboratoires-d-ia-les-processus-de-travail-des-entreprises/900000084?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "D’edjing à SwipeWipe, MWM reprend le contrôle avec un LBO de 150 millions de dol",
-          "analyse": "DIVERTISSEMENT · Richard Menneveux · 01/12/2026Accès réservé — consultez les conditions sur FrenchWebSix ans après avoir levé 50 millions d’euros pour se diversifier au-delà de la musique, l’éditeur français veut racheter des applications de plus grande taille. L’opération menée par Agila Capital re",
-          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
-          "url": "https://www.frenchweb.fr/d-edjing-a-swipewipe-mwm-reprend-le-controle-avec-un-lbo-de-150-millions-de-dollars/900000083?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Victor Douek quitte SELLSY, Matteo Romano prend la direction de TEAMSYSTEM Franc",
-          "analyse": "Victor Douek quitte SELLSY, Matteo Romano prend la direction de TEAMSYSTEM France",
-          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
-          "url": "https://www.frenchweb.fr/breaking-news/victor-douek-quitte-sellsy-matteo-romano-prend-la-direction-de-teamsystem-france/1c964830-d734-4f7c-b189-b5a55b07ec49?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Superintelligence : qui pourra dire à OPENAI, XAI et ANTHROPIC d’arrêter l’entra",
-          "analyse": "AI SHIFT · Richard Menneveux · 01/12/2026Accès réservé — consultez les conditions sur FrenchWebOPENAI veut fixer des seuils au-delà desquels les laboratoires devront démontrer qu’ils maîtrisent les risques de leurs modèles. Dario Amodei propose de donner à une agence publique le pouvoir de bloquer u",
-          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
-          "url": "https://www.frenchweb.fr/superintelligence-qui-pourra-dire-a-openai-d-arreter-l-entrainement/900000082?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Antoine Jouteau quitte BANIJAY GAMING après trois mois, Julien Brun lui succède",
-          "analyse": "Antoine Jouteau quitte BANIJAY GAMING après trois mois, Julien Brun lui succède",
-          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
-          "url": "https://www.frenchweb.fr/breaking-news/antoine-jouteau-quitte-banijay-gaming-apres-trois-mois-julien-brun-lui-succede/bbde9a8e-c96e-4d4b-b14f-4a7deb603776?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Avec 12 000 voisins-relais, PICKME change d’échelle et signe avec AMAZON",
-          "analyse": "Avec 12 000 voisins-relais, PICKME change d’échelle et signe avec AMAZON",
-          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
-          "url": "https://www.frenchweb.fr/breaking-news/avec-12-000-voisins-relais-pickme-change-d-echelle-et-signe-avec-amazon/2736a956-de5a-4a30-b0aa-4072327abd98?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "QUANDELA lève 130 millions d’euros. Jusqu’où ce tour peut-il l’emmener ?",
-          "analyse": "QUANTUM PULSE · Richard Menneveux · 01/12/2026Accès réservé — consultez les conditions sur FrenchWebAprès avoir livré cinq ordinateurs quantiques, QUANDELA veut produire ses composants en série et démontrer d’ici 2029 qu’elle peut corriger les erreurs de calcul à mesure que ses machines gagnent en c",
-          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
-          "url": "https://www.frenchweb.fr/quandela-leve-130-millions-d-euros-jusqu-ou-ce-tour-peut-il-l-emmener/900000081?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+          "titre": "Le Fonds France Nucléaire cède Masci à Nuvia, filiale de Soletanche Freyssinet",
+          "analyse": "Le Fonds France Nucléaire, géré par Siparex, annonce la cession de sa participation dans Masci au profit de Nuvia, acteur mondial des projets et services pour l&rsquo;industrie nucléaire, filiale de Soletanche Freyssinet. Siparex Entrepreneurs et LT Capital réalisent également leur sortie dans le ca",
+          "source": "Finyear",
+          "url": "https://finyear.com/le-fonds-france-nucleaire-cede-masci-a-nuvia-filiale-de-soletanche-freyssinet/",
           "niveau": "moyen"
         }
       ]
