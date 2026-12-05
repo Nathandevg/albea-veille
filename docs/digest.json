@@ -1,8 +1,8 @@
 {
-  "date_fr": "Friday 04 December 2026",
-  "compte_articles": 250,
+  "date_fr": "Saturday 05 December 2026",
+  "compte_articles": 168,
   "compte_forts": 0,
-  "compte_moyens": 250,
+  "compte_moyens": 168,
   "synthese_jour": "Synthese IA non disponible (fallback). Consultez les articles ci-dessous.",
   "chiffres_cles": [],
   "sections": [
@@ -12,59 +12,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "La planète finance bousculée par les cyberattaques dopées à l’IA : « C’est une c",
-          "analyse": "La confidentialité des données bancaires est menacée par les progrès fulgurants de l’intelligence artificielle. Partout dans le monde, les régulateurs exhortent les établissements financiers à muscler leur défense. En Europe, la quasi-totalité (96 %) des banques supervisées par la Banque centrale eu",
+          "titre": "Sur le front ukrainien, des agentes du renseignement sauvent des soldats : « Nou",
+          "analyse": "Deux membres du renseignement de combat œuvrant dans la région de Donetsk racontent comment elles exploitent les failles de la sécurité opérationnelle russe pour récupérer des informations vitales. Si l’usage de l’IA s’est généralisé, la dimension humaine reste déterminante.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/04/la-planete-finance-bousculee-par-les-cyberattaques-dopees-a-l-ia-c-est-une-course-contre-la-montre-entre-les-banques-et-leurs-attaquants_6818252_3234.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/sur-le-front-ukrainien-des-agentes-du-renseignement-sauvent-des-soldats-nous-savons-presque-toujours-ou-les-bombes-russes-vont-tomber_6818569_3210.html",
           "niveau": "moyen"
         },
         {
-          "titre": "L’hommage du gouvernement aux victimes de l’attentat raciste de Trappes, aux Inv",
-          "analyse": "Sébastien Lecornu a présidé la cérémonie d’hommage à Pengo Bossio Wangi, jeune homme de 26 ans tué le 23 octobre par un homme qui a revendiqué une attaque raciste, ainsi qu’aux sept personnes blessées. La présence du RN a fait polémique.",
+          "titre": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon au Havre : « L’alerte écolog",
+          "analyse": "Le quadruple candidat à la présidentielle a par ailleurs attaqué David Lisnard et Marine Le Pen, figures associées, selon lui, du « fanatisme du marché » et du « négationnisme écologique ».",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/04/aux-invalides-l-hommage-du-gouvernement-aux-victimes-de-l-attentat-raciste-de-trappes-aimer-la-france-oblige-a-regarder-en-face-le-racisme-qui-tue_6818236_3224.html",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-dit-que-lfi-doit-imperativement-elargir-sa-base-electorale-au-debut-de-son-meeting-au-havre_6818550_823448.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Le CHU de Bordeaux visé par une cyberattaque, les données personnelles de 4 mill",
-          "analyse": "D’après le site spécialisé FrenchBreaches, les auteurs de la cyberattaque revendiquent l’extraction de près de 4 millions de fiches d’identité de patients, de plus de 71 millions de prescriptions médicales, de près de 22 millions d’enregistrements de séjours hospitaliers et de centaines de millions ",
+          "titre": "Data centers : dans l’Essonne, les millions d’euros de l’opérateur Data4 pour fa",
+          "analyse": "« Black-out : la face cachée des data centers » (5/5). A Marcoussis, l’opérateur Data4 a versé plus de 2 millions d’euros depuis 2020 pour financer équipements publics, projets municipaux et festival. Un soutien précieux pour la commune, mais insuffisant pour tarir les critiques des riverains confro",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/04/le-chu-de-bordeaux-vise-par-une-cyberattaque-les-donnees-personnes-de-4-millions-de-patients-divulguees_6818243_4408996.html",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Présidentielle 2027 : la candidature de David Lisnard sème le trouble dans la ca",
-          "analyse": "Après les doutes exprimés par la présidente des Pays de la Loire, Christelle Morançais, les équipes de l’ancien premier ministre s’interrogent sur la meilleure stratégie face à la popularité croissante à droite du maire de Cannes.",
+          "titre": "Au Liban, le Hezbollah mobilise ses partisans et durcit le ton contre les autori",
+          "analyse": "Après la journée de « colère populaire », qui a eu lieu vendredi, le mouvement armé pro-iranien annonce un bras de fer avec le gouvernement qui pourrait s’inscrire dans la durée.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/04/presidentielle-2027-la-candidature-de-david-lisnard-seme-le-trouble-dans-la-campagne-d-edouard-philippe_6818211_6205049.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/au-liban-le-hezbollah-mobilise-ses-partisans-et-durcit-le-ton-contre-les-autorites_6818571_3210.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Au Liban, de nouvelles manifestations du Hezbollah marquées par des échauffourée",
-          "analyse": "Le mouvement pro-iranien dénonce la décision du gouvernement de confier à la plus haute juridiction du pays une affaire de saisie d’une demi-tonne d’explosif lui appartenant.",
+          "titre": "La Rumeur affronte les désordres intérieurs et extérieurs dans l’album « Vous al",
+          "analyse": "Dans une nouvelle production réussie, les musiciens les plus politiques de la scène rap croisent leurs rimes avec les notes du pianiste canadien Chilly Gonzales. « Le Monde » est allé à leur rencontre.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/04/au-liban-de-nouvelles-manifestations-du-hezbollah-marquees-par-des-echauffourees_6818255_3210.html",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/05/la-rumeur-affronte-les-desordres-interieurs-et-exterieurs-dans-l-album-vous-allez-adorer-les-gens-ont-la-societe-qu-ils-meritent_6818568_3246.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Denis Jacob, ex-syndicaliste policier : « Certains policiers ont le sentiment qu",
-          "analyse": "Cet ancien policier et responsable syndical estime, dans un entretien au « Monde », que la radicalité des discours de l’extrême droite et de certains syndicats comme Alliance, qu’il a cofondé avant d’en partir, « dessert l’institution policière ».",
+          "titre": "« Butter tourism » : comment le beurre français est devenu le plaisir gourmet qu",
+          "analyse": "Le beurre à la truffe, à l’ail des ours ou au yuzu s’écoule à toute vitesse dans les épiceries, forcées d’agrandir leurs rayons. Les acheteurs viennent y trouver un souvenir « made in France » ou un petit plaisir nostalgique, bien loin des plaquettes industrielles traditionnelles.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/04/denis-jacob-ex-syndicaliste-policier-certains-policiers-ont-le-sentiment-qu-ils-sont-au-dessus-de-la-loi-et-qu-ils-peuvent-tout-se-permettre_6818245_3224.html",
+          "url": "https://www.lemonde.fr/m-perso/article/2026/12/05/butter-tourism-comment-le-beurre-francais-est-devenu-le-plaisir-gourmet-que-les-touristes-s-arrachent_6818511_4497916.html",
           "niveau": "moyen"
         },
         {
-          "titre": "EN DIRECT, guerre en Ukraine : les réactions diplomatiques après la diffusion d’",
-          "analyse": "Le Kremlin a dit ne pas croire aux démentis de Paris et de Londres, et « ne voit pas comment négocier » avec les Européens après sa diffusion. Malgré ses affirmations assurant que le document est « authentique », le fait qu’il s’agit d’un faux monté de toutes pièces est reconnu par l’ensemble des sp",
+          "titre": "Au Pakistan, une prise d’otages sur un vaste projet minier menace les ambitions ",
+          "analyse": "Les autorités ont fait état, samedi dans la matinée, de 5 morts et 14 blessés et ont affirmé avoir tué trois assaillants à la suite de l’attaque qui a visé un site du géant canadien Barrick Mining Corporation dans le district de Chagai, dans l’ouest du pays. Elles ont évoqué « une vingtaine d’otages",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-globalement-l-effet-drapeau-continue-a-operer-et-les-ukrainiens-restent-soudes-notre-reporter-de-retour-d-ukraine-repond-a-vos-questions_6816226_3210.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Dix ans après, l’espoir trahi des anciens salariés de Whirlpool : « M. Macron, i",
-          "analyse": "Le 26 avril 2017, à quelques jours du second tour de l’élection présidentielle, Marine Le Pen et Emmanuel Macron manquaient de se croiser sur le parking de l’usine Whirlpool d’Amiens, sur le point de fermer. Près de dix ans plus tard, les anciens employés partagent la même colère contre le président",
+          "titre": "Mondiaux de natation : Léon Marchand s’impose sur 400 m 4 nages et signe un quat",
+          "analyse": "Après ses médailles d’or sur 200 m 4 nages et 200 m papillon, le Toulousain de 24 ans s’est de nouveau imposé samedi, à Pékin, en petit bassin. Une moisson à laquelle s’ajoute son record du monde du 200 m nage libre lors d’un relais que la France a terminé à la deuxième place.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/04/dix-ans-apres-l-espoir-trahi-des-anciens-salaries-de-whirlpool-m-macron-il-m-avait-regardee-dans-les-yeux-on-vous-laissera-pas-tomber_6818169_4500055.html",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/05/mondiaux-de-natation-leon-marchand-s-impose-sur-400-m-4-nages-et-signe-un-quatrieme-record-du-monde-en-quatre-courses_6818556_3242.html",
           "niveau": "moyen"
         }
       ]
@@ -75,80 +75,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Jensen Huang’s testimony raises tricky new questions for Nvidia",
-          "analyse": "The tech boss failed to settle lawmakers’ doubts",
-          "source": "Business",
-          "url": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "I have a $700,000 investment account. My adviser wants me to sell my mutual fund",
-          "analyse": "“I’ve read that this strategy is not always as successful as it sounds.”",
+          "titre": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one ",
+          "analyse": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500",
-          "analyse": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+          "titre": "Moderate drinkers live longer, a new study shows. But it might have more to do w",
+          "analyse": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "We have $4 million in a traditional 401(k) after 50 years of marriage. Do we fac",
-          "analyse": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+          "titre": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffet",
+          "analyse": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadli",
-          "analyse": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
+          "titre": "Social Security’s full retirement age is now 67 for everyone — and it may need t",
+          "analyse": "The trust funds that support Social Security are expected to run out of money within the next six years.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "A new memory stock could soon be headed to the U.S. market",
-          "analyse": "Japan’s Kioxia is targeting a U.S. listing, following in SK Hynix’s footsteps.",
+          "titre": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when ",
+          "analyse": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/a-new-memory-stock-could-soon-be-headed-to-the-u-s-market-4d6e875e?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do",
-          "analyse": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+          "titre": "How to invest your retirement account like Warren Buffett",
+          "analyse": "These three principles don’t have much to do with stock picking or market timing.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s re",
-          "analyse": "Michael Hartnett wants to see the Fed’s tightening cycle completed and positioning flushed out completely before pivoting to a bullish, pro-cyclical portfolio toward the end of the first half of the 2027.",
+          "titre": "Why has the stock market’s most famous predictor failed?",
+          "analyse": "The market might not be as overvalued as we thought, but it’s not all good news",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
-          "niveau": "moyen"
-        }
-      ]
-    },
-    {
-      "titre": "Marches financiers",
-      "icone": "🏛️",
-      "niveau_global": "moyen",
-      "items": [
-        {
-          "titre": "Philip R. Lane: The next decade of the EU’s economic governance framework: the r",
-          "analyse": "",
-          "source": "ECB - European Central Bank",
-          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+          "url": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-          "analyse": "",
-          "source": "ECB - European Central Bank",
-          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+          "titre": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost",
+          "analyse": "IRMAA sneaks up on a lot of people when notices come around the holidays.",
+          "source": "MarketWatch.com - Top Stories",
+          "url": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories",
           "niveau": "moyen"
         }
       ]
@@ -159,59 +138,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "La SCPI Wemo One investit 15,1 M€ dans un entrepôt logistique à Toul",
-          "analyse": "Wemo One acquiert un entrepôt logistique à Toul pour 15,1 M€, entièrement loué à ITM LAI et SELVA Group, avec un rendement à l’acquisition de 7,5 %.",
+          "titre": "CORUM XL fait son entrée au Danemark avec un actif de 27,8 M€",
+          "analyse": "CORUM XL devient la première SCPI à investir au Danemark avec un actif mixte de 27,8 M€ à Aalborg, affichant un rendement à l’acquisition de 7,8 %.",
           "source": "MeilleureSCPI.com",
-          "url": "https://www.meilleurescpi.com/actualites/la-scpi-wemo-one-investit-15-1-meur-dans-un-entrepot-logistique-a-toul/",
+          "url": "https://www.meilleurescpi.com/actualites/la-scpi-corum-xl-fait-son-entree-au-danemark-avec-un-actif-de-27-8-meur/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier : Une arnaque présumée à plus de 35 millions d’euros, quatre mises en",
-          "analyse": "15 % de rentabilité espérée en six à douze mois : les promesses étaient séduisantes. La justice enquête désormais sur des investissements immobiliers représentant plus de 35 millions d’euros. Quatre personnes ont été mises en examen.\nCet article Immobilier : Une arnaque présumée à plus de 35 million",
-          "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/04/arnaque-investissement-immobilier-35-millions-lyon/",
+          "titre": "L’immobilier non coté européen poursuit son ralentissement au 3T 2026",
+          "analyse": "Consulter les données chiffrées Indice INREV — performances au 3e trimestre 2026 Indicateur 3T 2026 2T 2026 (révisé) Performance totale 0,56 % 0,68 % Croissance du capital −0,08 % −0,09 % Rendement distribué 0,64 % 0,77 % Performance totale trimestrielle de l’indice INREV Trimestre Performance total",
+          "source": "Pierrepapier.fr",
+          "url": "https://pierrepapier.fr/actualite/limmobilier-non-cote-europeen-poursuit-son-ralentissement-au-3t-2026/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier : « Il ne faut pas attendre 2027 pour envisager l’achat d’une passoir",
-          "analyse": "La loi logement est bloquée, les interdictions de louer restent en vigueur… Et si c’était pourtant le bon moment pour acheter une passoire thermique ? Éric Allouche, directeur exécutif d’ERA Immobilier, explique à quelles conditions ces logements peuvent devenir de bonnes affaires.\nCet article Immob",
+          "titre": "Leboncoin immo prépare ses annonces à l’essor des assistants IA",
+          "analyse": "Et si ChatGPT cherchait votre prochain logement à votre place ? Leboncoin immo explore les possibilités offertes par Dots, le nouvel assistant personnel d’OpenAI.\nCet article Leboncoin immo prépare ses annonces à l’essor des assistants IA est apparu en premier sur MySweetImmo.",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/04/acheter-passoire-thermique-bon-moment/",
+          "url": "https://www.mysweetimmo.com/2026/12/05/leboncoin-immo-agents-ia/",
           "niveau": "moyen"
         },
         {
-          "titre": "Agents immobiliers : Et si vous proposiez le financement ?",
-          "analyse": "Et si vous pouviez proposer à vos clients un service de financement sous la marque de votre réseau ? Avec son offre Grands Comptes, Pretto permet aux groupes immobiliers et promoteurs de lancer ce service avec leurs propres équipes. \nCet article Agents immobiliers : Et si vous proposiez le financeme",
+          "titre": "Immobilier : Réélu à la tête de l’UNPI, Sylvain Grataloup veut peser sur la prés",
+          "analyse": "Fiscalité, statut du bailleur privé, accession à la propriété… Réélu à la présidence de l’UNPI, Sylvain Grataloup affiche ses ambitions pour les 35 millions de propriétaires français.\nCet article Immobilier : Réélu à la tête de l’UNPI, Sylvain Grataloup veut peser sur la présidentielle de 2027 est a",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/04/agents-immobiliers-et-si-vous-proposiez-le-financement/",
+          "url": "https://www.mysweetimmo.com/2026/12/05/unpi-sylvain-grataloup-reelection-president/",
           "niveau": "moyen"
         },
         {
-          "titre": "RENT 2026 : « L’IA libère l’agent immobilier plus qu’elle ne le menace », Reda M",
-          "analyse": "L'IA ne remplace pas l'agent immobilier, elle lui rend du temps pour ses clients. Au micro de Baptiste Julien Blandet pour Mon Podcast Immo, Reda Mahfoud, directeur général d'Orisha Real Estate, dit sur quoi ces clients trancheront en 2027.\nCet article RENT 2026 : « L&rsquo;IA libère l&rsquo;agent i",
+          "titre": "RENT 2026 : « L’immobilier à Marrakech dès 2 500 euros le mètre carré », Tamara ",
+          "analyse": "Concilio Immobilier propose 400 logements à Marrakech, dès 2 500 euros le mètre carré. Au micro de Baptiste Julien Blandet pour Mon Podcast Immo, Tamara Despoja, sa directrice commerciale, détaille ce programme géré par un hôtel 5 étoiles.\nCet article RENT 2026 : « L&rsquo;immobilier à Marrakech dès",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/04/ia-agent-immobilier-relation-humaine-reda-mahfoud/",
+          "url": "https://www.mysweetimmo.com/2026/12/05/rent-2026-limmobilier-a-marrakech-des-2-500-euros-le-metre-carre-tamara-despoja-concilio/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier Majorque : Un manoir au glamour hollywoodien à vendre 27,5 millions d",
-          "analyse": "À Son Vida, une villa d’environ 1 500 m² domine la baie de Palma et incarne le glamour d'Hollywood. Derrière une porte vitrée de sept mètres, celle-ci abrite un cinéma privé et un spa avec piscine. John Taylor l’affiche à 27,5 millions d’euros.\nCet article Immobilier Majorque : Un manoir au glamour ",
+          "titre": "Maison et sécheresse : Ce simulateur gratuit vous permet d’évaluer le risque de ",
+          "analyse": "Votre maison fait-elle partie des 12,1 millions de maisons exposées aux mouvements des sols argileux ? Un nouveau test gratuit permet d’identifier en cinq minutes ses points de fragilité.\nCet article Maison et sécheresse : Ce simulateur gratuit vous permet d’évaluer le risque de fissures est apparu ",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/04/immobilier-majorque-un-manoir-au-glamour-hollywoodien-a-vendre-275-millions-deuros/",
+          "url": "https://www.mysweetimmo.com/2026/12/05/simulateur-secheresse-maison-risque-fissures/",
           "niveau": "moyen"
         },
         {
-          "titre": "Présidentielles 2027 Les acheteurs étrangers ne renoncent pas, ils comparent et ",
-          "analyse": "A l'approche des élections présidentielles de 2027, comment réagissent les acquéreurs internationaux ? En Provence et sur la Côte d’Azur, Rudi Janssens, président de Janssens Immobilier, les voit poursuivre leurs visites, chiffrer les travaux et discuter le prix.\nCet article Présidentielles 2027 Les",
+          "titre": "Réseau immobilier : ERA décroche deux prix aux Trophées IREF",
+          "analyse": "Aux Trophées de l’IREF, ERA Immobilier a été récompensé pour son podcast lancé en septembre. Bénédicte Rouit, qui dirige l’agence franchisée de Peipin, a également été distinguée pour la qualité de service.\nCet article Réseau immobilier : ERA décroche deux prix aux Trophées IREF est apparu en premie",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/04/presidentielles-2027-les-acheteurs-etrangers-ne-renoncent-pas-ils-comparent-et-negocient/",
+          "url": "https://www.mysweetimmo.com/2026/12/05/reseau-immobilier-era-decroche-deux-prix-aux-trophees-iref/",
           "niveau": "moyen"
         },
         {
-          "titre": "Loi logement bloquée : Quelles conséquences pour les propriétaires et les locata",
-          "analyse": "Députés et sénateurs ont échoué à s’accorder sur le projet de loi logement. Les règles de location des passoires thermiques restent en vigueur. Voici ce que cela change pour les bailleurs et les locataires.\nCet article Loi logement bloquée : Quelles conséquences pour les propriétaires et les locatai",
+          "titre": "RENT 2026 : « Dans l’immobilier, le virage de l’IA est à prendre en 2027 », Phil",
+          "analyse": "Les agents IA de Kleio équipent le site d'Orpi et ceux de ses 1 250 agences. Au micro de Baptiste Julien Blandet pour Mon Podcast Immo, Philippe Wellens, son CEO, presse les professionnels de prendre le virage en 2027 et leur dit comment choisir.\nCet article RENT 2026 : « Dans l&rsquo;immobilier, le",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/04/loi-logement-bloquee-quelles-consequences-pour-les-proprietaires-et-les-locataires/",
+          "url": "https://www.mysweetimmo.com/2026/12/05/ia-immobilier-virage-2027-philippe-wellens-kleio/",
           "niveau": "moyen"
         }
       ]
@@ -222,80 +201,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "La justice française au défi de trancher sur le statut des livreurs à vélo",
-          "analyse": "Les coursiers indépendants qui pédalent pour livrer courses ou repas devraient-ils être salariés ? Dans l&#039;attente de la transposition d&#039;une directive européenne leur offrant une protecti...",
+          "titre": "En Estonie, le chef de la diplomatie française durcit le ton face à Moscou",
+          "analyse": "Le geste est symbolique mais il montre la détermination de Paris à ne pas se laisser intimider par les \"provocations\" de la Russie: le chef de la diplomatie français s&#039;est rendu samedi à la frontière...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/la-justice-francaise-au-defi-de-trancher-sur-le-statut-des-livreurs-a-velo-144354",
+          "url": "https://www.notretemps.com/depeches/en-estonie-le-chef-de-la-diplomatie-francaise-durcit-le-ton-face-a-moscou-144394",
           "niveau": "moyen"
         },
         {
-          "titre": "Le parquet national financier se saisit du dossier de Solutions 30, soupçonne de",
-          "analyse": "Potentiels manquements d&#039;initiés, blanchiment, etc.: le parquet national financier (PNF), soupçonnant des infractions pénales, s&#039;est saisi du dossier de Solutions 30, sous-traitant des o...",
+          "titre": "Quiz: saurez-vous déjouer ces pièges de la langue française?",
+          "analyse": "Comment s&#039;écrit le participe passé du verbe croître? Comment ne pas confondre quoique et quoi que? Si vos cours de grammaire sont loin derrière vous, voici un moyen ludique de vous remémorer quelques règles d&#039;orthographe et de français, et d&#039;épater vos petits-enfants.",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/le-parquet-national-financier-se-saisit-du-dossier-de-solutions-30-soupconne-des-infractions-penales-144353",
+          "url": "https://www.notretemps.com/loisirs/langue-francaise/quiz-saurez-vous-dejouer-ces-pieges-de-la-langue-francaise-142155",
           "niveau": "moyen"
         },
         {
-          "titre": "Mouvement de la jeunesse : des annonces attendues lundi, la situation très tendu",
-          "analyse": "Le gouvernement doit faire lundi des \"annonces importantes\" pour les lycéens et les étudiants qui seront \"intégrées\" au projet de loi de finances 2027, dans l&#039;espoir qu&#039;il puisse être adopté, alors qu...",
+          "titre": "Tensions autour du banquet du Canon français à Vannes",
+          "analyse": "Convives du Canon français d&#039;un côté, opposants au banquet controversé de l&#039;autre et un important dispositif policier entre les deux : Vannes est sous haute sécurité samedi pour éviter une répétition...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/mouvement-de-la-jeunesse-des-annonces-attendues-lundi-la-situation-tres-tendue-dans-certains-lycees-144352",
+          "url": "https://www.notretemps.com/depeches/tensions-autour-du-banquet-du-canon-francais-a-vannes-144384",
           "niveau": "moyen"
         },
         {
-          "titre": "Cyberattaque au CHU de Bordeaux : les données de quatre millions de patients sur",
-          "analyse": "Une cyberattaque contre le Centre hospitalier universitaire (CHU) de Bordeaux a conduit à la publication sur le dark web de données personnelles et de santé concernant \"près de quatre mi...",
+          "titre": "Transmission du patrimoine: à quel âge les Français aimeraient recevoir un coup ",
+          "analyse": "Selon un récent sondage, les Français estiment que 37 ans est l&#039;âge idéal pour recevoir un coup de pouce de leurs parents. Or, la transmission d&#039;un logement par héritage n&#039;arrive en moyenne que 17 ans plus tard. Les dispositifs de donation du vivant restent méconnus.",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/cyberattaque-au-chu-de-bordeaux-les-donnees-de-quatre-millions-de-patients-sur-le-dark-web-144351",
+          "url": "https://www.notretemps.com/droit-argent/succession/transmission-du-patrimoine-a-quel-age-les-francais-aimeraient-recevoir-un-coup-de-pouce-de-leurs-parents-144349",
           "niveau": "moyen"
         },
         {
-          "titre": "Des employés du Mucem interpellent Macron réclamant le départ du président du mu",
-          "analyse": "Une cinquantaine d&#039;employés du Mucem ont interpellé Emmanuel Macron dans un courrier pour réclamer de nouveau la révocation du président du prestigieux musée marseillais, mis en cause pour des faits d...",
+          "titre": "Le théâtre audacieux des acteurs neurodivergents de Back to back sur scène à Par",
+          "analyse": "Du dieu Ganesh reprenant la croix gammée à Hitler à une bataille d&#039;Azincourt en carton : la compagnie australienne Back to back présente à Paris le théâtre audacieux et créatif de sa troupe d&#039;acteurs...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/des-employes-du-mucem-interpellent-macron-reclamant-le-depart-du-president-du-musee-144346",
+          "url": "https://www.notretemps.com/depeches/le-theatre-audacieux-des-acteurs-neurodivergents-de-back-to-back-sur-scene-a-paris-144391",
           "niveau": "moyen"
         },
         {
-          "titre": "IA : pas de risque dans l'immédiat pour le chiffrement des données, selon l'agen",
-          "analyse": "Les progrès de l&#039;intelligence artificielle en matière de cryptographie ne menacent pas dans l&#039;immédiat la sécurité des données protégées, assure vendredi l&#039;agence de cybersécurité frança...",
+          "titre": "À l'approche des fêtes, les huîtres sous haute surveillance",
+          "analyse": "Équipé de jumelles, un gendarme surveille les parcs à huîtres depuis l’embarcation de la brigade nautique, au-dessus de lui un hélicoptère en survol et à terre des contrôles routiers : dans le Golfe d...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/ia-pas-de-risque-dans-l-immediat-pour-le-chiffrement-des-donnees-selon-l-agence-de-cybersecurite-francaise-144345",
+          "url": "https://www.notretemps.com/depeches/a-l-approche-des-fetes-les-huitres-sous-haute-surveillance-144390",
           "niveau": "moyen"
         },
         {
-          "titre": "Entre banquet du Canon français et manifestation, Vannes sous haute sécurité sam",
-          "analyse": "Un dispositif de sécurité \"extrêmement important\" sera déployé samedi à Vannes autour d&#039;un banquet du Canon français, qui cristallise l&#039;opposition des extrêmes dans la campagne présidentielle, après l...",
+          "titre": "L'architecte Shigeru Ban se raconte dans son Centre Pompidou-Metz",
+          "analyse": "Shigeru Ban, l&#039;architecte japonais qui a conçu, avec Jean de Gastines, le Centre Pompidou-Metz, reprend possession de ses murs à partir de samedi, 16 ans après l&#039;inauguration du musée, avec une premiè...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/entre-banquet-du-canon-francais-et-manifestation-vannes-sous-haute-securite-samedi-144344",
+          "url": "https://www.notretemps.com/depeches/l-architecte-shigeru-ban-se-raconte-dans-son-centre-pompidou-metz-144389",
           "niveau": "moyen"
         },
         {
-          "titre": "Banquet du Canon français à Vannes : dispositif de sécurité \"extrêmement importa",
-          "analyse": "La préfecture du Morbihan a annoncé un dispositif de sécurité \"extrêmement important\" pour garantir à la fois la tenue d&#039;un banquet du Canon français samedi à Vannes et la liberté de manifester contre...",
+          "titre": "Mélenchon lance au Havre un gros week-end de meetings à gauche",
+          "analyse": "Jean-Luc Mélenchon tient samedi un nouveau meeting au Havre, ville dirigée par un candidat, Édouard Philippe, en chute dans les sondages. L&#039;occasion pour l&#039;Insoumis d&#039;asseoir sa domination à gauche da...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/banquet-du-canon-francais-a-vannes-dispositif-de-securite-extremement-important-selon-le-prefet-144343",
-          "niveau": "moyen"
-        }
-      ]
-    },
-    {
-      "titre": "Finance_Pro",
-      "icone": "📰",
-      "niveau_global": "moyen",
-      "items": [
-        {
-          "titre": "Ashurst Perkins Coie, Andera Partners, Esfin Gestion… les nominations de la sema",
-          "analyse": "ELSA DECOURT (Magistère juriste d’affaires DJCE Montpellier, Ecole des avocats Centre Sud) a été promue counsel restructuring au sein du cabinet Ashurst Perkins Coie, qu’elle a rejoint en novembre 2023.",
-          "source": "PE Magazine",
-          "url": "https://www.pemagazine.fr/ashurst-perkins-coie-andera-partners-esfin-gestion-les-nominations-de-la-semaine/",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "L’impact redonne aux fonds la clé des champs",
-          "analyse": "La crise du Covid, la guerre en Ukraine, les droits de douane… tous ces aléas ayant émaillé la chronique économique des dernières années ont remis l’accent sur la nécessité de consolider une agriculture robuste et souveraine. Ce regain d’intérêt pour le secteur s’est traduit par l’émergence d’initia",
-          "source": "PE Magazine",
-          "url": "https://www.pemagazine.fr/limpact-redonne-aux-fonds-la-cle-des-champs/",
+          "url": "https://www.notretemps.com/depeches/melenchon-lance-au-havre-un-gros-week-end-de-meetings-a-gauche-144388",
           "niveau": "moyen"
         }
       ]
@@ -306,59 +264,73 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "L’Europe n’a pas à choisir entre \"la tech et la vertu\" : elle doit faire les deu",
-          "analyse": "La frénésie des investisseurs spéculatifs dans l’IA n’a d’égale que notre incapacité collective à organiser sa régulation au nom d’un intérêt général de l’humanité. Il est devenu de bon ton dans la communauté économique de considérer que l’Europe devra \"choisir entre la tech et la vertu\". C’est répé",
-          "source": "Novethic",
-          "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/tribune-europe-dilemme-competitivite-durabilite",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Démocratie actionnariale : vent de révolte des investisseurs contre la SEC",
-          "analyse": "Fini les résolutions ESG aux assemblées générales américaines ? La proposition de la Securities and exchange commission (SEC) d’abroger la règle sur les dépôts de résolutions actionnariales entre dans sa dernière ligne droite, après la fin de la période de consultation des acteurs du marché. La \"Rul",
-          "source": "Novethic",
-          "url": "https://www.novethic.fr/finance-durable/engagement-actionnarial/democratie-actionnariale-vent-de-revolte-des-investisseurs-contre-la-sec",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Présidentielles : derrière les propositions de dérégulation, l'industrie verte a",
-          "analyse": "Mercredi 2 décembre avait lieu à Paris le grand oral de France Industrie avec les principaux candidats à l'élection présidentielle. Devant plus de 200 industriels étaient réunis Édouard Philippe, Bruno Retailleau, Raphaël Glucksmann, Marine Le Pen, David Lisnard et Gabriel Attal. Jean-Luc Mélenchon,",
-          "source": "Novethic",
-          "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/debat-presidentielle-propositions-industrie-deregulation-transition-ecologie",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Valeco prépare une première grosse batterie, de trois heures",
-          "analyse": "Le développeur-producteur Valeco, filiale française de l&#8217;énergéticien allemand EnBW, compte prendre en 2027 la décision finale d’investissement pour sa première grande batterie en stand alone. Il s’agit d’un projet de\nL’article Valeco prépare une première grosse batterie, de trois heures est a",
-          "source": "GreenUnivers",
-          "url": "https://www.greenunivers.com/2026/12/valeco-prepare-une-premiere-grosse-batterie-de-trois-heures-440673/",
-          "niveau": "moyen"
-        },
-        {
           "titre": "Eolien en mer : la révision des tarifs souhaitée par EDF fait des envieux",
-          "analyse": "Pourquoi s’arrêter en si bon chemin ? Le gouvernement a déposé un amendement au projet de loi de Finances pour 2027 ouvrant la voie à la renégociation des tarifs obtenus par les parcs éoliens en mer, pour cause d&#8217;inflation des coûts. Sauf qu’il ne concerne que deux sites d&#8217;EDF. France re",
+          "analyse": "Mise à jour le 04/12/2026 : dépôt d&#8217;un nouvel amendement par le sénateur Michel Canévet*Pourquoi s’arrêter en si bon chemin ? Le gouvernement a déposé un amendement au projet de loi de Finances pour 2027 ouvrant la voie à la renégociation des tarifs obtenus par les parcs éoliens en mer, pour c",
           "source": "GreenUnivers",
           "url": "https://www.greenunivers.com/2026/12/eolien-en-mer-la-revision-des-tarifs-souhaitee-par-edf-fait-des-envieux-440647/",
           "niveau": "moyen"
-        },
+        }
+      ]
+    },
+    {
+      "titre": "Fintech",
+      "icone": "📰",
+      "niveau_global": "moyen",
+      "items": [
         {
-          "titre": "L’agenda de la transition énergétique",
-          "analyse": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovation ou encore de la mobilité électrique. Décembre 9 EnerGaïa, ",
-          "source": "GreenUnivers",
-          "url": "https://www.greenunivers.com/2026/12/lagenda-de-la-transition-energetique-286-440634/",
+          "titre": "Elle évite de payer 350 000 euros d'impôt sur la succession grâce à ses enfants ",
+          "analyse": "Dans ce litige, le fisc a réclamé 350 000 euros de droits de succession impayés aux héritiers après le décès de leur grand-mère. En cause, leur mère avait renoncé à l'héritage.",
+          "source": "JDN : Derniers contenus",
+          "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559731-hf1-redressement-fisc-heritier/",
           "niveau": "moyen"
         },
         {
-          "titre": "Tarif d’achat hydro « H16 » et chaudières industrielles « hybrides » au programm",
-          "analyse": "Cinq textes figurent pour le moment au programme de la séance du Conseil supérieur de l’énergie (CSE) le 17 décembre. Un projet d&#8217;arrêté met fin au complément de rémunération dit H16 pour la petite hydroélectricité institué en 2016. L’autorisation européenne pour cette aide d’Etat s’éteint à l",
-          "source": "GreenUnivers",
-          "url": "https://www.greenunivers.com/2026/12/tarif-dachat-hydro-h16-et-chaudieres-industrielles-hybrides-au-programme-du-cse-440606/",
+          "titre": "A 26 ans, il gagne plus de 300 000 euros par an chez Google, mais choisit de viv",
+          "analyse": "En vivant en colocation à Washington D.C. et en investissant près de 90 % de ses revenus, Charles Broomfield est sur le point d'atteindre l'indépendance financière bien avant ses 30 ans.",
+          "source": "JDN : Derniers contenus",
+          "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559209-a-26-ans-il-gagne-plus-de-300-000-euros/",
           "niveau": "moyen"
         },
         {
-          "titre": "Les documents de la semaine",
-          "analyse": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou en consultation, documents de régulation, études pertinentes",
-          "source": "GreenUnivers",
-          "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
+          "titre": "PME industrielles : pourquoi votre liste de prospects doit commencer dans votre ",
+          "analyse": "Une méthode pour choisir les donneurs d'ordres à prospecter à partir de la charge disponible, des familles de pièces et des capacités réelles de l'atelier.",
+          "source": "JDN : Derniers contenus",
+          "url": "https://www.journaldunet.com/management/commercial/1559687-pme-industrielles-pourquoi-votre-liste-de-prospects-doit-commencer-dans-votre-atelier/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Mesurer ses appels manqués en 10 minutes : la méthode pour un dirigeant de TPE",
+          "analyse": "Un relevé de sept jours suffit à savoir combien d'appels une TPE manque et combien ne sont jamais rappelés. La méthode en quatre étapes, avec les chiffres des éditeurs et leurs limites.",
+          "source": "JDN : Derniers contenus",
+          "url": "https://www.journaldunet.com/management/direction-generale/1559711-mesurer-ses-appels-manques-en-10-minutes-la-methode-pour-un-dirigeant-de-tpe/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Emploi des cadres : le \"marché caché\" est un mythe commode",
+          "analyse": "Les \" 70 % de postes jamais publiés \" n'ont pas de source. Le vrai défaut du marché : l'annonce arrive en dernier, alors que les signes d'un recrutement sont publics bien avant.",
+          "source": "JDN : Derniers contenus",
+          "url": "https://www.journaldunet.com/management/emploi-cadres/1559695-emploi-des-cadres-le-marche-cache-est-un-mythe-commode/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Ce que les assistants de code ont changé dans mes salles de formation",
+          "analyse": "Un code qui tourne ne prouve plus qu'un apprenant sait coder. Avec les assistants de code, la difficulté a changé de place en formation, et la façon d'évaluer un développeur doit suivre.",
+          "source": "JDN : Derniers contenus",
+          "url": "https://www.journaldunet.com/management/formation/1559471-ce-que-les-assistants-de-code-ont-change-dans-mes-salles-de-formation/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Présidentielle 2027 : ce qu’il faut retenir du débat sur l’IA avec Le Pen, Retai",
+          "analyse": "L’article Présidentielle 2027 : ce qu’il faut retenir du débat sur l’IA avec Le Pen, Retailleau, Attal, Philippe et Glucksmann est apparu en premier sur Maddyness - Le média pour comprendre l&#039;économie de demain.",
+          "source": "Maddyness - Le média pour comprendre l'économie de demain",
+          "url": "https://www.maddyness.com/2026/12/04/presidentielle-2027-ce-quil-faut-retenir-du-debat-sur-lia-avec-le-pen-retailleau-attal-philippe-et-glucksmann/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Fundora lève 5 millions d’euros pour financer son expansion aux États-Unis",
+          "analyse": "L&#8217;info. Fundora, une plateforme d&#8217;investissement en ligne dans le segment non cot&#233;, l&#232;ve 5 millions d&#8217;euros en fonds propres aupr&#232;s de family offices, dont celui de la famille Pariente (Naf Naf), ainsi que d&#8217;investisseurs professionnels.&#160;\nThe post Fundora ",
+          "source": "Fintech",
+          "url": "https://www.mind.eu.com/fintech/article/fundora-leve-5-millions-deuros-pour-financer-son-expansion-aux-etats-unis/",
           "niveau": "moyen"
         }
       ]
