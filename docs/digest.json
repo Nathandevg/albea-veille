@@ -1,8 +1,8 @@
 {
-  "date_fr": "Sunday 06 December 2026",
-  "compte_articles": 116,
+  "date_fr": "Monday 07 December 2026",
+  "compte_articles": 250,
   "compte_forts": 0,
-  "compte_moyens": 116,
+  "compte_moyens": 250,
   "synthese_jour": "Synthese IA non disponible (fallback). Consultez les articles ci-dessous.",
   "chiffres_cles": [],
   "sections": [
@@ -12,59 +12,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "EN DIRECT, présidentielle 2027 | Raphaël Glucksmann à Paris : la France « n’est ",
-          "analyse": "Olivier Faure, Karim Bouamrane, Yannick Jadot et Emmanuel Grégoire sont venus soutenir l’essayiste à l’occasion de son premier grand meeting. Marine Le Pen a pris la parole à Rome au cours du festival organisé par le parti de Giorgia Meloni.",
+          "titre": "Le récit du divorce entre Emmanuel Macron et la culture : « J’ai cru comme beauc",
+          "analyse": "Après dix années marquées par une présidentialisation exacerbée de la culture, le chef de l’Etat laisse derrière lui un ministère fragilisé par la valse des portefeuilles et des auteurs inquiets pour leurs droits face à l’intelligence artificielle.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-raphael-glucksmann-ambitionne-de-dynamiser-sa-campagne-lors-d-un-meeting-a-paris-fabien-roussel-tient-un-discours-dans-le-pas-de-calais-suivez-la-campagne_6818550_823448.html",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/07/le-recit-du-divorce-entre-emmanuel-macron-et-la-culture-j-ai-cru-comme-beaucoup-d-autres-qu-il-se-battrait-pour-des-questions-culturelles-on-s-est-trompes_6819155_3246.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Derrière l’affaire Nvidia, la bataille de l’espionnage s’accentue entre les Etat",
-          "analyse": "CIA d’un côté, sécurité d’Etat de l’autre… Les deux premières puissances mondiales s’observent de près. Avec des priorités divergentes : l’une entend percer les mystères du Parti communiste, l’autre rattraper son retard sur le plan technologique.",
+          "titre": "EN DIRECT : Sébastien Lecornu fait des annonces pour la jeunesse ; le RN ne cens",
+          "analyse": "Les députés RN voteront « évidemment contre ce budget », mais sans doute pas la censure, a laissé entendre Jordan Bardella, au journal télévisé de France 2.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/06/derriere-l-affaire-nvidia-la-bataille-de-l-espionnage-s-accentue-entre-les-etats-unis-et-la-chine_6818827_3210.html",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-discours-de-sebastien-lecornu-posez-vos-questions-a-anne-muxel-directrice-de-recherches-au-centre-de-recherches-politiques-de-sciences-po_6819113_823448.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Allemagne : les débuts chaotiques de l’extrême droite en Saxe-Anhalt, trois mois",
-          "analyse": "Le très populaire candidat de l’AfD, Ulrich Siegmund, se présente, mardi 8 décembre, au poste de ministre-président, sorte de chancelier régional, lors d’un scrutin à l’issue incertaine au parlement de ce petit Land situé dans l’ex-Allemagne de l’Est.",
+          "titre": "Jean-François Delfraissy, président du Comité consultatif national d’éthique : «",
+          "analyse": "Le professeur d’immunologie revient, dans un entretien au « Monde », sur l’avis publié lundi 7 décembre par l’organisation qu’il préside et qui insiste notamment sur la nécessité de mettre en place une « grande stratégie de prévention » à l’échelle nationale pour prendre en compte le vieillissement ",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/06/allemagne-les-debuts-chaotiques-de-l-extreme-droite-en-saxe-anhalt-trois-mois-apres-sa-victoire_6818775_3210.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/07/jean-francois-delfraissy-president-du-comite-consultatif-national-d-ethique-soigner-ne-suffit-plus-il-faut-prendre-le-virage-de-la-prevention_6819172_3224.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Dans les ports français, la grève des remorqueurs contre l’ouverture à la concur",
-          "analyse": "La Commission européenne demande à la France, à l’Italie et à l’Espagne de se mettre en conformité avec la législation européenne, en mettant fin à l’obligation de battre pavillon national pour les navires de remorquage.",
+          "titre": "L’Allemagne à la veille d’un scrutin historique qui pourrait porter au pouvoir l",
+          "analyse": "Arrivé en tête lors des élections régionales du 6 septembre, le candidat du parti Alternative für Deutschland pourrait être élu « ministre-président » du Land de Saxe-Anhalt, mardi 8 décembre.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/06/dans-les-ports-francais-la-greve-des-remorqueurs-contre-l-ouverture-a-la-concurrence-bloque-le-trafic-de-petroliers-chimiquiers-et-grands-porte-conteneurs_6818825_3234.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/07/l-allemagne-a-la-veille-d-un-scrutin-historique-qui-pourrait-porter-au-pouvoir-le-premier-dirigeant-regional-issu-de-l-extreme-droite_6819157_3210.html",
           "niveau": "moyen"
         },
         {
-          "titre": "« Parler de ma rupture m’a permis de valider ma période d’essai » : quand la vie",
-          "analyse": "Relations familiales, santé, vie amoureuse… Au travail, les confidences peuvent rapprocher ou permettre de débloquer une situation. Si certains jeunes cadres attendent de la part de leur manageur écoute et compréhension, comment trouver la bonne distance ?",
+          "titre": "Présidentielle 2027 : Jean-Luc Mélenchon et Marine Le Pen assument la conflictua",
+          "analyse": "A l’invitation de l’Association de la presse présidentielle, huit candidats à l’élection ont défendu, lundi à Paris, leurs conceptions de la liberté d’informer, de l’indépendance des journalistes et du pluralisme des médias.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/campus/article/2026/12/06/parler-de-ma-rupture-m-a-permis-de-valider-ma-periode-d-essai-quand-la-vie-privee-s-invite-au-bureau_6818802_4401467.html",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/07/presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-assument-la-conflictualite-avec-les-journalistes-lors-du-grand-oral-devant-la-presse_6819161_3234.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Aux Transmusicales de Rennes, les traditions bretonnes, basques et marocaines s’",
-          "analyse": "Toujours à l’avant-garde des musiques émergentes, le festival rennais, qui s’achève dimanche, a accueilli une myriade d’artistes venus du monde entier et puisant dans leurs racines pour les mêler à des influences contemporaines.",
+          "titre": "JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très inc",
+          "analyse": "Le gouvernement et le comité d’organisation de la compétition ont annoncé, lundi 7 décembre, que le bilan carbone des Jeux olympiques et paralympiques d’hiver 2030 dans les Alpes françaises serait le plus bas jamais enregistré. Un plan prometteur qui peine à convaincre.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/06/aux-transmusicales-de-rennes-les-traditions-bretonnes-basques-et-marocaines-s-offrent-une-nouvelle-jeunesse_6818815_3246.html",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/07/jo-d-hiver-2030-une-feuille-de-route-environnementale-ambitieuse-mais-tres-incomplete_6819165_3244.html",
           "niveau": "moyen"
         },
         {
-          "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle les Etats-Unis à accen",
-          "analyse": "« Nous avons besoin d’un soutien fort et d’une forte pression sur Poutine. Cela brisera son moral et détruira sa tactique », a déclaré le président ukrainien dans un entretien au média américain Newsmax.",
+          "titre": "EN DIRECT, guerre en Ukraine : « Nous avons besoin d’une paix fiable et d’une Eu",
+          "analyse": "Le président ukrainien, qui a rencontré lundi le premier ministre britannique, Andy Burnham, a plaidé pour une Europe pleinement associée aux discussions visant à mettre fin à la guerre.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-les-etats-unis-a-accentuer-la-pression-sur-vladimir-poutine_6818765_3210.html",
+          "url": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-quinze-morts-et-122-blesses-dans-l-oblast-de-kharkiv-en-une-semaine_6818765_3210.html",
           "niveau": "moyen"
         },
         {
-          "titre": "En Algérie, la célèbre journaliste Hadda Hazem condamnée à de la prison ferme po",
-          "analyse": "Hadda Hazem, directrice du quotidien arabophone « El Fadjr », a été condamnée à une peine d’un an de prison ferme pour s’être opposée aux « Hommes de l’aube ». Cette campagne, lancée sur les réseaux sociaux dans plusieurs pays, dont l’Algérie, incite les enfants et les adolescents à se rendre dans l",
+          "titre": "Pauvreté en France : la redistribution a permis de protéger 4,1 millions de pers",
+          "analyse": "Sans ce mécanisme de solidarité basé sur les aides sociales et la fiscalité directe, quelque 13,9 millions de personnes auraient été considérées comme vivant en dessous du seuil de pauvreté en France en 2024, contre 9,8 millions, selon les dernières données de l’Insee.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/06/en-algerie-une-celebre-journaliste-condamnee-a-de-la-prison-ferme-pour-avoir-regrette-que-des-enfants-soient-incites-a-se-rendre-a-l-aube-dans-les-mosquees_6818828_3212.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/07/pauvrete-en-france-la-redistribution-a-permis-de-proteger-4-1-millions-de-personnes-en-2024-selon-la-drees_6819159_3224.html",
           "niveau": "moyen"
         }
       ]
@@ -75,17 +75,24 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on in",
-          "analyse": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
-          "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+          "titre": "Bartleby newsletter: Agents are even more irritating than people",
+          "analyse": "Andrew Palmer, our Bartleby columnist, on the role of AI in justice and management",
+          "source": "Business",
+          "url": "https://www.economist.com/business/2026/12/07/bartleby-newsletter-agents-are-even-more-irritating-than-people",
           "niveau": "moyen"
         },
         {
-          "titre": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-          "analyse": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
+          "titre": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+          "analyse": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees",
+          "analyse": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.",
+          "source": "MarketWatch.com - Top Stories",
+          "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
@@ -96,31 +103,17 @@
           "niveau": "moyen"
         },
         {
-          "titre": "Analysts see record S&P 500 earnings next year. But history shows they tend to o",
-          "analyse": "Earnings are due from Adobe and Broadcom this week.",
+          "titre": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+          "analyse": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "I have a $700,000 investment account. My adviser wants me to sell my mutual fund",
-          "analyse": "“I’ve read that this strategy is not always as successful as it sounds.”",
+          "titre": "Two reasons CoreWeave and other neocloud stocks are falling on Monday",
+          "analyse": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "My husband covers his dad’s housing costs while his sister lives there rent-free",
-          "analyse": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-          "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. ",
-          "analyse": "“She had unmonitored access to their entire estate but denied taking anything.”",
-          "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
@@ -128,6 +121,13 @@
           "analyse": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
           "source": "MarketWatch.com - Top Stories",
           "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, acco",
+          "analyse": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
+          "source": "MarketWatch.com - Top Stories",
+          "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
           "niveau": "moyen"
         }
       ]
@@ -138,59 +138,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Acheter ou faire construire : Comment estimer son budget avant de chercher un bi",
-          "analyse": "Le prix du logement ou du terrain n’est que la partie visible de votre budget immobilier. Frais de notaire, raccordements, travaux, crédit : quelles dépenses anticiper avant de vous lancer ?\nCet article Acheter ou faire construire : Comment estimer son budget avant de chercher un bien ? est apparu e",
-          "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/06/budget-achat-immobilier-construction/",
+          "titre": "La SCPI Épargne Pierre Europe réalise trois acquisitions pour 59M€ AEM",
+          "analyse": "La SCPI Épargne Pierre Europe acquiert trois actifs au Royaume-Uni et aux Pays-Bas dans les secteurs de l’éducation, du commerce et de la logistique.",
+          "source": "MeilleureSCPI.com",
+          "url": "https://www.meilleurescpi.com/actualites/la-scpi-epargne-pierre-europe-realise-trois-acquisitions-pour-59-meur-aem/",
           "niveau": "moyen"
         },
         {
-          "titre": "Crédit immobilier : Les prêts à taux fixe vont-ils disparaître en France ?",
-          "analyse": "Vers la fin des crédits immobiliers à taux fixe en France ? Le patron du Crédit Agricole évoque une menace très sérieuse à l’horizon 2032. Pourquoi les banques s’inquiètent, ce qu’en dit Bercy et ce que cela pourrait changer pour les emprunteurs.\nCet article Crédit immobilier : Les prêts à taux fixe",
-          "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/06/credit-immobilier-fin-taux-fixe/",
+          "titre": "SCPI Sofidynamic : quels sont les faits marquants du 3T 2026 ?",
+          "analyse": "SCPI Sofidynamic au 3T 2026 : 37,1 M€ investis, première acquisition au Royaume-Uni, dividendes mensuels et nouvelles modalités de souscription.",
+          "source": "MeilleureSCPI.com",
+          "url": "https://www.meilleurescpi.com/actualites/scpi-sofidynamic-quels-sont-les-faits-marquants-du-3t/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier locatif : Faut-il vendre son studio pour investir en SCPI ?",
-          "analyse": "Votre studio vous rapporte 4,8 % de rendement brut ? Une fois les charges et les travaux déduits, il pourrait ne plus vous rapporter que 3 %. Faut-il pour autant le vendre pour investir en SCPI ? Emmanuel Saubesty (SCPI-Cashback.fr) vous aide à faire les comptes.\nCet article Immobilier locatif : Fau",
-          "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/06/immobilier-locatif-faut-il-vendre-son-studio-pour-investir-en-scpi/",
+          "titre": "SCPI Remake Live : un actif commercial de 5,9 M€ acquis à Cassola",
+          "analyse": "La SCPI Remake Live acquiert un commerce exploité par Eurobrico en Italie, avec une durée ferme résiduelle du bail de 20 ans.",
+          "source": "MeilleureSCPI.com",
+          "url": "https://www.meilleurescpi.com/actualites/scpi-remake-live-un-actif-commercial-de-5-9-meur-acquis-a-cassola/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier : Laforêt collecte vos vêtements pour aider les candidats à l’embauch",
-          "analyse": "Une veste ou une chemise que vous ne portez plus ? Jusqu’au 31 décembre, les agences Laforêt participantes collectent des tenues professionnelles pour La Cravate Solidaire. L’association les offre à des personnes qui préparent un entretien d’embauche.\nCet article Immobilier : Laforêt collecte vos vê",
-          "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/06/immobilier-laforet-collecte-vos-vetements-pour-aider-les-candidats-a-lembauche/",
+          "titre": "Logement ancien en 2027 : taux en hausse, transactions et prix en repli",
+          "analyse": "Après une année 2026 à deux vitesses, BPCE L&#8217;Observatoire prévoit pour 2027 un marché du logement ancien en repli. Le coût du crédit remonte, les transactions reculent et les prix baissent, tandis que la promotion neuve peine à se relancer. Le marché de l&#8217;ancien a tenu, avec un peu plus ",
+          "source": "Pierrepapier.fr",
+          "url": "https://pierrepapier.fr/marche-immobilier/logement-ancien-en-2027-taux-en-hausse-transactions-et-prix-en-repli/",
           "niveau": "moyen"
         },
         {
-          "titre": "Offre d’achat immobilier : Quels documents faut-il fournir ?",
-          "analyse": "Attestation de la banque, pièce d’identité, bulletins de salaire… Que faut-il vraiment joindre à une offre d’achat ? Voici ce que vous pouvez envoyer au vendeur et ce qu’il vaut mieux réserver à la banque.\nCet article Offre d’achat immobilier : Quels documents faut-il fournir ? est apparu en premier",
-          "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/06/documents-offre-achat/",
+          "titre": "Euryale Lab lance son premier Prix de thèse « Santé et ville(s) »",
+          "analyse": "Euryale Lab, association adossée au Groupe Euryale, lance son premier Prix de thèse « Santé et ville(s) », doté de 5 000 euros pour récompenser des travaux sur l&#8217;accès aux soins dans les territoires. Une recherche ancrée dans les territoires Le Prix distingue des travaux de jeunes chercheurs s",
+          "source": "Pierrepapier.fr",
+          "url": "https://pierrepapier.fr/communique/euryale-lab-lance-son-premier-prix-de-these-sante-et-villes/",
           "niveau": "moyen"
         },
         {
-          "titre": "Crédit immobilier : 6 idées reçues à laisser sous le sapin",
-          "analyse": "Vous pensez qu’un crédit auto, un CDD ou un achat en solo suffit à faire tomber votre projet immobilier ? CAFPI démonte six idées reçues à laisser sous le sapin avant de faire vos comptes pour 2027.\nCet article Crédit immobilier : 6 idées reçues à laisser sous le sapin est apparu en premier sur MySw",
+          "titre": "Agents immobiliers : « Faîtes chauffer vos téléphones pour sauver la loi logemen",
+          "analyse": "« C’est le moment de faire chauffer les téléphones, de faire chauffer les SMS ». À quelques heures du retour de la loi logement à l’Assemblée nationale, Vincent Jeanbrun appelle les agents immobiliers à la mobilisation. Pour le ministre, deux années sont en jeu.\nCet article Agents immobiliers : « Fa",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/06/credit-immobilier-6-idees-recues-a-laisser-sous-le-sapin/",
+          "url": "https://www.mysweetimmo.com/2026/12/07/loi-logement-jeanbrun-mobilisation-agents-immobiliers/",
           "niveau": "moyen"
         },
         {
-          "titre": "Cafards, rats, souris en copropriété : Pourquoi traiter son seul appartement ne ",
-          "analyse": "Vous faites traiter votre appartement contre les cafards, mais ils reviennent ? Et si le problème venait de votre immeuble ? Nicolas Pereira, gérant d’EFAA, explique comment sortir du cercle vicieux des infestations.\nCet article Cafards, rats, souris en copropriété : Pourquoi traiter son seul appart",
+          "titre": "RENT 2026 : « On a tous été mal éduqués à l’immobilier », Nicolas Jeffs",
+          "analyse": "Acheter un logement, un placement sans risque ? Plus depuis cinq ans. Au micro de Baptiste Julien Blandet pour Mon Podcast Immo, l'agent immobilier Nicolas Jeffs alerte les acheteurs de 2018-2022 et dit à ses confrères comment se démarquer.\nCet article RENT 2026 : « On a tous été mal éduqués à l&rsq",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/06/nuisibles-copropriete-cafards-rats-souris/",
+          "url": "https://www.mysweetimmo.com/2026/12/07/nicolas-jeffs-agent-immobilier-expertise-dpe/",
           "niveau": "moyen"
         },
         {
-          "titre": "RENT 2026 – IA immobilière : « Les portails n’existeront plus », Stéphane Anfoss",
-          "analyse": "« Dans quatre ans, les portails n'existeront plus, ou plus sous cette forme-là. » Au micro d'Ariane Artinian pour Mon Podcast Immo, Stéphane Anfosso (Figaro Classifieds) dit ce que l'IA change pour les acheteurs et les professionnels.\nCet article RENT 2026 – IA immobilière : « Les portails n&rsquo;e",
+          "titre": "Recherche immobilière : SeLoger affiche la carte scolaire dans ses annonces",
+          "analyse": "De quel collège dépend le logement que vous venez de repérer ? SeLoger affiche désormais le collège public de secteur sur ses annonces, et aussi l’école élémentaire publique sur certaines fiches. Voici où trouver l’information pour comparer deux adresses avant de visiter.\nCet article Recherche immob",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/06/fin-portails-immobiliers-agents-ia-stephane-anfosso/",
+          "url": "https://www.mysweetimmo.com/2026/12/07/recherche-immobiliere-seloger-affiche-la-carte-scolaire-dans-ses-annonces/",
           "niveau": "moyen"
         }
       ]
@@ -201,59 +201,185 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Paris rend hommage et donne une avenue à Malik Oussekine, tué par la police il y",
-          "analyse": "\"Pour qu&#039;on ne meure plus à 20 ans dans les rues de Paris\": le maire de la capitale Emmanuel Grégoire a rendu un vibrant hommage dimanche à Malik Oussekine, jeune étudiant français d&#039;origine algérienn...",
+          "titre": "Détention prolongée d'un Letton pour le boîtier espion sur un ferry",
+          "analyse": "Cybercriminalité lambda ou manipulation d&#039;une puissance étrangère ? Dans l&#039;attente de la résolution du mystère, la justice française a prolongé la détention provisoire d&#039;un suspect letton dans l&#039;affai...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/paris-rend-hommage-et-donne-une-avenue-a-malik-oussekine-tue-par-la-police-il-y-a-40-ans-144403",
+          "url": "https://www.notretemps.com/depeches/detention-prolongee-d-un-letton-pour-le-boitier-espion-sur-un-ferry-144505",
           "niveau": "moyen"
         },
         {
-          "titre": "À Paris, Raphaël Glucksmann joue gros pour son premier meeting",
-          "analyse": "Deux mois après sa victoire à la primaire de la gauche social-démocrate, Raphaël Glucksmann espère une démonstration de force et mobiliser les socialistes dimanche pour son premier meeting à Paris, vé...",
+          "titre": "Donner 100 000 euros à son enfant sans payer aucun impôt: c'est encore possible ",
+          "analyse": "Jusqu&#039;au 31 décembre 2026, vous pouvez donner de l&#039;argent à vos descendants sans payer de droits de donation, sous certaines conditions. Cet argent doit servir à financer l&#039;achat ou la construction d&#039;une résidence principale. Chaque donateur peut verser jusqu&#039;à 100 000 euros",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/a-paris-raphael-glucksmann-joue-gros-pour-son-premier-meeting-144399",
+          "url": "https://www.notretemps.com/droit-argent/succession/donner-100-000-euros-a-son-enfant-sans-payer-aucun-impot-c-est-encore-possible-jusqu-au-31-decembre-2026-144485",
           "niveau": "moyen"
         },
         {
-          "titre": "Collectés, triés, recyclés : les jouets usagés visent le zéro déchet",
-          "analyse": "\"Aucun jouet ne doit finir à la poubelle\" : du bac de collecte à l&#039;usine de recyclage du plastique, des tonnes de jouets usagés échappent en France à l&#039;enfouissement et sont revalorisés pour réintégre...",
+          "titre": "De nouvelles mesures pour les lycéens et étudiants, sans satisfaire toutes les o",
+          "analyse": "Le gouvernement a annoncé lundi une batterie de nouvelles mesures pour répondre à la crise lycéenne et étudiante, afin notamment d&#039;alléger les emplois du temps en première, créer 30.000 places à l&#039;uni...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/collectes-tries-recycles-les-jouets-usages-visent-le-zero-dechet-144401",
+          "url": "https://www.notretemps.com/depeches/de-nouvelles-mesures-pour-les-lyceens-et-etudiants-sans-satisfaire-toutes-les-organisations-de-jeunesse-144476",
           "niveau": "moyen"
         },
         {
-          "titre": "Deux ans après le cyclone Chido, la reconstruction de Mayotte avance difficileme",
-          "analyse": "Il y a deux ans, le cyclone Chido ravageait l&#039;appartement de Rachka Daoud, à Mayotte. Faux plafond imbibé d&#039;eau, carrelage cassé, mobilier détruit ont rendu son logement inhabitable à Hauts-Vallons, d...",
+          "titre": "Une formation gratuite pour aider vos proches à maîtriser le numérique",
+          "analyse": "Vous voudriez accompagner un parent ou un proche dans la prise en main des outils numériques, mais vous ne savez pas bien comment faire? Que vous soyez professionnel du grand âge ou particulier nous vous proposons de saisir l&#039;offre gratuite de l&#039;association Les Astroliens. Explications.",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/deux-ans-apres-le-cyclone-chido-la-reconstruction-de-mayotte-avance-difficilement-144402",
+          "url": "https://www.notretemps.com/high-tech/internet/une-formation-gratuite-pour-aider-vos-proches-a-maitriser-le-numerique-144499",
           "niveau": "moyen"
         },
         {
-          "titre": "Assurance vie: on vous fait miroiter un meilleur taux si vous prenez plus de ris",
-          "analyse": "Les autorités ont récemment épinglé certains assureurs pour leur pratique consistant à majorer le rendement des fonds en euros en contrepartie d&#039;un investissement dans des unités de compte. Elle a rappelé l&#039;importance de ne pas pousser les épargnants à prendre plus de risque.",
+          "titre": "Le groupe belge Rossel devient le propriétaire unique de 20 Minutes",
+          "analyse": "Le groupe belge Rossel a annoncé lundi avoir finalisé l&#039;acquisition de la totalité du capital du média en ligne 20 Minutes, actant la sortie de son actionnariat du groupe SIPA Ouest-Fran...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/droit-argent/assurance/assurance-vie-on-vous-fait-miroiter-un-meilleur-taux-si-vous-prenez-plus-de-risque-la-banque-de-france-met-en-garde-144358",
+          "url": "https://www.notretemps.com/depeches/le-groupe-belge-rossel-devient-le-proprietaire-unique-de-20-minutes-144497",
           "niveau": "moyen"
         },
         {
-          "titre": "Skyr, saumon, myrtilles... connaissez-vous les bienfaits du régime nordique?",
-          "analyse": "Souvent comparé au régime méditerranéen, le régime nordique privilégie une alimentation locale, de saison et riche en nutriments. Quels sont ses bienfaits pour la santé? On fait le point.",
+          "titre": "Sur fond d'hostilité aux médias, Le Pen et Mélenchon revendiquent le droit à la ",
+          "analyse": "Les deux candidats donnés favoris par les sondages, Marine Le Pen et Jean-Luc Mélenchon, connus pour leurs relations tumultueuses avec les médias, ont revendiqué avec vigueur le droit de critiquer les...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/sante-bien-etre/nutrition/skyr-saumon-myrtilles-connaissez-vous-les-bienfaits-du-regime-nordique-141523",
+          "url": "https://www.notretemps.com/depeches/sur-fond-d-hostilite-aux-medias-le-pen-et-melenchon-revendiquent-le-droit-a-la-critique-144477",
           "niveau": "moyen"
         },
         {
-          "titre": "Carburant moins cher : E85, électrique, hybride… quelle solution vous fera vraim",
-          "analyse": "E85, électrique, hybride: quelle énergie réduit vraiment votre budget voiture? Prix au litre, coût aux 100 km, conversion, recharge et entretien… Voici les calculs et vérifications à faire avant de choisir.",
+          "titre": "Affaire Deranque : la pression monte sur Raphaël Arnault, LFI fait bloc",
+          "analyse": "Les appels à la démission du député Raphaël Arnault se multiplient depuis de nouvelles révélations dans l&#039;affaire de la mort de Quentin Deranque, mais La France insoumise fait bloc derrière lui.Après...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/vie-pratique/voiture/carburant-moins-cher-e85-electrique-hybride-quelle-solution-vous-fera-vraiment-economiser-141351",
+          "url": "https://www.notretemps.com/depeches/affaire-deranque-la-pression-monte-sur-raphael-arnault-lfi-fait-bloc-144494",
           "niveau": "moyen"
         },
         {
-          "titre": "Guillaume de Tonquédec: \"Si ma parole vous fait du bien, on aura tous gagné\"",
-          "analyse": "À peine sorti en librairie, son récit est déjà un succès, adapté au théâtre. Dans Ta mère et moi, Guillaume de Tonquédec se livre sans fard sur les maladies qui touchent si durement ses parents, et sur son rôle d&#039;aidant. Transparaissent surtout la tendresse d&#039;un fils et la force d&#039;un ",
+          "titre": "A Notre-Dame, six vitraux controversés dévoilés sous l'oeil d'Emmanuel Macron",
+          "analyse": "Emmanuel Macron s&#039;est rendu lundi matin à Notre-Dame de Paris pour le dévoilement de six vitraux contemporains censés incarner la \"renaissance\" de cet édifice emblématique après l&#039;incendie dévastateur...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/famille/autonomie/guillaume-de-tonquedec-si-ma-parole-vous-fait-du-bien-on-aura-tous-gagne-140508",
+          "url": "https://www.notretemps.com/depeches/a-notre-dame-six-vitraux-controverses-devoiles-sous-l-oeil-d-emmanuel-macron-144408",
+          "niveau": "moyen"
+        }
+      ]
+    },
+    {
+      "titre": "Finance_Pro",
+      "icone": "📰",
+      "niveau_global": "moyen",
+      "items": [
+        {
+          "titre": "Invesco 2027 : diversifier au-delà de l’IA dans un marché toujours concentré",
+          "analyse": "Les marchés actions abordent 2027 avec une concentration persistante autour d&rsquo;un nombre restreint de valeurs technologiques liées à l&rsquo;IA. Invesco publie ses perspectives 2027 sous le titre Un univers d&rsquo;investissement qui s&rsquo;élargit, avec sept analyses de ses équipes de gestion",
+          "source": "Finyear",
+          "url": "https://finyear.com/invesco-2027-diversifier-au-dela-de-lia-dans-un-marche-toujours-concentre/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Lawderis Avocats conceille CICLAD dans le cadre de son entrée au capital de SELV",
+          "analyse": "Lawderis Avocats a conseillé CICLAD, au travers de son fonds Si Vis Pacem dédié aux PME de la base industrielle et technologique de défense française, à l’occasion de son entrée majoritaire au capital de SELVA, spécialiste de la conception et de la fabrication de cartes et systèmes électroniques.\nFo",
+          "source": "Finyear",
+          "url": "https://finyear.com/lawderis-avocats-conceille-ciclad-dans-le-cadre-de-son-entree-au-capital-de-selva/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "École polytechnique et Bank of America lancent la chaire IA-finance AIDA-F",
+          "analyse": "L&rsquo;École polytechnique, la Fondation de l&rsquo;École polytechnique et Bank of America ont signé le 3 décembre, en marge du salon Adopt AI au Grand Palais, une chaire de mécénat intitulée « Intelligence Artificielle et Données Augmentées » (AIDA-F). Elle est consacrée aux applications de l&rsqu",
+          "source": "Finyear",
+          "url": "https://finyear.com/ecole-polytechnique-et-bank-of-america-lancent-la-chaire-ia-finance-aida-f/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Goldman Sachs AM 2027 : taux réels à 2,9 %, le prix du risque est redevenu exige",
+          "analyse": "Il y a dix ans, le cash ne rapportait rien. Les obligations souveraines offraient des rendements réels négatifs. Dans ce contexte, prendre du risque ne coûtait presque rien. Ce régime est révolu.\nDepuis la remontée des taux amorcée en 2022, amplifiée par la compétition pour le capital entre gouverne",
+          "source": "Finyear",
+          "url": "https://finyear.com/goldman-sachs-am-2027-taux-reels-a-29-le-prix-du-risque-est-redevenu-exigeant/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "L’IA entre dans son ère crédit : 600 Md$ d’émissions attendus en 2027",
+          "analyse": "Pendant deux ans, l&rsquo;IA s&rsquo;est financée elle-même. Les hyperscalers généraient assez de trésorerie pour payer les puces, les centres de données et les raccordements électriques. Cette période est terminée.\nSelon les Perspectives 2027 de Goldman Sachs Asset Management, les plus grands acteu",
+          "source": "Finyear",
+          "url": "https://finyear.com/lia-entre-dans-son-ere-credit-600-md-demissions-attendus-en-2027/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Goldman Sachs AM : en 2027, le risque doit se justifier face aux taux réels",
+          "analyse": "Goldman Sachs Asset Management publie ses Perspectives d&rsquo;investissement 2027, intitulées Up and Over. Le titre résume le diagnostic : la barre pour justifier un risque supplémentaire est plus haute qu&rsquo;elle ne l&rsquo;a été depuis la crise financière de 2008.\nLe rendement réel à 10 ans de",
+          "source": "Finyear",
+          "url": "https://finyear.com/goldman-sachs-am-en-2027-le-risque-doit-se-justifier-face-aux-taux-reels/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Seturion lève un tour mené par Nasdaq Ventures avec 9 grandes banques",
+          "analyse": "Seturion, la plateforme paneuropéenne de règlement-livraison numérique fondée par Boerse Stuttgart Group, annonce la clôture d&rsquo;un tour de table mené par Nasdaq Ventures. BNP Paribas, BNY, DekaBank, flatexDEGIRO, Lang & Schwarz, Morgan Stanley, SBI Group et Société Générale participent à l&rsqu",
+          "source": "Finyear",
+          "url": "https://finyear.com/seturion-leve-un-tour-mene-par-nasdaq-ventures-avec-9-grandes-banques/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "ATOZ Tax Advisers s’associe à ICG et ouvre un bureau à Londres",
+          "analyse": "ATOZ Tax Advisers annonce un partenariat avec ICG (LSE : ICG) dans le cadre de sa stratégie d&rsquo;expansion européenne et moyen-orientale. Le gestionnaire d&rsquo;actifs alternatifs, qui gère 145 milliards de dollars d&rsquo;actifs sous gestion, entre au capital d&rsquo;ATOZ Tax Advisers en tant q",
+          "source": "Finyear",
+          "url": "https://finyear.com/atoz-tax-advisers-sassocie-a-icg-et-ouvre-un-bureau-a-londres/",
+          "niveau": "moyen"
+        }
+      ]
+    },
+    {
+      "titre": "ESG",
+      "icone": "🌱",
+      "niveau_global": "moyen",
+      "items": [
+        {
+          "titre": "Bonnes pratiques CSRD : des objectifs alignés sur la taxonomie chez Dassault Sys",
+          "analyse": "Chez Dassault Systèmes, la transition repose sur deux jambes. La première, assez classique, s’appuie sur la réduction de l’empreinte carbone du groupe sur ses trois scopes, avec des objectifs à court-terme validés par l’initiative Science based targets (SBTi). Le géant des logiciels, qui visait la n",
+          "source": "Novethic",
+          "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/bonnes-pratiques-csrd-des-objectifs-alignes-sur-la-taxonomie-chez-dassault-systemes-2-3",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Say on climate : l’essoufflement d’un dispositif pourtant apprécié des investiss",
+          "analyse": "Le soufflé semble retomber peu à peu. De moins en moins d’entreprises proposent à leurs actionnaires de voter sur leurs plans de transition, avec seulement 18 résolutions Say on climate déposées lors de la saison des assemblées générales 2026, contre 29 l’année précédente. Une réelle perte de dynami",
+          "source": "Novethic",
+          "url": "https://www.novethic.fr/finance-durable/engagement-actionnarial/say-on-climate-lessoufflement-dun-dispositif-pourtant-apprecie-des-investisseurs",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Turbopoulets : le double discours de LDC sur le bien-être animal devant la justi",
+          "analyse": "Dans quelques jours, le groupe LDC, leader européen et français de la volaille, devra aiguiser ses arguments devant le juge au sujet du nouveau logo qu’il vient de lancer. LDC, ce nom ne vous dit peut-être rien, mais ses produits sont ultra-présents dans les rayons de nos supermarchés&#160;: Le Gaul",
+          "source": "Novethic",
+          "url": "https://www.novethic.fr/environnement/biodiversite/turbopoulets-le-double-discours-de-ldc-sur-le-bien-etre-animal-devant-la-justice",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "L’électricité au plus haut de l’année, à l’inverse des stocks de gaz [Marchés]",
+          "analyse": "L&#8217;équilibre du système électrique est mis à rude épreuve. Les prix spot ont atteint en France leur plus haut niveau depuis le début de l&#8217;année : en moyenne à 285 €/MWh la semaine dernière avec un pic à 397 €/MWh le 4 décembre, « journée la plus&#160; : \nL’article L&rsquo;électricité au p",
+          "source": "GreenUnivers",
+          "url": "https://www.greenunivers.com/2026/12/lelectricite-au-plus-haut-de-lannee-a-linverse-des-stocks-de-gaz-marches-440854/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Alpiq conclut plusieurs PPA avec de plus petits acheteurs",
+          "analyse": "&#160;Le fournisseur et agrégateur Alpiq vient de conclure plusieurs PPA, en s’approvisionnant auprès de centrales éoliennes et solaires, dont\nL’article Alpiq conclut plusieurs PPA avec de plus petits acheteurs est apparu en premier sur GreenUnivers.",
+          "source": "GreenUnivers",
+          "url": "https://www.greenunivers.com/2026/12/alpiq-conclut-plusieurs-ppa-avec-de-plus-petits-acheteurs-440888/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Eolien en mer : la révision des contrats est un enjeu pour RTE",
+          "analyse": "«&#160;On réduit la contribution nette au budget de l’Etat de ces appels d’offres pour tenir compte de l’augmentation des coûts », générée notamment par la guerre en Ukraine. C’est ainsi que\nL’article Eolien en mer : la révision des contrats est un enjeu pour RTE est apparu en premier sur GreenUnive",
+          "source": "GreenUnivers",
+          "url": "https://www.greenunivers.com/2026/12/eolien-en-mer-la-revision-des-contrats-est-un-enjeu-pour-rte-440821/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Une semaine déterminante pour la relance du nucléaire",
+          "analyse": "Emmanuel Macron se penche à nouveau sur le nucléaire. Ce 8 décembre, le Président de la République organisera à l’Élysée un Conseil de politique nucléaire, vraisemblablement le dernier de son mandat. L&#8217;évènement, qui réunira les ministres concernés, est un jalon\nL’article Une semaine détermina",
+          "source": "GreenUnivers",
+          "url": "https://www.greenunivers.com/2026/12/une-semaine-determinante-pour-la-relance-du-nucleaire-440815/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Présidentielle : l’état-major « énergie » de David Lisnard",
+          "analyse": "Article modifié le 07/12/2026* Nucléaire, hydroélectricité, énergies renouvelables, géothermie, prix de l’électricité. Plus le candidat à l’élection présidentielle David Lisnard avance dans les sondages, plus son programme est attendu. GreenUnivers publie une analyse en deux volets sur la constructi",
+          "source": "GreenUnivers",
+          "url": "https://www.greenunivers.com/2026/12/presidentielle-letat-major-energie-de-david-lisnard-440767/",
           "niveau": "moyen"
         }
       ]
@@ -264,24 +390,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Les banques vont être obligées de verser 120 euros en moyenne à plusieurs millio",
-          "analyse": "Toutes les banques en France vont adresser un versement à l'ensemble des épargnants qui possèdent un livret d'épargne règlementé.",
-          "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559707-hf1-versement-banque-livret/",
+          "titre": "TESLA et SPACEX mettent fin à leurs discussions de fusion faute d’accord sur la ",
+          "analyse": "TESLA et SPACEX mettent fin à leurs discussions de fusion faute d’accord sur la valorisation",
+          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
+          "url": "https://www.frenchweb.fr/breaking-news/tesla-et-spacex-mettent-fin-a-leurs-discussions-de-fusion-faute-d-accord-sur-la-valorisation/cd0564bd-c098-4de7-b6b0-89e40d154a31?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
           "niveau": "moyen"
         },
         {
-          "titre": "Les sénateurs ne veulent plus rembourser les Français tous les deux ans pour leu",
-          "analyse": "Le Sénat a voté, dans le projet de loi de financement de la sécurité sociale pour l'année 2027, des mesures relatives à la prise en charge des lunettes des Français.",
-          "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559541-rv1-lunettes-remboursement/",
+          "titre": "FRICHTI : salariés aux prud’hommes, indépendants au pénal ?",
+          "analyse": "CODE OF POWER · Richard Menneveux · 07/12/2026Accès réservé — consultez les conditions sur FrenchWebDes anciens livreurs de FRICHTI ont été reconnus salariés par les prud’hommes. Le 2 décembre, le tribunal correctionnel de Paris a toutefois relaxé les deux anciens dirigeants de la plateforme. Pour c",
+          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
+          "url": "https://www.frenchweb.fr/frichti-salaries-aux-prud-hommes-independants-au-penal/900000097?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
           "niveau": "moyen"
         },
         {
-          "titre": "Imposer l'anglais comme langue de travail en France, est-ce légal ?",
-          "analyse": "L'anglais gagne du terrain dans les entreprises, mais la loi Toubon continue d'imposer le français pour tout document qui engage le salarié.",
+          "titre": "L'objet média durable : le nouveau levier de croissance des entreprises du numér",
+          "analyse": "TOPICS INDEX · Topics Index · 07/12/2026Lire l’article sur FRENCHWEB.FR →Depuis 2008, FrenchWeb décrypte la tech et l’innovation.Recevoir la sélection FrenchWeb par e-mail →",
+          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
+          "url": "https://www.frenchweb.fr/l-objet-media-durable-le-nouveau-levier-de-croissance-des-entreprises-du-numerique/900000096?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "SEO/GEO : Quand GOOGLE répond, que vaut encore le clic en 2027?",
+          "analyse": "MARKETING IRL · Richard Menneveux · 07/12/2026Les assistants IA peuvent faire entrer une marque dans la sélection d’un acheteur avant sa première visite sur un site marchand. Dans cet entretien avec FRENCHWEB, Alban Renard et Julien Vottero reviennent sur les enseignements SEO et GEO de 2026, de la ",
+          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
+          "url": "https://www.frenchweb.fr/seo-geo-quand-google-repond-que-vaut-encore-le-clic-en-2027/900000095?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Whop, Vyro, agences américaines : quelles alternatives françaises pour vos campa",
+          "analyse": "TOPICS INDEX · Topics Index · 07/12/2026Lire l’article sur FRENCHWEB.FR →Depuis 2008, FrenchWeb décrypte la tech et l’innovation.Recevoir la sélection FrenchWeb par e-mail →",
+          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
+          "url": "https://www.frenchweb.fr/whop-vyro-agences-americaines-quelles-alternatives-francaises-pour-vos-campagnes-de-clipping-en-2027/900000094?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Contre toute attente, la fonction trésorerie s'est enfin mise à l'IA",
+          "analyse": "Contre toute attente, la trésorerie d'entreprise s'est mise à l'IA. Cash forecasting, détection de fraude, reporting : l'accélération est réelle.",
           "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/management/emploi-cadres/1559743-imposer-l-anglais-comme-langue-de-travail-en-france-est-ce-legal/",
+          "url": "https://www.journaldunet.com/fintech/1547863-alex/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "\"Notre employé IA Viktor deviendra le mode de gestion par défaut des entreprises",
+          "analyse": "L'américain Viktor lève 100 millions de dollars pour développer son \"employé IA\". Son CEO et cofondateur détaille au JDN le fonctionnement de l'agent et sa vision des entreprises de demain.",
+          "source": "JDN : Derniers contenus",
+          "url": "https://www.journaldunet.com/intelligence-artificielle/1559891-nous-voulons-faire-de-notre-employe-ia-viktor-le-mode-de-gestion-par-defaut-des-entreprises/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Post-quantique : de grands acteurs du numérique passent à 2027, ce qu'un dirigea",
+          "analyse": "De grands acteurs du numérique visent désormais 2027 pour le post-quantique, alors qu'aucun calendrier officiel n'a encore changé. Ce qui a bougé début décembre, et quatre décisions avant le 15 mars.",
+          "source": "JDN : Derniers contenus",
+          "url": "https://www.journaldunet.com/cybersecurite/1559903-post-quantique-de-grands-acteurs-du-numerique-passent-a-2027-ce-qu-un-dirigeant-peut-decider-avant-le-15-mars/",
           "niveau": "moyen"
         }
       ]
