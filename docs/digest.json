@@ -1,8 +1,8 @@
 {
-  "date_fr": "Sunday 13 December 2026",
-  "compte_articles": 167,
+  "date_fr": "Tuesday 15 December 2026",
+  "compte_articles": 250,
   "compte_forts": 0,
-  "compte_moyens": 167,
+  "compte_moyens": 250,
   "synthese_jour": "Synthese IA non disponible (fallback). Consultez les articles ci-dessous.",
   "chiffres_cles": [],
   "sections": [
@@ -12,59 +12,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les écologiste",
-          "analyse": "Dimanche 13 décembre, les adhérents du parti vert ont approuvé à 67 % l’accord de coalition entre leur parti et LFI. « Ce n’est sûrement pas une décision de retrait. On va faire campagne sur une forme différente », a promis la secrétaire nationale, Marine Tondelier.",
+          "titre": "EN DIRECT, G20 de Miami : plusieurs dirigeants soulignent l’impératif de réguler",
+          "analyse": "Donald Trump reçoit pendant deux jours, dans un de ses golfs de Floride, 35 dirigeants issus des pays membres du G20 et de 15 pays invités. Lors du premier tour de table, les chefs d’Etat ou de gouvernement ont abordé l’Ukraine et les accords commerciaux. L’Intelligence artificielle, une technologie",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
+          "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-plusieurs-dirigeants-soulignent-l-imperatif-de-reguler-la-croissance-de-l-ia_6821562_3210.html",
           "niveau": "moyen"
         },
         {
-          "titre": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui v",
-          "analyse": "Cette série a marqué l’histoire de la télévision avec sa centaine d’épisodes produits de 1973 à 1978. Dans les années 1980, « L’homme qui tombe à pic », une autre série au succès international, lui vaut une étoile sur Hollywood Boulevard. Il s’est éteint le samedi 12 décembre à l’âge de 87 ans.",
+          "titre": "Budget 2027 : l’Assemblée nationale valide une forte hausse des impôts",
+          "analyse": "Le budget de la France devrait être adopté vendredi, grâce au soutien de l’extrême droite. Les deux premières motions de censure ont été largement repoussées, lundi 14 décembre. Dans la copie finale, les prélèvements obligatoires vont monter à leur plus haut niveau depuis 2022.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/14/budget-2027-l-assemblee-valide-une-forte-hausse-des-impots_6821622_823448.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Steve Witkoff et Jared Kushner, les envoyés très spécieux de Donald Trump pour r",
-          "analyse": "Le G20 se réunit à partir de lundi à Miami, où Steve Witkoff et Jared Kushner, les émissaires de Donald Trump, mènent la plupart de leurs discussions. Alors que leur bilan est très médiocre, surtout en Ukraine, les deux hommes d’affaires se distinguent par leur proximité avec Moscou.",
+          "titre": "EN DIRECT, présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclava",
+          "analyse": "« L’esclavage a été la volonté des puissants », a affirmé lundi le candidat de La France insoumise à la présidentielle, qui effectue un déplacement aux Antilles.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/13/steve-witkoff-et-jared-kushner-les-envoyes-tres-specieux-de-donald-trump-pour-resoudre-le-conflit-ukrainien_6821415_3210.html",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-jamais-le-peuple-francais-n-a-voulu-l-esclavage-affirme-jean-luc-melenchon-sur-l-ile-de-la-martinique_6821351_823448.html",
           "niveau": "moyen"
         },
         {
-          "titre": "« Les souffrances des habitants de Gaza constituent une tragédie humaine » : le ",
-          "analyse": "Dans son premier discours en tant que nouveau ministre des affaires étrangères, Yaïr Lapid s’est clairement démarqué de la politique de son prédécesseur, reconnaissant les souffrances infligées aux habitants de Gaza et la nécessité de mieux dialoguer avec les autres pays.",
+          "titre": "Ces chercheurs au chevet d’espèces en péril : « Aucune action de protection séri",
+          "analyse": "Grenouille des Pyrénées, grande mulette, vison d’Europe et mygale du Luberon : ces quatre espèces sont étudiées de près par des spécialistes qui cherchent à trouver des parades pour éviter leur disparition. Une véritable course contre la montre alors qu’a déjà débuté la sixième extinction massive du",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/13/les-souffrances-des-habitants-de-gaza-constituent-une-tragedie-humaine-le-virage-diplomatique-du-gouvernement-eisenkot_6821416_3210.html",
+          "url": "https://www.lemonde.fr/sciences/article/2026/12/14/ces-chercheurs-au-chevet-d-especes-en-peril-aucune-action-de-protection-serieuse-n-est-possible-si-elle-ne-s-appuie-pas-sur-la-science_6821605_1650684.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Affaire Riaumont : l’ombre d’« un demi-siècle de violences » sur des enfants « s",
-          "analyse": "Six religieux de la communauté traditionaliste qui accueillait des enfants et des adolescents seront jugés les 14 et 15 décembre devant le tribunal correctionnel de Béthune pour des faits de violences sur les pensionnaires mineurs.",
+          "titre": "« Si je rentrais, c’était la mort qui m’attendait » : itinéraire d’Ephrem Yalike",
+          "analyse": "Ancien rouage de la machine de désinformation du groupe paramilitaire russe, qu’il a contribué à révéler en 2024, le journaliste a obtenu le statut de réfugié le 27 novembre, après plus de deux ans de démarches administratives pour faire reconnaître son besoin de protection en France.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/13/affaire-riaumont-l-ombre-d-un-demi-siecle-de-violences-sur-des-enfants-sans-recours-rejetes-de-tous_6821418_3224.html",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/14/si-je-rentrais-c-etait-la-mort-qui-m-attendait-itineraire-d-ephrem-yalike-ngonzo-ancienne-recrue-de-wagner-en-centrafrique-refugie-en-france_6821593_3212.html",
           "niveau": "moyen"
         },
         {
-          "titre": "« Mon émotion était brute et incontrôlable. J’étais tellement heureuse pour elle",
-          "analyse": "« Nos émotions : la joie ». Une réussite à un examen, l’arrivée d’un enfant, un nouvel amour… cette bonne nouvelle qui concerne un proche, certains la vivent si intensément que les larmes leur montent aux yeux. Une joie partagée, de celles qui font ressentir la puissance des liens humains.",
+          "titre": "EN DIRECT, guerre en Ukraine : La Russie et l’Ukraine confirment des cessez-le-f",
+          "analyse": "La Russie et l’Ukraine ont confirmé lundi que leurs forces allaient observer trois trêves à Noël, pour le jour de l’An et à l’occasion du Noël orthodoxe russe, dans le prolongement des annonces de Donald Trump la semaine dernière.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/intimites/article/2026/12/13/mon-emotion-etait-brute-et-incontrolable-j-etais-tellement-heureuse-pour-elle-quand-le-bonheur-de-nos-proches-nous-fait-pleurer-de-joie_6821401_6190330.html",
+          "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-la-russie-et-l-ukraine-confirment-des-cessez-le-feu-pendant-les-fetes_6821338_3210.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Grève sur le RER A et les lignes L et J du Transilien : le trafic perturbé lundi",
-          "analyse": "Les salariés veulent défendre « le maintien de leurs droits sociaux » face à l’arrivée de la concurrence sur ces lignes.",
+          "titre": "Les futurs billets en euros dévoilés : des oiseaux, des rivières et des institut",
+          "analyse": "Après cinq années de comités et de consultations, la Banque centrale européenne a suivi l’avis du grand public et rejeté l’idée de faire figurer des personnalités sur les nouveaux billets de banque, présentés lundi, qui seront en circulation au début des années 2030.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/13/plusieurs-lignes-de-rer-et-trains-de-l-ouest-francilien-fortement-perturbees-lundi-14-decembre-par-une-greve-contre-la-concurrence_6821420_3224.html",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/14/les-futurs-billets-en-euros-devoiles-des-oiseaux-des-rivieres-et-des-institutions-europeennes_6821625_3234.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Meurtre de Valentin à Nîmes : une marche non autorisée, à l’appel de groupes d’u",
-          "analyse": "La marche, à laquelle s’est opposée la famille de Valentin, s’est achevée dimanche en fin d’après-midi à l’endroit où est mort le jeune homme. La marche n’avait pas fait l’objet d’une déclaration, a déploré la préfecture du Gard.",
+          "titre": "CNews : l’Arcom prononce de nouvelles sanctions record",
+          "analyse": "L’Autorité de régulation de la communication audiovisuelle et numérique a annoncé, lundi, deux nouvelles amendes contre la chaîne du groupe Bolloré, pour un montant total de 650 000 euros. Un communiqué devra être lu à l’antenne pour un troisième manquement sanctionné par le régulateur.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/13/meurtre-de-valentin-a-nimes-une-marche-non-autorisee-a-l-appel-de-plusieurs-groupes-d-ultradroite-rassemble-plusieurs-centaines-de-personnes_6821407_3224.html",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/14/cnews-l-arcom-prononce-de-nouvelles-sanctions-record_6821588_3234.html",
           "niveau": "moyen"
         }
       ]
@@ -75,59 +75,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "European banks lack continental scale. Can they bulk up?",
-          "analyse": "Consolidation is happening, but only country by country",
-          "source": "Finance & economics",
-          "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+          "titre": "The era of internet anonymity is over",
+          "analyse": "Online unmasking will change how people surf—and how companies track them",
+          "source": "Business",
+          "url": "https://www.economist.com/business/2026/12/14/the-era-of-internet-anonymity-is-over",
           "niveau": "moyen"
         },
         {
-          "titre": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, ",
-          "analyse": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+          "titre": "Bartleby newsletter: Codename Amnesia",
+          "analyse": "Andrew Palmer, our Bartleby columnist, on the naming of projects",
+          "source": "Business",
+          "url": "https://www.economist.com/business/2026/12/14/bartleby-newsletter-codename-amnesia",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof i",
+          "analyse": "‘I left the jewelry box at my father’s house for personal reasons’",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is th",
-          "analyse": "“I finally decided on two separate brokerage accounts.”",
+          "titre": "Warren Buffett left 99% of his estate to charity, but that’s not the most surpri",
+          "analyse": "The final tally of his estate reads much like his investment decisions.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I",
-          "analyse": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+          "titre": "Why Oracle’s earnings beat could bring good news for the AI trade",
+          "analyse": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "What made the Fed change its tune on inflation — and start talking tough about r",
-          "analyse": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
+          "titre": "A new Social Security proposal would raise taxes — but also benefits for the ‘mo",
+          "analyse": "Sen. Jeff Merkley’s proposal could extend program’s solvency another 50 years, one analysis says",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next ",
-          "analyse": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
+          "titre": "Why this stock-market correction still hasn’t hit bottom",
+          "analyse": "A contrarian analysis of stock-market timers’ sentiment indicates things need to get worse before they’ll get better",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "NWPX infrastructure CFO sells $159,780 in company stock",
-          "analyse": "",
-          "source": "All News",
-          "url": "https://www.investing.com/news/insider-trading-news/nwpx-infrastructure-cfo-sells-159780-in-company-stock-93CH-5084108",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "NWPX infrastructure director Keith Larson sells $105,868 in stock",
-          "analyse": "",
-          "source": "All News",
-          "url": "https://www.investing.com/news/insider-trading-news/nwpx-infrastructure-director-keith-larson-sells-105868-in-stock-93CH-5084107",
+          "titre": "Stock-market selloff is nearing a critical breaking point, as analysts see few s",
+          "analyse": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold.",
+          "source": "MarketWatch.com - Top Stories",
+          "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
           "niveau": "moyen"
         }
       ]
@@ -138,59 +138,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Diagnostic immobilier : « Avant de regarder l’étiquette du DPE, regardez la date",
-          "analyse": "Près d’un certificat de diagnostiqueur immobilier sur quatre arrivé à échéance entre 2020 et 2024 n’a pas été renouvelé. Et 5 803 certificats arrivent à échéance en 2027. Avant de commander un DPE, prenez deux minutes pour vérifier la certification de votre diagnostiqueur. Les conseils de Julien Sik",
-          "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/13/diagnostic-immobilier-verifier-certification-diagnostiqueur/",
+          "titre": "La SCPI CORUM XL investit au Danemark, au Royaume-Uni et en Pologne",
+          "analyse": "CORUM XL réalise trois acquisitions au Danemark, au Royaume-Uni et en Pologne, poursuivant ainsi la diversification de son patrimoine immobilier.",
+          "source": "MeilleureSCPI.com",
+          "url": "https://www.meilleurescpi.com/actualites/corum-xl-investit-au-danemark-au-royaume-uni-et-en-pologne/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier : Trois innovations qu’in’li va tester dans ses résidences en 2027",
-          "analyse": "Des îlots de fraîcheur alimentés par la pluie, du liège pour isoler les façades et des collectes de meubles usagés : trois startups vont tester leurs solutions chez les locataires d’in’li en 2027.\nCet article Immobilier : Trois innovations qu’in’li va tester dans ses résidences en 2027 est apparu en",
-          "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/13/inli-lab-trois-startups-innovations-logement-2027/",
+          "titre": "La SCPI VOLT EUROPE fait son entrée sur le marché espagnol",
+          "analyse": "La SCPI VOLT EUROPE réalise sa première acquisition en Espagne avec un actif industriel associant revenus locatifs et potentiel photovoltaïque.",
+          "source": "MeilleureSCPI.com",
+          "url": "https://www.meilleurescpi.com/actualites/la-scpi-volt-europe-etend-son-patrimoine-immobilier-a-l-espagne/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier à Val d’Isère : Des appartements de luxe jusqu’à 55 000 euros le mètr",
-          "analyse": "Près de 6 millions d’euros pour 121 m², 14,6 millions pour un penthouse… À Val d’Isère, la famille Capezzone, à l’origine des hôtels K2, transpose les codes de l’hôtellerie de luxe dans 20 résidences privées.\nCet article Immobilier à Val d’Isère : Des appartements de luxe jusqu’à 55 000 euros le mèt",
-          "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/13/immobilier-val-disere-balma-prix-appartements-luxe/",
+          "titre": "Avec Ficommerce et Buroboutic, ce sont dorénavant quatorze SCPI qui ont suspendu",
+          "analyse": "Fiducial G&#233;rance a suspendu la variabilit&#233; du capital des SCPI Ficommerce Proximit&#233; et Buroboutic M&#233;tropoles le 10 d&#233;cembre. Ce sont donc dor&#233;navant 14 SCPI qui sont pass&#233;es au capital fixe. Le profil des deux nouvelles venues tranche n&#233;anmoins avec celui de l",
+          "source": "Pierrepapier.fr",
+          "url": "https://pierrepapier.fr/scpi/avec-ficommerce-et-buroboutic-ce-sont-dorenavant-quatorze-scpi-qui-ont-suspendu-la-variabilite-de-leur-capital/",
           "niveau": "moyen"
         },
         {
-          "titre": "Achat immobilier : Quel délai entre le compromis et la signature chez le notaire",
-          "analyse": "Vous venez de signer un compromis de vente et vous avez hâte de récupérer les clés ? Le délai entre le compromis et l’acte de vente est généralement de trois mois. Peut-on le raccourcir et que faire si la vente prend du retard ?\nCet article Achat immobilier : Quel délai entre le compromis et la sign",
+          "titre": "Immobilier neuf : Nexity va supprimer 475 postes, son troisième plan social en q",
+          "analyse": "La crise de la construction s’aggrave. Nexity prévoit de supprimer plus d’un quart des postes de ses activités de promotion, d’aménagement et de ses fonctions centrales. La marque Édouard Denis va disparaître.\nCet article Immobilier neuf : Nexity va supprimer 475 postes, son troisième plan social en",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/13/delai-compromis-acte-vente/",
+          "url": "https://www.mysweetimmo.com/2026/12/14/nexity-suppression-475-postes-crise-construction-neuve/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier : Acheter ou louer son logement, quel est le choix le plus rentable ?",
-          "analyse": "Louer, c’est jeter l’argent par les fenêtres ? Pas si sûr. Pour un logement à 250 000 euros, le locataire qui épargne la différence reste devant près de vingt ans. On a fait les comptes.\nCet article Immobilier : Acheter ou louer son logement, quel est le choix le plus rentable ? est apparu en premie",
+          "titre": "Immobilier à Courchevel : Ces appartements que l’hôtel loue en votre absence",
+          "analyse": "Skier en famille, retrouver son appartement au pied des pistes et le laisser à l’hôtel le reste de l’année : à Courchevel La Tania, Giboire mise sur une autre façon d’être propriétaire à la montagne. Comptez à partir de 502 000 euros HT.\nCet article Immobilier à Courchevel : Ces appartements que l’h",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/13/acheter-ou-louer-logement/",
+          "url": "https://www.mysweetimmo.com/2026/12/14/immobilier-courchevel-barma-appartements-services-hoteliers/",
           "niveau": "moyen"
         },
         {
-          "titre": "Location : Avec 13 candidats par annonce en moyenne, comment fixer le bon loyer ",
-          "analyse": "43 candidats par annonce à Nice, 41 à Paris, seulement 3 à Brest… Tous les bailleurs ne sont pas logés à la même enseigne. Comment fixer son loyer sans perdre d’argent ?\nCet article Location : Avec 13 candidats par annonce en moyenne, comment fixer le bon loyer ? est apparu en premier sur MySweetImm",
+          "titre": "APL étudiantes en 2027 : Votre enfant risque-t-il de perdre son aide au logement",
+          "analyse": "Les revenus des parents pourraient bientôt priver certains étudiants de leur aide au logement. À partir de quel seuil ? Et faudra-t-il revoir ses choix fiscaux pour la rentrée 2027 ?\nCet article APL étudiantes en 2027 : Votre enfant risque-t-il de perdre son aide au logement ? est apparu en premier ",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/13/estimation-loyer-tension-locative/",
+          "url": "https://www.mysweetimmo.com/2026/12/14/apl-etudiantes-2027-rattachement-fiscal-parents/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier de luxe à la montagne : La bataille des prix se joue à 1 500 mètres",
-          "analyse": "35 000 euros le mètre carré à Courchevel 1850, moins de 10 000 à Morzine… Mais dans les Alpes, le prix n’est pas qu’une question de prestige. Enneigement, altitude, vue sur les sommets : Kretz Real Estate décrypte ce qui fait désormais la valeur d’un bien.\nCet article Immobilier de luxe à la montagn",
+          "titre": "Immobilier à Rennes : 155 logements étudiants à loyers encadrés attendus pour 20",
+          "analyse": "Des studios et des deux-pièces en centre-ville de Rennes : Logifac et Axentia misent sur un montage financier pour maîtriser les loyers des étudiants.\nCet article Immobilier à Rennes : 155 logements étudiants à loyers encadrés attendus pour 2028 est apparu en premier sur MySweetImmo.",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/13/immobilier-de-luxe-a-la-montagne-un-marche-solide-mais-plus-selectif/",
+          "url": "https://www.mysweetimmo.com/2026/12/14/rennes-residence-etudiante-155-logements-2028/",
           "niveau": "moyen"
         },
         {
-          "titre": "Passoires thermiques F et G : Les députés envisagent jusqu’à 5 ans de plus pour ",
-          "analyse": "Propriétaires de logements énergivores, vous pourriez bénéficier d’un délai supplémentaire pour réaliser vos travaux sans renoncer à vos revenus locatifs. Voici ce que prévoit le projet de loi logement.\nCet article Passoires thermiques F et G : Les députés envisagent jusqu’à 5 ans de plus pour rénov",
+          "titre": "Immobilier de luxe : Coldwell Banker de nouveau primé aux Luxury Lifestyle Award",
+          "analyse": "Une cinquantaine d’agences, 450 consultants et quinze ans de présence en France : le réseau de Laurent et Vanda Demeure décroche une nouvelle distinction internationale.\nCet article Immobilier de luxe : Coldwell Banker de nouveau primé aux Luxury Lifestyle Awards est apparu en premier sur MySweetImm",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/13/loi-logement-passoires-thermiques-sursis-travaux/",
+          "url": "https://www.mysweetimmo.com/2026/12/14/coldwell-banker-luxury-lifestyle-awards-immobilier-luxe/",
           "niveau": "moyen"
         }
       ]
@@ -201,80 +201,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "A Mayotte, Le Pen multiplie les promesses et met un coup de pression à Macron",
-          "analyse": "Un hôpital pédiatrique, un port de pêche et \"l&#039;eau potable partout\" en 18 mois : au second jour de sa visite à Mayotte, Marine Le Pen a déroulé son catalogue de promesses. Sans perdre de vue ce qui se...",
+          "titre": "Mini fléchés gratuits - 15 décembre 2026 Grille n°3823",
+          "analyse": "Remplissez la grille de mini fléchés ci-dessous. Il vous suffit de cliquer sur une case pour pouvoir y entrer la lettre de votre choix. Grille n°3823  du 15 décembre 2026.",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-144819",
+          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/mini-fleches/mini-fleches-gratuits-15-decembre-2026-grille-3823",
           "niveau": "moyen"
         },
         {
-          "titre": "Macron à Saint-Martin, neuf ans après l'ouragan Irma",
-          "analyse": "Emmanuel Macron est retourné dimanche à Saint-Martin, au terme de sa tournée d&#039;adieu aux Antilles, neuf ans après le passage dévastateur de l&#039;ouragan Irma sur l&#039;île française des Caraïbes.Le chef de l...",
+          "titre": "Mini fléchés gratuits - 15 décembre 2026 Grille n°3822",
+          "analyse": "Remplissez la grille de mini fléchés ci-dessous. Il vous suffit de cliquer sur une case pour pouvoir y entrer la lettre de votre choix. Grille n°3822  du 15 décembre 2026.",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/macron-a-saint-martin-neuf-ans-apres-l-ouragan-irma-144818",
+          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/mini-fleches/mini-fleches-gratuits-15-decembre-2026-grille-3822",
           "niveau": "moyen"
         },
         {
-          "titre": "Devant 15.000 personnes à Lyon, Lisnard désigne son adversaire, Jean-Luc Mélench",
-          "analyse": "Trois jours après son passage à l&#039;émission \"L&#039;Heure de vérité\", le candidat de la droite libérale à la présidentielle David Lisnard a fustigé dimanche les \"néofascistes\" de LFI et ciblé Jean-Luc Mélen...",
+          "titre": "Mots codés gratuits - 15 décembre 2026 Grille n°1277",
+          "analyse": "Le but du jeu est de remplir la grille en remplaçant les chiffres par des lettres. Un même chiffre représentant toujours la même lettre. Reconstituez les mots au fur et à mesure que certaines lettres apparaissent dans la grille. Grille n°1277 du 15 décembre 2026",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/devant-15000-personnes-a-lyon-lisnard-designe-son-adversaire-jean-luc-melenchon-144801",
+          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/mots-codes/mots-codes-gratuits-15-decembre-2026-grille-1277",
           "niveau": "moyen"
         },
         {
-          "titre": "Nîmes : une marche non autorisée pour Valentin rassemble des centaines de person",
-          "analyse": "Une marche non autorisée, à l&#039;appel de plusieurs groupes d&#039;ultradroite, a rassemblé dimanche plusieurs centaines de personnes pour rendre hommage à Valentin, 22 ans, tué à coups de couteau dans le cen...",
+          "titre": "Mots fléchés gratuits - Force 4 - 15 décembre 2026 Grille n°4155",
+          "analyse": "Remplissez la grille de mots fléchés Force 4 ci-dessous. Il vous suffit de cliquer sur une case pour pouvoir y entrer la lettre de votre choix. Grille n°4155  du 15 décembre 2026",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/nimes-une-marche-non-autorisee-pour-valentin-rassemble-des-centaines-de-personnes-144817",
+          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/mots-fleches/force-4/mots-fleches-gratuits-force-4-15-decembre-2026-grille-4155",
           "niveau": "moyen"
         },
         {
-          "titre": "L'État va accorder un prêt de quatre millions d'euros à Duralex",
-          "analyse": "L&#039;État va accorder un prêt de quatre millions d&#039;euros à la société Duralex, récemment reprise après un énième redressement judiciaire, selon un arrêté publié dimanche au Journal officiel.Ce prêt de qu...",
+          "titre": "Mots fléchés gratuits - Force 3 - 15 décembre 2026 Grille n°4154",
+          "analyse": "Remplissez la grille de mots fléchés Force 3 ci-dessous. Il vous suffit de cliquer sur une case pour pouvoir y entrer la lettre de votre choix. Grille n°4154  du 15 décembre 2026",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/l-etat-va-accorder-un-pret-de-quatre-millions-d-euros-a-duralex-144808",
+          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/mots-fleches/force-3/mots-fleches-gratuits-force-3-15-decembre-2026-grille-4154",
           "niveau": "moyen"
         },
         {
-          "titre": "A Strasbourg, panneaux vierges et bâillons pour défendre la liberté de manifeste",
-          "analyse": "Des pancartes vierges de toute inscription, des bouches bâillonnées : une centaine de personnes ont défilé silencieusement dimanche à Strasbourg pour dénoncer des entraves à la liberté de manifester.C...",
+          "titre": "Mots fléchés gratuits - Force 2 - 15 décembre 2026 Grille n°4155",
+          "analyse": "Remplissez la grille de mots fléchés Force 2 ci-dessous. Il vous suffit de cliquer sur une case pour pouvoir y entrer la lettre de votre choix. Grille n°4155  du 15 décembre 2026",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/a-strasbourg-panneaux-vierges-et-baillons-pour-defendre-la-liberte-de-manifester-144816",
+          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/mots-fleches/force-2/mots-fleches-gratuits-force-2-15-decembre-2026-grille-4155",
           "niveau": "moyen"
         },
         {
-          "titre": "A Lyon, Lisnard dénonce \"la violence portée par l'extrême gauche\" et le \"meurtre",
-          "analyse": "Le candidat de la droite libérale à la présidentielle David Lisnard a dénoncé dimanche à Lyon, lors de son premier grand meeting, la \"violence politique portée par l&#039;extrême-gauche\" ainsi que le \"meur...",
+          "titre": "Mots fléchés gratuits - Force 1 - 15 décembre 2026 Grille n°4155",
+          "analyse": "Remplissez la grille de mots fléchés Force 1 ci-dessous. Il vous suffit de cliquer sur une case pour pouvoir y entrer la lettre de votre choix. Grille n°4155  du 15 décembre 2026",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/a-lyon-lisnard-denonce-la-violence-portee-par-l-extreme-gauche-et-le-meurtre-atroce-de-quentin-deranque-144815",
+          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/mots-fleches/force-1/mots-fleches-gratuits-force-1-15-decembre-2026-grille-4155",
           "niveau": "moyen"
         },
         {
-          "titre": "Retour triomphal du crack trotteur Idao de Tillard, en route vers l'Amérique",
-          "analyse": "Il était le grand absent du dernier Prix d&#039;Amérique pour raison de santé, le cheval Idao de Tillard, drivé par Clément Duvaldestin, double champion du monde du trot attelé (2024-2025), a remporté avec...",
+          "titre": "Wordle : Le Mot du jour gratuit - 15 décembre 2026",
+          "analyse": "Le Mot du jour, inspiré du Wordle, est un jeu de devinettes avec six essais pour trouver un mot de cinq lettres. Les lettres sont marquées en vert, jaune ou gris selon leur position dans le mot. Grille du 15 décembre 2026",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/retour-triomphal-du-crack-trotteur-idao-de-tillard-en-route-vers-l-amerique-144814",
-          "niveau": "moyen"
-        }
-      ]
-    },
-    {
-      "titre": "Fintech",
-      "icone": "📰",
-      "niveau_global": "moyen",
-      "items": [
-        {
-          "titre": "Les enfants épanouis et qui réussissent leur vie ont besoin que leurs parents le",
-          "analyse": "Après six années de recherches auprès de centaines de jeunes brillants, une spécialiste de la parentalité met en lumière un apprentissage essentiel pour leur avenir.",
-          "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560037-enfants-reussite/",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Avant le 31 décembre, pour gagner 80 euros par mois, il faut repérer ces lignes ",
-          "analyse": "Eplucher vos douze derniers mois de relevés bancaires permet de débusquer ces services que vous payez dans le vide, y compris ceux facturés une seule fois par an. Une traque très rentable.",
-          "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559941-abonnements-oublies/",
+          "url": "https://www.notretemps.com/jeux/jeux-en-ligne/wordle-jeu-le-mot-du-jour/wordle-le-mot-du-jour-gratuit-15-decembre-2026",
           "niveau": "moyen"
         }
       ]
