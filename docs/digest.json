@@ -1,8 +1,8 @@
 {
-  "date_fr": "Monday 21 December 2026",
-  "compte_articles": 242,
+  "date_fr": "Tuesday 22 December 2026",
+  "compte_articles": 250,
   "compte_forts": 0,
-  "compte_moyens": 242,
+  "compte_moyens": 250,
   "synthese_jour": "Synthese IA non disponible (fallback). Consultez les articles ci-dessous.",
   "chiffres_cles": [],
   "sections": [
@@ -12,59 +12,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
-          "analyse": "L’élu écologiste marseillais, connu pour son combat contre les ravages du trafic de drogue, était très critique envers l’accord conclu entre La France insoumise et Les Ecologistes.",
+          "titre": "Les Etats-Unis veulent restreindre les exportations de puces informatiques, l’Eu",
+          "analyse": "Le Congrès américain a adopté, lundi, un projet de loi visant à limiter les exportations de semi-conducteurs dans l’espoir de freiner la Chine dans la course mondiale à l’intelligence artificielle. Le texte impose aux alliés des Etats-Unis des restrictions similaires.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Mykhaïlo Fedorov, ex-ministre de la défense ukrainien : « Nous vivons la dernièr",
-          "analyse": "L’ancien ministre a créé une entreprise de défense financée par la société américaine Palantir, et demande à l’Europe de le rejoindre « dans cette aventure ». Il explique que « se déroulent de concert, au cœur du Vieux Continent, le conflit le plus technologique de l’histoire de l’humanité et la rév",
+          "titre": "Emmanuel Macron et la politique de l’offre, de la « grande transformation » au s",
+          "analyse": "Le chef de l’Etat, arrivé au pouvoir en 2017 sur la promesse d’une politique pro-entreprises, n’est pas parvenu à obtenir les résultats économiques espérés.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/21/mykhailo-fedorov-ex-ministre-de-la-defense-ukrainien-nous-vivons-la-derniere-guerre-faite-par-des-humains_6823980_3210.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/22/emmanuel-macron-et-la-politique-de-l-offre-de-la-grande-transformation-au-sentiment-de-gachis_6824409_823448.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Emmanuel Macron à l’Elysée, une concentration du pouvoir et des institutions mal",
-          "analyse": "Alors que, pendant sa campagne en 2017, le chef de l’Etat avait promis un renouveau démocratique, il n’a cessé, depuis son accession à l’Elysée, de contourner le Parlement et d’utiliser tous les outils constitutionnels pour concentrer le pouvoir au sommet de l’Etat, dans une verticalité assumée.",
+          "titre": "Guerre en Ukraine : dans les ateliers où l’armée ukrainienne transforme ses blin",
+          "analyse": "Face aux nuées de drones kamikazes saturant le front, aucun char d’assaut ne survit sans protection de fortune. C’est la tâche des mécaniciens de la 46ᵉ brigade ukrainienne, qui, dans des ateliers de campagne, soudent à la chaîne des milliers de câbles d’acier effilochés sur leurs véhicules.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/21/sous-emmanuel-macron-une-concentration-du-pouvoir-et-un-mepris-des-institutions_6823942_823448.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/guerre-en-ukraine-dans-les-ateliers-ou-l-armee-ukrainienne-transforme-ses-blindes-en-herissons-antidrones_6824482_3210.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Syrie : sur la côte, le sentiment d’abandon de la population alaouite après le d",
-          "analyse": "Après la chute de Bachar Al-Assad, le 8 décembre 2024, Moscou a perdu une partie de son ancrage militaire en Syrie. Sur le littoral, où les Russes étaient installés, leur retrait bouleverse l’économie syrienne et ravive les inquiétudes de la population alaouite, traumatisée par les massacres de mars",
+          "titre": "Présidentielle 2027 : Amine Kessaci annonce son soutien à Raphaël Glucksmann et ",
+          "analyse": "A Marseille, le médiatique militant contre le narcotrafic a justifié mardi sa décision en raison de l’alliance avec La France insoumise, ajoutant qu’il ne pourra « jamais » militer pour son candidat, Jean-Luc Mélenchon.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/21/sur-la-cote-syrienne-alaouite-un-sentiment-d-abandon-apres-le-depart-des-soldats-russes-allies-de-l-ancien-regime-de-damas_6824094_3210.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Projet d’attentat : LFI accuse Laurent Nuñez de « minimiser » les menaces ; « de",
-          "analyse": "Des membres de La France insoumise, dont le député Eric Coquerel, regrettent de ne pas avoir été prévenus par les autorités et d’avoir découvert le projet d’attentat dans la presse.",
+          "titre": "Comptines et crèches de Noël sèment la discorde dans des communes dirigées par l",
+          "analyse": "Rivesaltes, La Flèche, Castres, Perpignan, Beaucaire… Ces communes dirigées par des maires Rassemblement National sont secouées par des polémiques parfois violentes autour des fêtes de fin d’année. Les élus d’extrême droite veulent mettre en avant des symboles religieux au nom de la tradition de Noë",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-marine-le-pen_6824066_823449.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/22/comptines-et-creches-de-noel-sement-la-discorde-dans-des-communes-dirigees-par-l-extreme-droite_6824371_823448.html",
           "niveau": "moyen"
         },
         {
-          "titre": "« Quel livre aimez-vous le plus offrir en 2026 ? » Seize journalistes du « Monde",
-          "analyse": "Des membres de la rédaction ont répondu à la question posée par « Le Monde des livres ». Cette année, s’ils ne devaient en choisir qu’un…",
+          "titre": "Le crash industriel de Bolloré dans les bus électriques, « c’est un choc dans l’",
+          "analyse": "L’arrêt de Bluebus et le plan social dans la division des batteries, au cœur du bastion breton des Bolloré, marque un tournant pour l’entreprise. Plus de 3 milliards d’euros ont été investis, à perte, dans ces activités. Les salariés s’interrogent sur leur avenir.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/livres/article/2026/12/21/quel-livre-aimez-vous-le-plus-offrir-en-2026-seize-journalistes-du-monde-devoilent-l-ouvrage-qu-ils-adorent-partager_6823877_3260.html",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/22/le-crash-industriel-de-bollore-dans-les-bus-electriques-c-est-un-choc-dans-l-histoire-du-groupe_6824472_3234.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Explosion dans le port de Beyrouth : la justice entame une procédure contre l’an",
-          "analyse": "Le juge chargé de l’enquête a demandé au Parlement de décider si l’ex-président est responsable de la catastrophe et s’il doit être jugé devant une juridiction spéciale. Le juge a déjà délivré des mandats d’arrêt par contumace contre un ancien stre et trois anciens ministres, et arrêté neuf hauts gr",
+          "titre": "Vladimir Poutine, un dialogue tout en faux-semblants avec les Russes et ses homo",
+          "analyse": "Lors de sa « ligne directe » télévisée avec les Russes, comme pendant son intervention en mondovision mi-décembre, le chef du Kremlin a pu dérouler ses vérités sans contradiction. Ces mises en scène s’adressent aux citoyens, mais aussi aux électeurs européens, confrontés à la guerre en Ukraine.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/21/explosion-dans-le-port-de-beyrouth-la-justice-entame-une-procedure-contre-l-ancien-president-michel-aoun-plusieurs-ex-responsables-sous-mandats-d-arret_6824057_3211.html",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/22/vladimir-poutine-un-dialogue-tout-en-faux-semblants-avec-les-russes-et-ses-homologues-du-g20_6824491_3232.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Le raffinage de pétrole, une industrie en sursis en France",
-          "analyse": "« La France sous dépendances » (5/8). Les tumultes géopolitiques ont remis en lumière la dépendance du pays aux importations pour ses approvisionnements en carburant.",
+          "titre": "Le bilan de l’explosion d’une usine de produits explosifs en Serbie passe à 20 m",
+          "analyse": "L’explosion de l’usine Prva Iskra à Baric, le 12 décembre, qui fabriquait des explosifs à usages militaire et civil, a fait 20 morts et plus de 1 800 blessés, selon le dernier décompte des autorités.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/21/le-raffinage-de-petrole-une-industrie-en-sursis-en-france_6823979_3234.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/le-bilan-de-l-explosion-d-une-usine-de-produits-explosifs-en-serbie-passe-a-20-morts_6824511_3210.html",
           "niveau": "moyen"
         }
       ]
@@ -75,87 +75,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "How private credit toughed out its annus horribilis",
-          "analyse": "Rising defaults threaten a sequel",
-          "source": "Finance & economics",
-          "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+          "titre": "Bartleby newsletter: My books of the year",
+          "analyse": "Andrew Palmer, our Bartleby columnist, picks his favourites and names the most disappointing",
+          "source": "Business",
+          "url": "https://www.economist.com/business/2026/12/21/bartleby-newsletter-my-books-of-the-year",
           "niveau": "moyen"
         },
         {
-          "titre": "Washington’s on track to curb foreign access to AI chips. What it means for Nvid",
-          "analyse": "The House is voting on an export-controls package after the Senate gave its OK over the weekend.",
+          "titre": "How Dell’s stock defied the doubters to become one of the S&P 500’s biggest winn",
+          "analyse": "Dell pushed past elevated memory-chip costs and a sluggish PC market as it rode strong AI server demand to massive outperformance.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "Ready to retire? Answer these 5 questions to make sure your life after work is a",
-          "analyse": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+          "titre": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home ",
+          "analyse": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to",
-          "analyse": "Anthropic is back below the $2 trillion market-cap threshold, just one session after hitting that milestone for the first time.",
+          "titre": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that ",
+          "analyse": "More than 70 million children have a “Trump account” in their name, and more than 30 million accounts have funds waiting to be claimed.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "Is it fair to ask a family member for a loan right before Christmas?",
-          "analyse": "“I participate in a 12-step program and enabling is something we don’t do.”",
+          "titre": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing m",
+          "analyse": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export-restriction laws, though analysts say China may wait before retaliating.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 50",
-          "analyse": "Just because the market hasn’t panicked and capitulated entirely in the fourth quarter, don’t think a more severe drawdown won’t happen, warns Panmure Liberum strategist Joachim Klement.  The same pattern was observed in 1969.",
+          "titre": "An S&P 500 drop of 12% usually triggers fund outflows. Here’s what kept investor",
+          "analyse": "Recent history shows investors often diversify their fund flows to international markets in January,  before rediscovering a predilection for U.S stocks thereafter.",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
-          "analyse": "How to prepare your kids for those pervasive consumer installment loans.",
+          "titre": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+          "analyse": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "The firm behind 2026’s viral AI doomsday report says oral health is a good bet f",
-          "analyse": "Citrini Research went viral for an alarming artificial-intelligence doom post at the start of the year. The firm has some fresh thoughts on where investors should be putting their money for 2027, along with more cautions.",
+          "titre": "Medicare Advantage’s biggest winner in 2026? Humana’s stock.",
+          "analyse": "The health insurer’s stock has soared 72% so far this year. Will next year be another banner year?",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/the-firm-behind-2026s-viral-ai-doomsday-report-says-oral-health-is-a-good-bet-for-2027-heres-what-its-warning-investors-about-de538a7a?mod=mw_rss_topstories",
-          "niveau": "moyen"
-        }
-      ]
-    },
-    {
-      "titre": "Marches financiers",
-      "icone": "🏛️",
-      "niveau_global": "moyen",
-      "items": [
-        {
-          "titre": "ECB updates macroprudential policy strategy for banking sector focusing on build",
-          "analyse": "",
-          "source": "ECB - European Central Bank",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Eurosystem position paper outlines concrete proposals related to upcoming reform",
-          "analyse": "",
-          "source": "ECB - European Central Bank",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Philip R. Lane: The December 2026 monetary policy decision",
-          "analyse": "",
-          "source": "ECB - European Central Bank",
-          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+          "url": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
           "niveau": "moyen"
         }
       ]
@@ -166,59 +138,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "La SCPI R Start verse son premier dividende de 7,32 € brut par part",
-          "analyse": "Que révèle le premier dividende de la SCPI R Start ? Un effet temporaire influence son montant. Comprendre son origine et les limites",
+          "titre": "SCPI Cœur d’Europe : acquisition du Stadthaus d’Offenbach en Allemagne",
+          "analyse": "La SCPI Cœur d’Europe signe l’acquisition du Stadthaus d’Offenbach en Allemagne, un immeuble de bureaux intégralement loué à la municipalité.",
           "source": "MeilleureSCPI.com",
-          "url": "https://www.meilleurescpi.com/actualites/la-scpi-r-start-verse-son-premier-dividende-de-7-32-eur-brut-par-part/",
+          "url": "https://www.meilleurescpi.com/actualites/scpi-coeur-d-europe-acquisition-du-stadthaus-d-offenbach-en-allemagne/",
           "niveau": "moyen"
         },
         {
-          "titre": "Elevation Capital Partners finalise sa sortie de Brach Madrid et Rome",
-          "analyse": "Que recouvre la sortie d’Elevation Capital Partners de Brach Madrid et Rome ? Comprendre la cession et ses enjeux pour les fonds hôteliers.",
+          "titre": "SCPI Eurovalys : le prix de part passe de 48 € à 41 €",
+          "analyse": "La SCPI Eurovalys abaisse son prix de part de 14,6 %, à 41 €, et déploie de nouvelles mesures pour relancer sa collecte.",
           "source": "MeilleureSCPI.com",
-          "url": "https://www.meilleurescpi.com/actualites/elevation-capital-partners-finalise-sa-sortie-de-brach-madrid-et-rome/",
+          "url": "https://www.meilleurescpi.com/actualites/scpi-eurovalys-le-prix-de-part-passe-de-48-eur-a-41-eur/",
           "niveau": "moyen"
         },
         {
-          "titre": "Le prix de part de la SCPI CORUM USA passe de 200 € à 202 €",
-          "analyse": "Pourquoi CORUM USA relève-t-elle son prix de part à 202 € ? Comprendre le rôle des acquisitions américaines et du dollar dans cette revalorisation.",
+          "titre": "SCPI Transitions Europe : un hôtel en Espagne pour son 70e actif",
+          "analyse": "La SCPI Transitions Europe atteint 70 actifs avec l’acquisition d’un hôtel 4 étoiles en Espagne, exploité dans le cadre d’un bail ferme de 15 ans.",
           "source": "MeilleureSCPI.com",
-          "url": "https://www.meilleurescpi.com/actualites/le-prix-de-part-de-la-scpi-corum-usa-passe-de-200-eur-a-202-eur/",
+          "url": "https://www.meilleurescpi.com/actualites/scpi-transitions-europe-un-hotel-en-espagne-pour-son-70e-actif/",
           "niveau": "moyen"
         },
         {
-          "titre": "Investissement locatif : Tout savoir sur le dispositif Denormandie dans l’ancien",
-          "analyse": "Acheter dans l’ancien, rénover puis louer : découvrez combien le Denormandie peut vous faire économiser et les conditions à respecter pour ne pas perdre l’avantage fiscal.\nCet article Investissement locatif : Tout savoir sur le dispositif Denormandie dans l’ancien est apparu en premier sur MySweetIm",
+          "titre": "HUMAN Immobilier accélère son développement et annonce sa première campagne TV n",
+          "analyse": "En 2027, HUMAN Immobilier diffusera sa première campagne TV nationale pour renforcer la notoriété de ses 550 agences et accompagner le développement de son réseau de franchise.\nCet article HUMAN Immobilier accélère son développement et annonce sa première campagne TV nationale. est apparu en premier",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/21/dispositif-denormandie-ancien/",
+          "url": "https://www.mysweetimmo.com/2026/12/22/human-immobilier-premiere-campagne-tv-nationale-2027/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier : Il accepte de vendre son appartement, change d’avis et doit payer 1",
-          "analyse": "Un prix fixé par mail, une acheteuse qui accepte et un propriétaire qui refuse ensuite de signer le compromis. La justice le condamne à verser 10 000 euros de dommages-intérêts.\nCet article Immobilier : Il accepte de vendre son appartement, change d’avis et doit payer 10 000 euros est apparu en prem",
+          "titre": "Immobilier : « Une année record et près de 300 conseillers qui dépassent 150 000",
+          "analyse": "Avec 235 millions d’euros de chiffre d’affaires et 30 000 ventes en 2026, SAFTI signe une année record. Gabriel Pacheco, président et cofondateur du réseau de mandataires immobiliers, explique les ressorts de cette croissance et détaille sa stratégie pour 2027.\nCet article Immobilier : « Une année r",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/21/vente-immobiliere-accord-mail-vendeur-refus-compromis/",
+          "url": "https://www.mysweetimmo.com/2026/12/22/safti-bilan-2026-chiffre-affaires-conseillers-gabriel-pacheco/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier près de Lyon : 163 logements neufs à Saint-Genis-Laval",
-          "analyse": "À Saint-Genis-Laval, un nouveau quartier desservi par le métro B accueillera près de 1 350 logements. BNP Paribas Immobilier lance la commercialisation des 163 appartements de Valona.\nCet article Immobilier près de Lyon : 163 logements neufs à Saint-Genis-Laval est apparu en premier sur MySweetImmo.",
+          "titre": "Immobilier : Un bon de visite ne suffit pas à justifier 29 500 euros de commissi",
+          "analyse": "Le bien a été vendu 590 000 euros et le bon de visite mentionnait 5 % d’honoraires. Pourtant, la Cour de cassation annule la condamnation de l’acheteur à payer la commission d’agence.\nCet article Immobilier : Un bon de visite ne suffit pas à justifier 29 500 euros de commission est apparu en premier",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/21/immobilier-saint-genis-laval-163-logements-neufs-valona/",
+          "url": "https://www.mysweetimmo.com/2026/12/22/commission-agent-immobilier-bon-visite-vente-forcee/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier : Combien coûte l’adaptation de son logement pour vieillir chez soi ?",
-          "analyse": "Douche de plain-pied, barres d’appui, monte-escalier… Quel budget prévoir pour rester chez soi le plus longtemps possible et sur quelles aides compter ? Les enseignements du sondage OpinionWay pour Sofinco.\nCet article Immobilier : Combien coûte l’adaptation de son logement pour vieillir chez soi ? ",
+          "titre": "Budget 2027 : L’UNPI alerte sur le risque de décourager les propriétaires",
+          "analyse": "Pour attirer de nouveaux bailleurs, encore faut-il ne pas décourager ceux qui ont déjà investi. L’UNPI demande que les Sages examinent la réforme du LMNP.\nCet article Budget 2027 : L’UNPI alerte sur le risque de décourager les propriétaires est apparu en premier sur MySweetImmo.",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/21/vieillir-chez-soi-adapter-logement-cout-seniors/",
+          "url": "https://www.mysweetimmo.com/2026/12/22/budget-2027-lmnp-unpi-conseil-constitutionnel/",
           "niveau": "moyen"
         },
         {
-          "titre": "Professionnels de l’immobilier : Ce qui change pour vos déclarations de TVA au 1",
-          "analyse": "Vous dirigez une agence ou êtes mandataire indépendant ? Fini les déclarations annuelles au régime simplifié. Préparez votre trésorerie pour 2027.\nCet article Professionnels de l’immobilier : Ce qui change pour vos déclarations de TVA au 1er janvier 2027 est apparu en premier sur MySweetImmo.",
+          "titre": "Immobilier neuf à Lille : Cogedim transforme un ancien hangar en 89 logements so",
+          "analyse": "Sous le chantier, des catiches : d’anciennes carrières souterraines qu’il a fallu combler de juin à novembre 2025 avant de construire. À Lille-Sud, 89 logements locatifs sortent de terre. Pour qui, et pour quand ?\nCet article Immobilier neuf à Lille : Cogedim transforme un ancien hangar en 89 logeme",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/21/agences-immobilieres-declarations-tva-2027/",
+          "url": "https://www.mysweetimmo.com/2026/12/22/immobilier-neuf-a-lille-cogedim-transforme-un-ancien-hangar-en-89-logements-sociaux-et-intermediaires/",
           "niveau": "moyen"
         }
       ]
@@ -229,59 +201,73 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Projet d'attentat: Nuñez accusé par LFI de \"minimiser\" les menaces, \"des personn",
-          "analyse": "La France insoumise a déploré lundi ne pas avoir été prévenue d&#039;un projet d&#039;attentat contre son siège et accusé le ministre de l&#039;Intérieur Laurent Nuñez de \"minimiser\" les menaces qui la concernent, M...",
+          "titre": "Outre-mer : jusqu'à 3.700 euros d'allocation pour faciliter le retour en 2027",
+          "analyse": "Le gouvernement mettra en oeuvre au 1er janvier 2027 trois nouvelles aides à la mobilité professionnelle des ultramarins, dont le passeport pour le retour, selon un arrêté publié mardi a...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/projet-d-attentat-nunez-accuse-par-lfi-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-le-pen-145163",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "À Cadarache, le réacteur expérimental RJH prépare l'avenir de l'industrie et de ",
-          "analyse": "Les piscines sont terminées et les techniciens s&#039;activent à fixer des câbles dans des espaces exigus : à Cadarache (Bouches-du-Rhône), le chantier du réacteur nucléaire expérimental Jules Horowitz (RJ...",
-          "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/a-cadarache-le-reacteur-experimental-rjh-prepare-l-avenir-de-l-industrie-et-de-la-medecine-nucleaires-145145",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "10 recettes de fêtes faciles et gourmandes repérées sur Instagram pour vous",
-          "analyse": "Les cadeaux sont emballés mais il vous reste à trouver LA bonne idée pour votre menu du réveillon? Sur Instagram, les chefs et créateurs de contenus culinaires ne manquent pas de bonnes idées. On s&#039;inspire!",
-          "source": "notretemps.com",
-          "url": "https://www.notretemps.com/vie-pratique/cuisine/recettes-de-fetes-reperees-sur-instagram-144917",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Prix du carburant : des forestiers bloquent un dépôt pétrolier près de Rennes",
-          "analyse": "Des représentants d&#039;entreprises forestières bloquent lundi le dépôt pétrolier TotalEnergies de Vern-sur-Seiche (Ille-et-Vilaine) pour réclamer au gouvernement des aides aux carburants et une simplific...",
-          "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/prix-du-carburant-des-forestiers-bloquent-un-depot-petrolier-pres-de-rennes-145158",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Le projet terroriste visant notamment LFI, symptomatique des nouvelles menaces",
-          "analyse": "De nouvelles menaces, \"assez difficiles à caractériser\": le projet terroriste de deux jeunes suspects, visant notamment LFI, reflète l&#039;émergence de mouvances dans les radars de l&#039;antiterrorisme, class...",
-          "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/le-projet-terroriste-visant-notamment-lfi-symptomatique-des-nouvelles-menaces-145156",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Barrot dit être entré à Gaza, une première pour un chef de la diplomatie depuis ",
-          "analyse": "Le chef de la diplomatie française Jean-Noël Barrot a dit être brièvement entré dans la bande de Gaza lundi pour y acheminer de l&#039;aide, la première visite d&#039;un ministre des Affaires étrangères depuis...",
-          "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/barrot-dit-etre-entre-a-gaza-une-premiere-pour-un-chef-de-la-diplomatie-depuis-2023-145154",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "800 km à travers la France pour \"stopper l'hémorragie de la division\" raciste",
-          "analyse": "Après l&#039;assassinat raciste de Pengo Bossio Wangi à Trappes, en banlieue parisienne, en octobre, Abi a entrepris de traverser la France à pied, de Marseille jusqu&#039;au lieu du drame, pour appeler à la fr...",
-          "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/800-km-a-travers-la-france-pour-stopper-l-hemorragie-de-la-division-raciste-145152",
+          "url": "https://www.notretemps.com/depeches/outre-mer-jusqu-a-3700-euros-d-allocation-pour-faciliter-le-retour-en-2027-145194",
           "niveau": "moyen"
         },
         {
           "titre": "Replay du Webinaire santé : Maladies de l'hiver, les bons réflexes avec le Dr Fl",
           "analyse": "Chaque hiver, les virus reviennent en force et mettent notre organisme à rude épreuve. Comment renforcer ses défenses immunitaires? Quels gestes adopter pour limiter les risques de contamination? Quand faut-il consulter? Les antibiotiques, dans quel cas ils sont utiles? Sommeil et alimentation ont-i",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/sante-bien-etre/medecine/replay-du-webinaire-sante-maladies-de-l-hiver-les-bons-reflexes-avec-le-dr-flo-du-14-decembre-2025-145025",
+          "url": "https://www.notretemps.com/sante-bien-etre/medecine/replay-du-webinaire-sante-maladies-de-l-hiver-les-bons-reflexes-avec-le-dr-flo-du-14-decembre-2026-145193",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Cancer du pancréas : une patiente annonce saisir la Cour de justice de la Républ",
+          "analyse": "Une patiente atteinte d&#039;un cancer du pancréas métastasé affirme mardi avoir saisi la Cour de justice de la République (CJR) d&#039;une plainte visant le Premier ministre et la ministre de la...",
+          "source": "notretemps.com",
+          "url": "https://www.notretemps.com/depeches/cancer-du-pancreas-une-patiente-annonce-saisir-la-cour-de-justice-de-la-republique-145191",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Des dameuses 100 % électriques en piste dans les Alpes",
+          "analyse": "Trois grosses dameuses 100 % électriques ont commencé à fraiser les pistes de La Plagne, Val d&#039;Isère et Serre Chevalier, première étape vers une \"disparition\" promise des engins à moteur thermique, so...",
+          "source": "notretemps.com",
+          "url": "https://www.notretemps.com/depeches/des-dameuses-100-electriques-en-piste-dans-les-alpes-145189",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Macron à Beyrouth pour soutenir le président libanais, sous pression",
+          "analyse": "Après un déplacement hautement symbolique auprès des Casques bleus français dans le sud du Liban, Emmanuel Macron rencontre mardi à Beyrouth le président Joseph Aoun, mis sous pression par le Hezbolla...",
+          "source": "notretemps.com",
+          "url": "https://www.notretemps.com/depeches/macron-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-145183",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Outre-mer: jusqu'à 3.700 euros d'allocation pour faciliter le retour en 2027",
+          "analyse": "Le gouvernement mettra en oeuvre le 1er janvier 2027 trois nouvelles aides à la mobilité professionnelle pour les ultramarins, dont le passeport pour le retour, selon un arrêté publié ma...",
+          "source": "notretemps.com",
+          "url": "https://www.notretemps.com/depeches/outre-mer-jusqu-a-3700-euros-d-allocation-pour-faciliter-le-retour-en-2027-145187",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Les tensions d'approvisionnement bientôt résorbées sur l'antidépresseur Prozac",
+          "analyse": "L&#039;agence du médicament (ANSM) a prévu un retour à la normale \"dans les prochaines semaines\" de l&#039;approvisionnement en antidépresseurs à base de fluoxétine, plus connue sous le nom de Pro...",
+          "source": "notretemps.com",
+          "url": "https://www.notretemps.com/depeches/les-tensions-d-approvisionnement-bientot-resorbees-sur-l-antidepresseur-prozac-145185",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Une femme en garde à vue pour avoir mortellement poignardé son ex-conjoint",
+          "analyse": "Une femme est en garde à vue à Bordeaux depuis lundi soir, suspectée d&#039;avoir mortellement poignardé son ex-conjoint qu&#039;elle avait déjà agressé à l&#039;arme blanche au mois de juin, a-t-on appris mardi de...",
+          "source": "notretemps.com",
+          "url": "https://www.notretemps.com/depeches/une-femme-en-garde-a-vue-pour-avoir-mortellement-poignarde-son-ex-conjoint-145184",
+          "niveau": "moyen"
+        }
+      ]
+    },
+    {
+      "titre": "Finance_Pro",
+      "icone": "📰",
+      "niveau_global": "moyen",
+      "items": [
+        {
+          "titre": "ETF capitalisant ou distribuant : lequel choisir, et dans quelle enveloppe ?",
+          "analyse": "Dans un PEA, une assurance vie, un PER ou un compte-titres, prenez la part capitalisante de votre ETF. La distribuante ne se défend que pour toucher un revenu sans rien vendre, ou quand elle est la seule proposée. Un ETF distribuant vous verse le dividende, un capitalisant le garde dans son cours. L",
+          "source": "Epargnant 3.0",
+          "url": "https://www.epargnant30.fr/etf-capitalisant-distribuant/",
           "niveau": "moyen"
         }
       ]
@@ -292,17 +278,38 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Aux Etats-Unis, les investisseurs responsables organisent la résistance au backl",
-          "analyse": "A première vue, les chiffres ne sont pas bons. Selon une étude du forum de l’investissement responsable américain (US SIF, United States sustainable investment forum), les montants d’actifs sous gestion investis dans des fonds environnementaux, sociaux et de gouvernance (ESG) ont plafonné à 5 300 mi",
+          "titre": "2026 : 10 chiffres pour comprendre l'économie française au-delà du PIB",
+          "analyse": "1 - 15,4% de pauvreté, un record depuis 1996 C'est l'un des phénomènes économiques les plus marquants de ces dernières années dans le pays : la pauvreté repart à la hausse. Selon les données publiées en 2026 par l'Insee, environ 9,8 millions de personnes vivent sous le seuil de pauvreté dans le pays",
           "source": "Novethic",
-          "url": "https://www.novethic.fr/finance-durable/finance-verte/etats-unis-investisseurs-responsables-organisent-resistance-backlash",
+          "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/2026-10-chiffres-bilan-economique-france",
           "niveau": "moyen"
         },
         {
-          "titre": "2026 dans le rétro : L’Union européenne, à la recherche de la souveraineté perdu",
-          "analyse": "Le 28 février 2026, le monde s'est - une nouvelle fois - réveillé avec une terrible gueule de bois. Les Etats-Unis et Israël ont frappé l’Iran. En représailles, Téhéran a décidé de bloquer le détroit d’Ormuz, l’une des principales artères énergétiques du monde, transformée soudainement en zone de gu",
-          "source": "Novethic",
-          "url": "https://www.novethic.fr/environnement/climat/2026-dans-le-retro-lunion-europeenne-a-la-recherche-de-la-souverainete-perdue",
+          "titre": "Entraîné par la croissance du stockage, Entech poursuit sa mutation",
+          "analyse": "Le chiffre d’affaires est monté à 76 M€ en 2025 et en 2026 il était déjà presque à 72 M€ au premier semestre. La société bretonne Entech, cotée en Bourse, embauche et veut s’installer à l’international. Un bureau a été ouvert\nL’article Entraîné par la croissance du stockage, Entech poursuit sa mutat",
+          "source": "GreenUnivers",
+          "url": "https://www.greenunivers.com/2026/12/entraine-par-la-croissance-du-stockage-entech-poursuit-sa-mutation-441884/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Accélérer la décarbonation de l’industrie et du grand tertiaire [Dossier]",
+          "analyse": "L’industrie manufacturière et la construction représentent environ 17 % des émissions nationales de gaz à effet de serre, selon l’inventaire du Citepa. Leur décarbonation est donc un enjeu clé, qui était au coeur de la conférence « Décarbonation de l&#8217;industrie et du grand tertiaire » organisée",
+          "source": "GreenUnivers",
+          "url": "https://www.greenunivers.com/2026/12/accelerer-la-decarbonation-de-lindustrie-et-du-grand-tertiaire-dossier-442411/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Toujours suivi par la justice, Innovent assure mieux se porter",
+          "analyse": "Objet d’une nouvelle annonce judiciaire au Bodacc* le 18 décembre portant sur « un complément de jugement modifiant le plan de sauvegarde », le développeur-producteur éolien Innovent confirme être toujours sous surveillance du tribunal. Son fondateur et dirigeant Grégoire Verhaeghe assure cependant ",
+          "source": "GreenUnivers",
+          "url": "https://www.greenunivers.com/2026/12/toujours-suivi-par-la-justice-innovent-assure-mieux-se-porter-442389/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "CloudGrid Energy prépare l’acquisition de dix micro centres de données",
+          "analyse": "CloudGrid Energy vient d’annoncer la signature d’un nouveau contrat avec l’opérateur de petits centres de données Policloud, pour un conteneur sur le site d’un parc éolien en Loire-Atlantique. La jeune entreprise confirme dans la foulée un achat groupé de 10 conteneurs en début d’année prochaine. Po",
+          "source": "GreenUnivers",
+          "url": "https://www.greenunivers.com/2026/12/cloudgrid-energy-prepare-lacquisition-de-10-micro-centres-de-donnees-442430/",
           "niveau": "moyen"
         },
         {
@@ -310,13 +317,6 @@
           "analyse": "Double mouvement sur les prix de l’électricité. Les prix spot baissent, ceux pour l&#8217;année prochaine progressent légèrement. Le prix spot\nL’article Un Noël plus tranquille du côté des prix de l&rsquo;électricité [Marchés] est apparu en premier sur GreenUnivers.",
           "source": "GreenUnivers",
           "url": "https://www.greenunivers.com/2026/12/un-noel-plus-tranquille-du-cote-des-prix-de-lelectricite-marches-442380/",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Quels débouchés pour le biométhane à moyen terme ? [Etude]",
-          "analyse": "La fin des tarifs d&#8217;achat en guichet ouvert va transformer l&#8217;économie du biométhane. Le passage aux contrats d&#8217;achat privés, encouragés par les obligations pesant sur les consommateurs, soulève une question : quelle sera la valeur à long terme de la molécule et pour quels segments ",
-          "source": "GreenUnivers",
-          "url": "https://www.greenunivers.com/2026/12/quels-debouches-pour-le-biomethane-a-moyen-terme-etude-442283/",
           "niveau": "moyen"
         }
       ]
@@ -327,59 +327,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Le vibe coding ne tue pas le cahier des charges : il le rend obligatoire",
-          "analyse": "Faire écrire une application par une IA prend désormais une soirée. Ce qui manque n'est plus le code, mais la description exacte de ce qu'on attend.",
-          "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/intelligence-artificielle/1560643-le-vibe-coding-ne-tue-pas-le-cahier-des-charges-il-le-rend-obligatoire/",
+          "titre": "Comment PIGMENT a construit sa valeur en sept ans",
+          "analyse": "AI FIRST · Richard Menneveux · 22/12/2026Crédit : FRENCHWEB.FRAccès réservé — consultez les conditions sur FrenchWebDe la planification financière à l’intelligence artificielle agentique, Eléonore Crespo et Romain Niccoli ont porté PIGMENT au-delà des 100 millions de dollars de revenus récurrents an",
+          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
+          "url": "https://www.frenchweb.fr/comment-pigment-a-construit-sa-valeur-en-sept-ans/900000127?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
           "niveau": "moyen"
         },
         {
-          "titre": "Votre entreprise est-elle recommandée par les IA ? Le test à faire avant d'inves",
-          "analyse": "Avant d'investir dans le GEO, une PME devrait vérifier ce que les assistants IA connaissent réellement de son activité et ce qu'ils sont capables de justifier.",
-          "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/seo/1560777-votre-entreprise-est-elle-recommandee-par-les-ia-le-test-a-faire-avant-d-investir-dans-le-geo/",
+          "titre": "SAP en discussions exclusives pour racheter PIGMENT, deux mois après sa levée de",
+          "analyse": "SAP en discussions exclusives pour racheter PIGMENT, deux mois après sa levée de 223 millions d’euros",
+          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
+          "url": "https://www.frenchweb.fr/breaking-news/sap-en-discussions-exclusives-pour-racheter-pigment-deux-mois-apres-sa-levee-de-223-millions-d-euros/03470cb9-5e8d-4244-bf1d-a60f6b12a495?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
           "niveau": "moyen"
         },
         {
-          "titre": "IA en entreprise : tout se joue sur la qualité des données",
-          "analyse": "Le vrai frein à l'IA n'est pas le modèle mais la maturité des données. L'avenir appartient aux entreprises qui sauront unifier, gouverner et sécuriser leur socle.",
+          "titre": "Offrir moins, mais offrir mieux : vers une nouvelle culture du cadeau ?",
+          "analyse": "À l'approche des fêtes, les cadeaux occupent une place centrale dans nos habitudes de consommation. Pourtant, dans un contexte où le pouvoir d'achat diminue, notre rapport au cadeau change.",
           "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/intelligence-artificielle/1560659-ia-en-entreprise-tout-se-joue-sur-la-qualite-des-donnees/",
+          "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560593-offrir-moins-mais-offrir-mieux-vers-une-nouvelle-culture-du-cadeau/",
           "niveau": "moyen"
         },
         {
-          "titre": "Agents autonomes, percée chinoise, chute des prix… La folle année de l'IA en qua",
-          "analyse": "Les agents consomment désormais 81% des tokens d'OpenRouter, la plateforme rachetée par Stripe, et le prix moyen du million de tokens a chuté de 84%. Décryptage des quatre tendances qui devraient se prolonger en 2027.",
+          "titre": "Holdings patrimoniales : la taxe de 20% s'applique pour la première fois au 31 d",
+          "analyse": "Le 31 décembre, la taxe de 20% sur les holdings patrimoniales frappe pour la première fois. Villa, bateau, voiture logés en société : qui est visé, combien ça coûte et que vérifier d'ici là.",
           "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/intelligence-artificielle/1560621-ce-que-3-millions-de-milliards-de-tokens-revelent-de-l-ia-en-2026/",
+          "url": "https://www.journaldunet.com/economie/immobilier/1560573-holdings-patrimoniales-la-taxe-de-20-s-applique-pour-la-premiere-fois-au-31-decembre/",
           "niveau": "moyen"
         },
         {
-          "titre": "Former à l'IA ceux qui partent de zéro : un ordre simple plutôt qu'un catalogue ",
-          "analyse": "Face à la liste des outils d'IA, un débutant ne sait pas par où commencer. Un parcours en marches vérifiées lui donne des bases qui résistent au changement d'outils.",
+          "titre": "On ne finance pas un logement sur vingt-cinq ans avec des règles qui changent to",
+          "analyse": "Et si la première réforme du logement consistait à cesser d'en changer les règles ?",
           "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/intelligence-artificielle/1560607-former-a-l-ia-ceux-qui-partent-de-zero-un-ordre-simple-plutot-qu-un-catalogue-d-outils/",
+          "url": "https://www.journaldunet.com/economie/immobilier/1560527-on-ne-finance-pas-un-logement-sur-vingt-cinq-ans-avec-des-regles-qui-changent-tous-les-ans/",
           "niveau": "moyen"
         },
         {
-          "titre": "SEO local : pourquoi tant de restaurants restent invisibles sur Google",
-          "analyse": "Le client qui cherche où dîner tape sa recherche sur Google, à deux rues de chez vous. Beaucoup de restaurants passent pourtant à côté, pour des raisons simples.",
+          "titre": "Bijou signé : ce qui fait sa valeur à la revente",
+          "analyse": "Une grande signature ne fait pas, à elle seule, le prix d'un bijou. Poinçons, atelier, état, écrin et papiers : ce qu'un professionnel vérifie avant de faire une offre.",
           "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/seo/1560649-seo-local-pourquoi-tant-de-restaurants-restent-invisibles-sur-google/",
+          "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560473-bijou-signe-ce-qui-fait-sa-valeur-a-la-revente/",
           "niveau": "moyen"
         },
         {
-          "titre": "Après l'économie de l'attention, l'IA invente l'économie de l'attachement",
-          "analyse": "Les réseaux sociaux captent notre attention, les IA conversationnelles vont plus loin : elles tissent une véritable relation affective avec nous.",
+          "titre": "Bijoux d'artistes : ce que recherchent les collectionneurs",
+          "analyse": "Un bijou dessiné par un peintre ou un sculpteur ne se juge pas au poids. Artiste, édition, numéro, état, documents : ce que regardent les collectionneurs.",
           "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/intelligence-artificielle/1560629-apres-l-economie-de-l-attention-l-ia-invente-l-economie-de-l-attachement/",
+          "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560901-bijoux-d-artistes-ce-que-recherchent-les-collectionneurs/",
           "niveau": "moyen"
         },
         {
-          "titre": "Web analytics et IA : jusqu'où automatiser l'analyse sans perdre le contrôle de ",
-          "analyse": "L'IA fait gagner un temps précieux aux équipes data et marketing. Mais lui confier ses décisions reste risqué : où placer la frontière entre machine et analyste ?",
+          "titre": "SAS et SASU à l'IR : le contentieux des charges sociales en cinq questions",
+          "analyse": "SASU à l'impôt sur le revenu :  alors que les redressements fiscaux se poursuivent, nous répondons aux cinq questions qui nous sont fréquemment posées par les contribuables.",
           "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/seo/1560675-web-analytics-et-ia-jusqu-ou-automatiser-l-analyse-sans-perdre-le-controle-de-ses-decisions/",
+          "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560341-sas-et-sasu-a-l-ir-le-contentieux-des-charges-sociales-en-cinq-questions/",
           "niveau": "moyen"
         }
       ]
