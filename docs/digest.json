@@ -1,8 +1,8 @@
 {
-  "date_fr": "Wednesday 23 December 2026",
-  "compte_articles": 250,
+  "date_fr": "Thursday 24 December 2026",
+  "compte_articles": 233,
   "compte_forts": 0,
-  "compte_moyens": 250,
+  "compte_moyens": 233,
   "synthese_jour": "Synthese IA non disponible (fallback). Consultez les articles ci-dessous.",
   "chiffres_cles": [],
   "sections": [
@@ -12,59 +12,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "EN DIRECT, mort de Clint Eastwood : Barbra Streisand salue « une authenticité re",
-          "analyse": "L’acteur et cinéaste américain, connu pour ses rôles de cow-boy, de flic brutal ou de vieillard faussement misanthrope, est mort mardi 22 décembre à l’âge de 96 ans. Il comptait plus d’une centaine de films à son actif, dont certains ont remporté les plus grands prix (Oscar du meilleur réalisateur e",
+          "titre": "Episode El Niño : « On va vers un état de fusion permanent entre la crise climat",
+          "analyse": "Dans un entretien au « Monde », Jean-Michel Valantin, chercheur en études stratégiques et sociologie de la défense, explique que l’épisode en cours de ce phénomène naturel est d’autant plus inquiétant qu’il survient dans un contexte global déjà déstabilisé par plusieurs conflits majeurs et les effet",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/culture/live/2026/12/23/en-direct-mort-de-clint-eastwood-barbra-streisand-salue-une-authenticite-reconnaissable-entre-toutes_6824844_3246.html",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/24/episode-el-nino-on-va-vers-un-etat-de-fusion-permanent-entre-la-crise-climatique-et-toutes-les-autres-crises_6825041_3244.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Emmanuel Macron et les Français, dix ans d’incompréhension réciproque",
-          "analyse": "« Macron, histoire d’une révolution manquée » (4/7). Plébiscité en 2017, le chef de l’Etat, qui prétendait nouer une relation directe avec le peuple, s’en est peu à peu détaché. Sa politique a déçu et son style « jupitérien » lui a valu la détestation des Français.",
+          "titre": "EN DIRECT, guerre en Ukraine : Kiev et Moscou s’accusent mutuellement de violer ",
+          "analyse": "Le président ukrainien Volodymyr Zelensky a fait état jeudi d’une situation « calme » dans l’ensemble en Ukraine à l’occasion du cessez-le-feu de Noël entre Moscou et Kiev, tout en évoquant des « violations » de la Russie. Le ministère de la défense russe a également fait état de violations de la tr",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/23/emmanuel-macron-et-les-francais-dix-ans-d-incomprehension-reciproque_6824867_823448.html",
+          "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-treve-de-noel-entree-en-vigueur-mercredi-soir_6823647_3210.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Dans la défense, l’autonomie historique de la France menacée par les difficultés",
-          "analyse": "« La France sous dépendances » (7/8). Lancée dans les années 1960, la stratégie d’indépendance dans la défense a permis de créer une industrie capable de répondre aux besoins de la dissuasion nucléaire et des armées. Mais l’arrivée de nouvelles technologies, le retour des guerres et l’endettement du",
+          "titre": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tu",
+          "analyse": "Le dernier Noël du double quinquennat d’Emmanuel Macron intervient dans un moment politique intense chez les catholiques. La liesse autour de la visite en France du pape Léon XIV en septembre a laissé place à un mouvement social et une campagne électorale qui divisent les familles.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/23/dans-la-defense-l-autonomie-historique-de-la-france-menacee-par-les-difficultes-budgetaires-et-le-basculement-vers-la-guerre-connectee_6824876_3234.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Edouard Philippe, rattrapé par un conflit social au Havre, tente de reprendre la",
-          "analyse": "Le candidat Horizons à l’élection présidentielle avait confié à ses équipes la gestion de la grève des fonctionnaires territoriaux, qui réclament une augmentation des salaires depuis plus d’un mois et ont cessé la collecte des ordures pendant dix jours. Il a finalement rencontré les syndicats vendre",
+          "titre": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume le recours contesté à",
+          "analyse": "S’il est élu président, le candidat insoumis envisage de convoquer un référendum via cet article du texte fondamental. Une voie de passage contestée par une large majorité des constitutionnalistes interrogés par « Le Monde », et par le Conseil constitutionnel lui-même.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/23/edouard-philippe-rattrappe-par-un-conflit-social-au-havre-tente-de-reprendre-la-main_6824851_823448.html",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Les sangliers prolifèrent et ravagent les cultures, semant la discorde entre agr",
-          "analyse": "Au sortir d’un été trop sec et trop chaud pour leurs exploitations, les agriculteurs font face depuis l’automne aux dégâts des sangliers sur leurs parcelles. Les destructions provoquées par cette espèce proliférante sont à la charge de fédérations de chasse dépassées qui peinent à lutter contre ce p",
+          "titre": "Bébés défenestrés à Pantin : l’une des jumelles est morte ; le suspect, ex-conjo",
+          "analyse": "Le second nourrisson est toujours en soins intensifs. Les faits ont été requalifiés en « homicide volontaire sur mineur » de moins de 15 ans et « tentative d’homicide aggravé », a fait savoir le procureur de Bobigny.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/23/les-sangliers-proliferent-et-ravagent-les-cultures-semant-la-discorde-entre-agriculteurs-et-chasseurs_6824838_3244.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Le comté de Sligo, vagues géantes et légendes d’Irlande",
-          "analyse": "Chaque mercredi et samedi, jusqu’au 2 janvier, découvrez notre sélection de dix voyages, en France et en Europe. Aujourd’hui, le n° 4. A deux heures de route de Dublin, la baie située face aux houles de l’Atlantique Nord attire des surfeurs du monde entier. Mais aussi les amoureux d’anciens récits g",
+          "titre": "Sous le capot des voitures électriques, des logiciels américains, des moteurs et",
+          "analyse": "« La France sous dépendances » (8/8). En retard dans le développement des véhicules électriques, Renault et Stellantis multiplient les partenariats industriels et technologiques avec Google, Qualcomm ou CATL.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/m-styles/article/2026/12/23/le-comte-de-sligo-vagues-geantes-et-legendes-d-irlande_6824803_4497319.html",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html",
           "niveau": "moyen"
         },
         {
-          "titre": "« On l’a changée de lycée à contrecœur, mais les blocus ne finissaient jamais » ",
-          "analyse": "Des parents d’élèves de lycées bloqués ont pris la décision de tenter d’inscrire leur enfant dans un établissement privé pour préserver sa scolarité. Souvent d’accord avec les revendications des élèves, ils disent agir à rebours de leurs idéaux, avec leur « casquette de parents » plus que de « citoy",
+          "titre": "En Belgique, la décision de reporter l’achat de F-35 exaspère l’ambassadeur amér",
+          "analyse": "Coutumier des polémiques, Bill White, l’ambassadeur des Etats-Unis en Belgique, a laissé éclater sa colère après qu’une commande d’avions de chasse américains a été retardée pour cause de démission du gouvernement belge.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/23/on-l-a-changee-de-lycee-a-contrec-ur-mais-les-blocus-ne-finissaient-jamais-ces-familles-qui-font-le-choix-du-prive-pour-leur-enfant-a-la-suite-du-mouvement-lyceen_6824836_3224.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/en-belgique-la-decision-de-reporter-l-achat-de-f-35-exaspere-l-ambassadeur-americain_6825053_3210.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Les marchés de Noël, faux temples de la tradition depuis plusieurs siècles",
-          "analyse": "« Cliché de Noël » (1/3). Les foires de décembre sont associées à des us d’antan et régulièrement accusées de perdre leur âme. En réalité, des santons jusqu’à l’aligot halal, elles n’ont jamais cessé d’évoluer.",
+          "titre": "Agression raciste à Lisieux : un homme en détention provisoire, soupçonné d’avoi",
+          "analyse": "Un homme de 33 ans a été interpellé le 17 décembre dans la ville normande, soupçonné de gestes racistes et d’avoir menacé de renverser avec sa voiture trois enfants noirs d’une même famille le 15 décembre. Il sera jugé le 15 février pour « menaces de mort » et « injures racistes ».",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/23/les-marches-de-noel-faux-temples-de-la-tradition-depuis-plusieurs-siecles_6824804_4355770.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/24/agression-raciste-a-lisieux-un-homme-en-detention-provisoire-soupconne-d-avoir-voulu-percuter-trois-enfants-noirs-avec-sa-voiture_6825093_3224.html",
           "niveau": "moyen"
         }
       ]
@@ -75,38 +75,10 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Cheaper gas took the edge off inflation in November, but price pressures still b",
-          "analyse": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end 2026 with the highest inflation rate in four years.",
-          "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retiremen",
-          "analyse": "“Her employer does not offer any retirement plan.”",
-          "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper a",
-          "analyse": "The cybersecurity trade is red hot — and prompting investors to consider whether old-school technologies may be able to offer protections.",
-          "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Here’s something to talk about around the table this holiday: Your will and fina",
-          "analyse": "These topics are tough to discuss but so important — both for you and for your loved ones after you’re gone.",
-          "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/heres-something-to-talk-about-around-the-table-this-holiday-your-will-and-final-wishes-174e2253?mod=mw_rss_topstories",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Retailers are patenting tech that could use your data to set in-store prices — a",
-          "analyse": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.",
-          "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
+          "titre": "Who was the best CEO of 2026?",
+          "analyse": "We assess the world’s top-performing chief executives",
+          "source": "Business",
+          "url": "https://www.economist.com/business/2026/12/23/who-was-the-best-ceo-of-2026",
           "niveau": "moyen"
         },
         {
@@ -117,17 +89,59 @@
           "niveau": "moyen"
         },
         {
-          "titre": "These two professors say the unlikely solutions to America’s affordability crisi",
-          "analyse": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
+          "titre": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How",
+          "analyse": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
           "niveau": "moyen"
         },
         {
-          "titre": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I repla",
-          "analyse": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+          "titre": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal ",
+          "analyse": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
           "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "How Nvidia tumbled from its perch as the world’s most valuable company — in one ",
+          "analyse": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
+          "source": "MarketWatch.com - Top Stories",
+          "url": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "You could have over $400 in unused perks hiding in your subscriptions",
+          "analyse": "Time to check whether those recurring charges are worth your hard-earned money.",
+          "source": "MarketWatch.com - Top Stories",
+          "url": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "I don’t want to exchange holiday gifts with my friends anymore. How can I get ou",
+          "analyse": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
+          "source": "MarketWatch.com - Top Stories",
+          "url": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retiremen",
+          "analyse": "“Her employer does not offer any retirement plan.”",
+          "source": "MarketWatch.com - Top Stories",
+          "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+          "niveau": "moyen"
+        }
+      ]
+    },
+    {
+      "titre": "Marches financiers",
+      "icone": "🏛️",
+      "niveau_global": "moyen",
+      "items": [
+        {
+          "titre": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+          "analyse": "",
+          "source": "ECB - European Central Bank",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
           "niveau": "moyen"
         }
       ]
@@ -138,59 +152,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "CORUM Butler : croissance maintenue et inflation en recul en 2027 ?",
-          "analyse": "CORUM Butler dévoile ses scénarios macroéconomiques pour 2027, entre recul de l’inflation, maintien de la croissance et risques persistants.",
+          "titre": "SCPI d’ATLAND Voisin : acquisitions, revalorisation et distribution",
+          "analyse": "Les SCPI d’ATLAND Voisin clôturent 2026 entre acquisitions immobilières, revalorisation du prix de part et évolution de la distribution des revenus.",
           "source": "MeilleureSCPI.com",
-          "url": "https://www.meilleurescpi.com/actualites/corum-butler-croissance-maintenue-et-inflation-en-recul-en/",
+          "url": "https://www.meilleurescpi.com/actualites/scpi-d-atland-voisin-acquisitions-revalorisation-et-distribution/",
           "niveau": "moyen"
         },
         {
-          "titre": "Dons familiaux : vers une exonération de 70 000 € sans limite d’âge",
-          "analyse": "Budget 2027 : Sébastien Lecornu propose de relever à 70 000 € le plafond des dons familiaux exonérés et de supprimer la limite d’âge des donateurs.",
+          "titre": "La SCPI CORUM Origin clôture 2026 sur 3,8 M€ de plus-values en Italie",
+          "analyse": "La SCPI CORUM Origin cède deux actifs commerciaux en Italie pour 23 M€, générant 3,8 M€ de plus-values avant frais. Retour sur ses arbitrages de 2026.",
           "source": "MeilleureSCPI.com",
-          "url": "https://www.meilleurescpi.com/actualites/dons-familiaux-vers-une-exoneration-de-70-000-eur-sans-limite-d-age/",
+          "url": "https://www.meilleurescpi.com/actualites/la-scpi-corum-origin-cloture-sur-3-8-meur-de-plus-values-en-italie/",
           "niveau": "moyen"
         },
         {
-          "titre": "Le prix de part de la SCPI NCap Continent passe de 210 € à 214 €",
-          "analyse": "La SCPI NCap Continent revalorise son prix de part de 1,90 %, à 214 €, à la suite de l’appréciation de son patrimoine immobilier européen.",
-          "source": "MeilleureSCPI.com",
-          "url": "https://www.meilleurescpi.com/actualites/le-prix-de-part-de-la-scpi-ncap-continent-passe-de-210-eur-a-214-eur/",
+          "titre": "Praemia Healthcare cède les murs de la Polyclinique de Limoges pour 95 millions ",
+          "analyse": "Praemia REIM France annonce, pour le compte de Praemia Healthcare, la cession des murs de la Polyclinique de Limoges, site François Chénieux, à son exploitant, pour 95 millions d&#8217;euros droits inclus. Un actif de santé acquis en externalisation en 2012 L&#8217;établissement de médecine, chirurg",
+          "source": "Pierrepapier.fr",
+          "url": "https://pierrepapier.fr/communique/praemia-healthcare-cede-les-murs-de-la-polyclinique-de-limoges-pour-95-millions-deuros/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier neuf près de Thionville : 465 logements en projet à Manom",
-          "analyse": "Près du Luxembourg, l’ancienne friche Whirlpool à Manom va accueillir un quartier de 465 logements, dont 90 pour les primo-accédants. Les premières livraisons sont annoncées fin 2028.\nCet article Immobilier neuf près de Thionville : 465 logements en projet à Manom est apparu en premier sur MySweetIm",
+          "titre": "Vendre son appartement : Quels diagnostics immobiliers et documents de coproprié",
+          "analyse": "DPE, superficie Carrez, charges, travaux votés : voici les documents à réunir avant de mettre votre appartement en vente et les erreurs à éviter.\nCet article Vendre son appartement : Quels diagnostics immobiliers et documents de copropriété fournir à l’acheteur ? est apparu en premier sur MySweetImm",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/23/immobilier-neuf-manom-thionville-franco-suisse-deux-lacs/",
+          "url": "https://www.mysweetimmo.com/2026/12/24/diagnostics-obligatoires-vente-appartement/",
           "niveau": "moyen"
         },
         {
-          "titre": "Investissement locatif à Lyon : Quand le coût des travaux grignote la rentabilit",
-          "analyse": "En dix ans, le coût des travaux au mètre carré a bondi de 48 % quand les prix d’achat n’ont progressé que de 2 %, selon les chiffres d’Adequade. À Lyon, ce spécialiste de l’investissement locatif tire les enseignements de 126 opérations immobilières.\nCet article Investissement locatif à Lyon : Quand",
+          "titre": "Vendre sa maison : Quels diagnostics immobiliers devez-vous fournir à l’acheteur",
+          "analyse": "Fosse septique, maison ancienne, mauvais DPE… Les documents à remettre à votre acheteur varient selon le bien. Voici ceux à anticiper et quand les renouveler.\nCet article Vendre sa maison : Quels diagnostics immobiliers devez-vous fournir à l’acheteur ? est apparu en premier sur MySweetImmo.",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/23/investissement-locatif-lyon-travaux-rentabilite-division/",
+          "url": "https://www.mysweetimmo.com/2026/12/24/diagnostics-obligatoires-vente-maison/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier : Après la vente, vous pouvez rester responsable de vos travaux penda",
-          "analyse": "Un propriétaire qui rénove son logement avant de le vendre peut rester responsable des dommages liés à ses travaux pendant dix ans. La Cour de cassation rappelle toutefois que cette garantie ne s’applique pas à tous les travaux.\nCet article Immobilier : Après la vente, vous pouvez rester responsable",
+          "titre": "Home staging immobilier : « Un bien qui ne se vend pas est rarement un mauvais b",
+          "analyse": "Un bureau transformé en débarras, une ampoule grillée, des photos prises trop tôt… Cinq erreurs suffisent à faire traîner une vente. Les repérez-vous dans vos mandats, ou chez vous ?\nCet article Home staging immobilier : « Un bien qui ne se vend pas est rarement un mauvais bien », Kevin Laigle (Ques",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/23/travaux-avant-vente-immobilier-responsabilite-garantie-decennale/",
+          "url": "https://www.mysweetimmo.com/2026/12/24/home-staging-5-erreurs-freinent-vente-immobiliere/",
           "niveau": "moyen"
         },
         {
-          "titre": "Rénovation énergétique : Bouygues Bâtiment Sud-Est et Oteis retenus par la Régio",
-          "analyse": "En Provence-Alpes-Côte d’Azur, plus de 1,3 million de logements devraient être rénovés d’ici 2050. Bouygues Bâtiment Sud-Est et Oteis proposent aux copropriétés une offre de rénovation tout-en-un, des études à la livraison des travaux.\nCet article Rénovation énergétique : Bouygues Bâtiment Sud-Est e",
+          "titre": "Immobilier : Il voulait acheter les murs de son hôtel, mais laisse passer le dél",
+          "analyse": "Locataire d’un hôtel depuis 1988, il souhaitait en acheter les murs pour 650 000 euros. Il n’a pas justifié de son financement dans les délais et le bien a été vendu à un autre acquéreur.\nCet article Immobilier : Il voulait acheter les murs de son hôtel, mais laisse passer le délai et la vente lui é",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/23/renovation-energetique-bouygues-batiment-sud-est-oteis-region-sud/",
+          "url": "https://www.mysweetimmo.com/2026/12/24/locataire-commercial-offre-vente-frais-agence-cassation/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier : Un député veut faciliter la vente des logements à rénover",
-          "analyse": "Sur une maison vendue 200 000 euros, le notaire pourrait retenir 30 000 euros pour garantir les travaux promis par le vendeur. Comment fonctionnerait cette garantie ?\nCet article Immobilier : Un député veut faciliter la vente des logements à rénover est apparu en premier sur MySweetImmo.",
+          "titre": "Immobilier neuf à Dijon : BNP Paribas Immobilier Promotion lance 55 logements",
+          "analyse": "Du studio de 31 m² au duplex familial de 126 m², BNP Paribas Immobilier Promotion lance la commercialisation de Ducéa, une résidence de 55 logements avenue du Drapeau, à proximité du tramway.\nCet article Immobilier neuf à Dijon : BNP Paribas Immobilier Promotion lance 55 logements est apparu en prem",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/23/vente-logements-renover-proposition-loi-jolivet/",
+          "url": "https://www.mysweetimmo.com/2026/12/24/immobilier-neuf-dijon-ducea-bnp-paribas-immobilier-promotion/",
           "niveau": "moyen"
         }
       ]
@@ -201,59 +215,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "La fuite des dépôts sur le Livret A s'est poursuivie en novembre",
-          "analyse": "Les épargnants ont continué de se détourner du Livret A au mois de novembre, selon les données publiées mercredi par la Caisse des dépôts, à cause de son taux jugé moins attractif que d&#039;autres placeme...",
+          "titre": "Titres-restaurant : la loi pérennisant leur utilisation au supermarché promulgué",
+          "analyse": "La loi pérennisant la possibilité d&#039;utiliser des titres-restaurant au supermarché, tout en favorisant les restaurateurs, a été promulguée jeudi au Journal officiel, dix jours après son adoption par le...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-145233",
+          "url": "https://www.notretemps.com/depeches/titres-restaurant-la-loi-perennisant-leur-utilisation-au-supermarche-promulguee-145265",
           "niveau": "moyen"
         },
         {
-          "titre": "Paris : deux morts dans l'incendie d'une chambre de bonne dans le 16e arrondisse",
-          "analyse": "Deux personnes ont perdu la vie dans l&#039;incendie d&#039;une chambre de bonne au dernier étage d&#039;un immeuble du 16e arrondissement de Paris dans la nuit de lundi à mardi, ont indiqué mercredi le parquet et l...",
+          "titre": "Procès en février pour le hacker de la Commission de la carte de presse",
+          "analyse": "Un suspect de 19 ans sera jugé le 11 février pour la cyberattaque visant la Commission de la carte d&#039;identité des journalistes professionnels (CCIJP) et concernant près de 157.000 personnes, a annoncé...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/paris-deux-morts-dans-l-incendie-d-une-chambre-de-bonne-dans-le-16e-arrondissement-145232",
+          "url": "https://www.notretemps.com/depeches/proces-en-fevrier-pour-le-hacker-de-la-commission-de-la-carte-de-presse-145264",
           "niveau": "moyen"
         },
         {
-          "titre": "L'ostéopathe du Doubs condamné pour viols a fait appel",
-          "analyse": "L&#039;ostéopathe condamné la semaine dernière à 15 ans de réclusion criminelle à Besançon pour viols et agressions sexuelles de patientes a fait appel, ont indiqué mercredi à l&#039;AFP son avocate, Christine...",
+          "titre": "Polynésie : la dépression Zita s'affaiblit mais quatre atolls restent en alerte",
+          "analyse": "Zita a été rétrogradée de dépression tropicale forte à modérée mercredi soir (jeudi matin à Paris) en passant près de Mataiva, en Polynésie française, où quatre îles des Tuamotu restent en vigilance r...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/l-osteopathe-du-doubs-condamne-pour-viols-a-fait-appel-145231",
+          "url": "https://www.notretemps.com/depeches/polynesie-la-depression-zita-s-affaiblit-mais-quatre-atolls-restent-en-alerte-145263",
           "niveau": "moyen"
         },
         {
-          "titre": "Nouvelle hausse en vue pour les forfaits hospitaliers, les syndicats indignés",
-          "analyse": "Déjà revus à la hausse en mars, les forfaits facturés aux personnes en cas d&#039;hospitalisation ou de passage aux urgences devraient augmenter à partir du 1er février, ce qui indigne syndicats et associa...",
+          "titre": "\"Bassines\" : feu vert au remplissage à Sainte-Soline, \"passage en force\" selon l",
+          "analyse": "La préfecture des Deux-Sèvres a ouvert la voie au remplissage de la retenue d&#039;irrigation contestée de Sainte-Soline en accordant une dérogation à la protection d&#039;espèces, un \"passage en force\" selon l...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/nouvelle-hausse-en-vue-pour-les-forfaits-hospitaliers-les-syndicats-indignes-145230",
+          "url": "https://www.notretemps.com/depeches/bassines-feu-vert-au-remplissage-a-sainte-soline-passage-en-force-selon-les-opposants-145262",
           "niveau": "moyen"
         },
         {
-          "titre": "Grève chez OVHcloud : les négociations dans l'impasse avant les fêtes, selon la ",
-          "analyse": "Deux semaines après le lancement d&#039;un mouvement de grève historique sur le centre de données d&#039;OVHcloud à Gravelines (Nord), le mouvement se poursuit mercredi après des négociations infr...",
+          "titre": "Des maires règlementent la tournée du Père Noël",
+          "analyse": "Autorisation de survol et stationnement gratuit des traîneaux : à la veille de Noël, de nombreuses communes ont pris des arrêtés sans valeur juridique réglementant le passage du Père Noël et de ses lu...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/greve-chez-ovhcloud-les-negociations-dans-l-impasse-avant-les-fetes-selon-la-cgt-145228",
+          "url": "https://www.notretemps.com/depeches/des-maires-reglementent-la-tournee-du-pere-noel-145261",
           "niveau": "moyen"
         },
         {
-          "titre": "Polynésie: vigilance rouge et évacuations aux Tuamotu face à la dépression Zita",
-          "analyse": "Le nord-ouest de l&#039;archipel des Tuamotu, en Polynésie française, se prépare au passage de la dépression tropicale Zita: quatre îles y ont été placées en vigilance rouge et environ 350 habitants et tou...",
+          "titre": "Un système d'information du ministère de l'Intérieur ciblé par des \"activités ma",
+          "analyse": "Un système d&#039;information permettant l&#039;accès aux boîtes mail d&#039;agents administratifs du ministère de l&#039;Intérieur a été la cible \"d&#039;activités malveillantes\", a annoncé jeudi la place Beauv...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/polynesie-vigilance-rouge-et-evacuations-aux-tuamotu-face-a-la-depression-zita-145227",
+          "url": "https://www.notretemps.com/depeches/un-systeme-d-information-du-ministere-de-l-interieur-cible-par-des-activites-malveillantes-145260",
           "niveau": "moyen"
         },
         {
-          "titre": "Stellantis suspend la production dans deux usines françaises en février, inquiét",
-          "analyse": "Stellantis va mettre à l&#039;arrêt en février deux de ses cinq usines françaises d&#039;assemblage de voitures, à Rennes et Sochaux, prolongeant les arrêts de production de fin d&#039;année en raison des surcapacit...",
+          "titre": "Un système d'information du ministère de l'Intérieur ciblé par des \"activités ma",
+          "analyse": "Un système d&#039;information permettant l&#039;accès aux boîtes mail d&#039;agents administratifs du ministère de l&#039;Intérieur a été la cible \"d&#039;activités malveillantes\", a annoncé jeudi la place Beauvau.\"L&#039;origine...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/stellantis-suspend-la-production-dans-deux-usines-francaises-en-fevrier-inquietude-des-syndicats-145226",
+          "url": "https://www.notretemps.com/depeches/un-systeme-d-information-du-ministere-de-l-interieur-cible-par-des-activites-malveillantes-145259",
           "niveau": "moyen"
         },
         {
-          "titre": "Grève chez OVHcloud : les négociations dans l'impasse avant les fêtes, selon la ",
-          "analyse": "Deux semaines après le lancement d&#039;un mouvement de grève historique sur le centre de données d&#039;OVHcloud à Gravelines (Nord), le mouvement se poursuit mercredi après des négociations infructueuses avec...",
+          "titre": "Grippe aviaire : plus aucun foyer en France mais le risque reste \"élevé\"",
+          "analyse": "La France ne compte plus aucun foyer de grippe aviaire dans ses élevages de volailles, a affirmé jeudi la ministre de l&#039;Agriculture Annie Genevard, mais le niveau de risque reste \"élevé\" pour le momen...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/greve-chez-ovhcloud-les-negociations-dans-l-impasse-avant-les-fetes-selon-la-cgt-145225",
+          "url": "https://www.notretemps.com/depeches/grippe-aviaire-plus-aucun-foyer-en-france-mais-le-risque-reste-eleve-145258",
           "niveau": "moyen"
         }
       ]
@@ -264,24 +278,52 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "IA, climat, utopies... : cinq livres pour réinventer notre avenir",
-          "analyse": "\"L’Hiver dernier\", portrait d’une saison en voie de disparition - Le conseil de Florine Morestin Alors qu’année après année, nos montagnes se parent de moins en moins de blanc, que les températures peinent à descendre et que les saisons intermédiaires s’étirent, \"L’Hiver dernier\" ancre sur le papier",
+          "titre": "L'année 2026 en cinq photos marquantes",
+          "analyse": "L'un des incendies les plus importants de l'histoire en France, en Gironde Difficile d'imaginer une photo plus emblématique pour illustrer la crise climatique traversée par la France en 2026. La photo, prise au cœur d'un été caniculaire historique par le photographe Maximilien Lamy pour l'AFP réunit",
           "source": "Novethic",
-          "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/livres-transition-ecologique-2026-ia-utopies",
+          "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/lannee-2026-en-cinq-photos-marquantes",
           "niveau": "moyen"
         },
         {
-          "titre": "Le gouvernement présente le Fonds chaleur réduit et réformé",
-          "analyse": "Le Fonds chaleur sera réouvert d’ici fin janvier, a promis cet après-midi le ministère de la Transition écologique lors d’une communication à la presse. Selon de nouvelles modalités basées sur la compétitivité des projets et sur plus de transparence lors de l’attribution des aides. Cette sélectivité",
+          "titre": "Des financements privés pour les réseaux électriques  français ? [Dossier]",
+          "analyse": "Si le PIB était en forte croissance, le budget public à l’équilibre et la décarbonation de l’économie bien avancée, la question ne se poserait pas. Tel n’est pas le cas en France. Or la modernisation des réseaux publics de transport et distribution d’électricité, leur adaptation aux canicules, leur ",
           "source": "GreenUnivers",
-          "url": "https://www.greenunivers.com/2026/12/le-gouvernement-presente-le-profil-du-fonds-chaleur-reduit-et-reforme-442498/",
+          "url": "https://www.greenunivers.com/2026/12/des-financements-prives-pour-les-reseaux-electriques-francais-dossier-442475/",
           "niveau": "moyen"
         },
         {
-          "titre": "Quels arguments pour contester la résiliation des contrats solaires « S6-S10 » ?",
-          "analyse": "La résiliation des contrats solaires S06-S10 prévue par la loi de finances pour 2027 à son article 165 (ex article 82) fait l’objet de cinq contestations parlementaires devant le Conseil constitutionnel. Le spectre est large, allant des députés LFI aux sénateurs Les Républicains. Leurs textes respec",
+          "titre": "Les documents de la semaine",
+          "analyse": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou en consultation, documents de régulation, études pertinentes",
           "source": "GreenUnivers",
-          "url": "https://www.greenunivers.com/2026/12/quels-arguments-pour-contester-la-resiliation-des-contrats-solaires-s6-s10-442456/",
+          "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Les derniers arbitrages budgétaires renforcent les craintes pour l’éolien en mer",
+          "analyse": "Le budget 2027 a survécu aux multiples motions de censure mais son parcours n’est pas terminé et ses effets sur le monde de l&#8217;énergie non plus. En vue de la présidentielle, le gouvernement demande via une circulaire à ses ministres de\nL’article Les derniers arbitrages budgétaires renforcent le",
+          "source": "GreenUnivers",
+          "url": "https://www.greenunivers.com/2026/12/les-derniers-arbitrages-budgetaires-renforcent-les-craintes-pour-leolien-en-mer-442569/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Hydrolien : une avancée importante pour Flowatt",
+          "analyse": "Saisie par le gouvernement français en octobre, la Commission européenne a validé l’aide d’Etat nécessaire\nL’article Hydrolien : une avancée importante pour Flowatt est apparu en premier sur GreenUnivers.",
+          "source": "GreenUnivers",
+          "url": "https://www.greenunivers.com/2026/12/hydrolien-une-avancee-importante-pour-flowatt-442595/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Contrats solaires « S6-S10 » : les pouvoirs publics anticipent la décision du Co",
+          "analyse": "Les dispositions relatives aux contrats photovoltaïques antérieurs à 2011 dans la loi de Finances pour 2027 font l’objet de recours au Conseil constitutionnel mais la Direction générale de l&#8217;énergie et du climat (DGEC) a déjà demandé à certains exploitants de centrales subventionnées, en l’occ",
+          "source": "GreenUnivers",
+          "url": "https://www.greenunivers.com/2026/12/contrats-solaires-s6-s10-les-pouvoirs-publics-anticipent-sur-la-decision-du-conseil-constitutionnel-442585/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Reden déclenche son plan de suppression d’emplois",
+          "analyse": "Exclusif &#8211; Les réductions d’effectifs continuent et même s&#8217;accélèrent dans l’électricité renouvelable tricolore. Au tour de Reden d&#8217;engager un « plan de réorganisation », selon nos informations. Lequel vise à supprimer une soixantaine de postes et doit aboutir à un plan de sauvegar",
+          "source": "GreenUnivers",
+          "url": "https://www.greenunivers.com/2026/12/reden-declenche-son-plan-de-suppression-demplois-442542/",
           "niveau": "moyen"
         }
       ]
@@ -292,59 +334,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "COHERE finalise son rapprochement avec ALEPH ALPHA",
-          "analyse": "COHERE finalise son rapprochement avec ALEPH ALPHA",
-          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
-          "url": "https://www.frenchweb.fr/breaking-news/cohere-finalise-son-rapprochement-avec-aleph-alpha/9a692bf1-70c3-46c9-bb3a-989922f5d9a4?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Margrethe Vestager rejoint le conseil d’administration de la biotech danoise AER",
-          "analyse": "Margrethe Vestager rejoint le conseil d’administration de la biotech danoise AERBIO",
-          "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
-          "url": "https://www.frenchweb.fr/breaking-news/margrethe-vestager-rejoint-le-conseil-d-administration-de-la-biotech-danoise-aerbio/e070faba-fd90-441c-9980-186be3c2d005?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Médias et IA : que voulons-nous construire pour nos publics?",
-          "analyse": "L'enjeu n'est pas de lancer un projet IA de plus, il est de choisir les expériences, les offres et les capacités qui permettront aux médias de développer leurs activités et d'en financer la pérennité.",
+          "titre": "Jusqu'à 110 000 euros par an : voici trois métiers très recherchés, le premier d",
+          "analyse": "Alors que le chômage progresse en France, certaines professions sont encore particulièrement demandées sur le marché du travail.",
           "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/publishers/1560597-medias-et-ia-que-voulons-nous-construire-pour-nos-publics/",
+          "url": "https://www.journaldunet.com/management/salaire-cadres/1560693-rv1-metiers-les-plus-recherches/",
           "niveau": "moyen"
         },
         {
-          "titre": "Google Ads : quand l'intelligence artificielle optimise le mauvais objectif",
-          "analyse": "Les conversions augmentent, mais les ventes reculent. Et si Google Ads optimisait parfaitement le mauvais objectif ?",
+          "titre": "Management toxique : plus besoin d'être visé personnellement pour être indemnisé",
+          "analyse": "Votre manager rend la vie impossible à toute votre équipe ? Bonne nouvelle : la justice reconnaît désormais que vous pouvez être victime de harcèlement moral, même si vous n'êtes pas personnellement visé par ces méthodes toxiques.",
           "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/adtech/1560681-google-ads-quand-l-intelligence-artificielle-optimise-le-mauvais-objectif/",
+          "url": "https://www.journaldunet.com/management/ressources-humaines/1559197-harcelement-moral-collectif/",
           "niveau": "moyen"
         },
         {
-          "titre": "IA de transcription et comptes rendus de réunion : les 3 angles morts que les DP",
-          "analyse": "Souveraineté-washing, mythe du PV en 30 secondes et bots de visio face à l'AI Act : trois angles morts des IA de transcription révélés par un benchmark ouvert de 20 systèmes en français.",
+          "titre": "Siimply.cloud, le cloud français qui protège les fichiers des TPE du Cloud Act",
+          "analyse": "Beaucoup de petites entreprises ignorent où sont stockés leurs fichiers. Siimply leur propose un cloud français, simple à prendre en main, sans engagement et avec -10% de remise pendant 12 mois.",
           "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/intelligence-artificielle/1560669-ia-de-transcription-et-comptes-rendus-de-reunion-les-3-angles-morts-que-les-dpo-et-directions-decouvrent-trop-tard/",
+          "url": "https://www.journaldunet.com/cloud/1560891-siimply-cloud-le-cloud-francais-qui-protege-les-fichiers-des-tpe-du-cloud-act/",
           "niveau": "moyen"
         },
         {
-          "titre": "Ce petit point vert sur votre téléphone peut révéler qu'une application utilise ",
-          "analyse": "C'est un indicateur qui peut presque passer inaperçu tant il est petit. Mais lorsqu'il s'active mieux vaut comprendre pourquoi.",
+          "titre": "Voiture neuve ou d'occasion : le calcul que doivent faire indépendants et TPE",
+          "analyse": "Vous lancez votre activité et vous devez choisir un véhicule ? Entre le neuf qui fait rêver, mais qui est trop coûteux et la vente d'occasion sur laquelle vous vous méfiez, que choisir ?",
           "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/magazine/1560689-cd1-point-vert-telephone/",
+          "url": "https://www.journaldunet.com/management/direction-generale/1560737-voiture-neuve-ou-d-occasion-le-calcul-que-doivent-faire-independants-et-tpe/",
           "niveau": "moyen"
         },
         {
-          "titre": "C’est prouvé, les liens externes réduisent la visibilité de vos publications sur",
-          "analyse": "Si vous avez l&#8217;habitude d&#8217;intégrer des liens externes dans vos publications LinkedIn, une récente étude menée par Buffer pourrait vous inciter à revoir votre stratégie. Des liens externes qui réduisent la portée des posts LinkedIn Une étude réalisée par Buffer s&#8217;est intéressée à la",
+          "titre": "Face aux cyberattaques IA, Cloudflare enregistre une hausse de 3 000 % des deman",
+          "analyse": "Dans sa dernière publication, Cloudflare dévoile une hausse spectaculaire de 3 000 % des demandes d&#8217;intervention liées à des incidents de sécurité depuis le début de décembre, dans un contexte de multiplication des cyberattaques reposant sur l&#8217;IA. Une explosion des demandes d&#8217;inter",
           "source": "Siècle Digital",
-          "url": "https://siecledigital.fr/2026/12/22/cest-prouve-les-liens-externes-reduisent-la-visibilite-de-vos-publications-sur-linkedin/",
+          "url": "https://siecledigital.fr/2026/12/24/face-aux-cyberattaques-ia-cloudflare-enregistre-une-hausse-de-3-000-des-demandes-dassistance-en-decembre/",
           "niveau": "moyen"
         },
         {
-          "titre": "Google reconnaît les effets néfastes de l’IA sur le trafic des sites web puis se",
-          "analyse": "Certains professionnels ont tendance à dire qu&#8217;il ne faut pas toujours écouter Google, car ses directives ne sont pas forcément les bonnes. Cela semble se confirmer avec cette nouvelle actualité concernant la recherche IA. Dans un article, supprimé depuis du blog de Google Cloud, deux employés",
+          "titre": "Meta aurait participé à la plus grande opération de piratage de livres de l’hist",
+          "analyse": "Meta n&#8217;aurait pas seulement téléchargé des millions de livres pour entraîner ses modèles d&#8217;IA, mais aurait aussi participé à ce que les plaignants présentent comme la plus grande opération de partage non autorisé d&#8217;œuvres protégées par le droit d&#8217;auteur de l&#8217;histoire de",
           "source": "Siècle Digital",
-          "url": "https://siecledigital.fr/2026/12/22/google-reconnait-les-effets-nefastes-de-lia-sur-le-trafic-des-sites-web-puis-se-retracte/",
+          "url": "https://siecledigital.fr/2026/12/24/meta-aurait-participe-a-la-plus-grande-operation-de-piratage-de-livres-de-lhistoire-des-etats-unis/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "ChatGPT sait désormais générer des bruitages, des musiques et des voix à partir ",
+          "analyse": "OpenAI vient de dévoiler une nouvelle fonctionnalité pour ChatGPT. Il peut désormais générer des bruitages, des musiques instrumentales et même des voix synthétiques à partir d&#8217;un simple texte. Une nouvelle fonctionnalité disponible sur ChatGPT Si OpenAI pourra bientôt vous permettre de pilote",
+          "source": "Siècle Digital",
+          "url": "https://siecledigital.fr/2026/12/24/chatgpt-sait-desormais-generer-des-bruitages-des-musiques-et-des-voix-a-partir-dun-simple-texte/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "La fin du SaaS annoncée avec l’IA ? Ce célèbre investisseur de la tech n’y croit",
+          "analyse": "Alors que le développement de l&#8217;intelligence artificielle fait craindre la disparition du SaaS, le célèbre investisseur de la tech Ashton Kutcher avance plusieurs arguments qui pourraient expliquer pourquoi les éditeurs de logiciels ont encore de beaux jours devant eux. Les entreprises pourrai",
+          "source": "Siècle Digital",
+          "url": "https://siecledigital.fr/2026/12/24/la-fin-du-saas-annoncee-avec-lia-ce-celebre-investisseur-de-la-tech-ny-croit-pas/",
           "niveau": "moyen"
         }
       ]
