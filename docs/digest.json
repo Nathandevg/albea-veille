@@ -1,8 +1,8 @@
 {
-  "date_fr": "Tuesday 29 December 2026",
-  "compte_articles": 201,
+  "date_fr": "Wednesday 30 December 2026",
+  "compte_articles": 229,
   "compte_forts": 0,
-  "compte_moyens": 201,
+  "compte_moyens": 229,
   "synthese_jour": "Synthese IA non disponible (fallback). Consultez les articles ci-dessous.",
   "chiffres_cles": [],
   "sections": [
@@ -12,59 +12,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "EN DIRECT, Cuba : L’armée cubaine, « avec une dizaine d’avions de chasse dont on",
-          "analyse": "Deux jours après l’attaque des Etats-Unis contre une infrastructure militaire à La Havane, posez vos questions à Angeline Montoya, spécialiste de l’Amérique latine au service International du « Monde ». Elle y répondra à partir de 15 heures.",
+          "titre": "Bombardements américains à Cuba : un pouvoir cubain centralisé qui laisse peu d’",
+          "analyse": "Le régime cubain au pouvoir depuis soixante-huit ans reste organisé autour du Parti communiste de Cuba, le parti unique, et des militaires. Si Miguel Diaz-Canel, désigné par Raul Castro, occupe le poste de président jusqu’en 2028, les noms de plusieurs membres de la famille Castro circulent pour sa ",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-le-dialogue-entre-la-russie-et-les-etats-unis-se-poursuivra-malgre-l-attaque-a-la-havane-dit-le-porte-parole-du-kremlin_6826037_3210.html",
+          "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-un-pouvoir-cubain-centralise-qui-laisse-peu-d-espace-a-l-emergence-d-une-figure-de-transition_6826600_3210.html",
           "niveau": "moyen"
         },
         {
-          "titre": "En Chine, l’effondrement du marché automobile déroute les experts",
-          "analyse": "Les ventes de véhicules sont au point mort dans le pays, notamment en raison de l’atonie de la consommation. Les constructeurs chinois misent tout sur les exportations qui, elles, explosent.",
+          "titre": "Le difficile retour sur terre des licornes de la tech française",
+          "analyse": "La fin de l’argent facile a rebattu les cartes de la French Tech. Certaines « pépites » pourraient ne plus valoir qu’une fraction de leur valorisation passée.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/29/en-chine-l-effondrement-du-marche-automobile-deroute-les-experts_6826257_3234.html",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/30/dans-la-tech-le-difficile-retour-sur-terre-des-licornes-francaises_6826555_3234.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d’une erreur de ",
-          "analyse": "Neuf jours après sa libération sous bracelet électronique à la suite d’une erreur de procédure, ce quadragénaire originaire de la Seine-Saint-Denis, soupçonné d’être l’un des plus importants trafiquants de drogue de France, a disparu.",
+          "titre": "EN DIRECT, guerre en Ukraine : un premier échange de 350 prisonniers de guerre r",
+          "analyse": "Trois cent cinquante prisonniers de guerre russes « ont été rapatriés » d’Ukraine et « se trouvent actuellement » en Biélorussie, a annoncé le ministère de la défense russe, ce qu’a confirmé le président ukrainien, Volodymyr Zelensky. La Russie et l’Ukraine doivent échanger chacune 700 prisonniers d",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html",
+          "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-premier-echange-de-350-prisonniers-de-guerre-russes-et-ukrainiens-a-eu-lieu-en-bielorrusie-selon-moscou_6825724_3210.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Comment la Russie a envoyé des femmes détenues au front : « Même en prison, nous",
-          "analyse": "Le média russe indépendant « Viorstka » révèle que, dès 2024, l’armée russe a expérimenté un programme de recrutement de femmes dans les colonies pénitentiaires. Envoyées près de la première ligne de combat, ces ex-prisonnières sont confrontées aux violences sexuelles, aux menaces de mort et à l’imp",
+          "titre": "Après « une vague de cyberattaques d’une intensité sans précédent », le gouverne",
+          "analyse": "Le premier ministre, Sébastien Lecornu, a demandé à l’Agence nationale de la sécurité des systèmes d’information de « renforcer ses capacités d’intervention auprès des ministères » et fixera, dès janvier, « à chaque ministre ses priorités en matière de cybersécurité ».",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/29/meme-en-prison-nous-avions-plus-de-droits-qu-ici-comment-la-russie-a-envoye-des-detenues-au-front_6826220_3210.html",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Adji Sarr, poussée à fuir le Sénégal après avoir accusé Ousmane Sonko de viol, p",
-          "analyse": "Après un procès en 2023 contre l’homme politique Ousmane Sonko, alors condamné pour « corruption de la jeunesse », Adji Sarr, menacée de mort, est contrainte de s’exiler dans l’urgence. Depuis la Suisse, elle revient sur son exfiltration du pays et sa bataille pour que son affaire soit rejugée.",
+          "titre": "Les bandes dessinées et mangas préférés des lecteurs du « Monde » en 2026",
+          "analyse": "« Terre ou Lune », de Jade Khoo, « L’Insensé », de Manu Larcenet, « Le Clan de Walden », de Catherine Meurisse… Voici les œuvres qui vous ont le plus marqués cette année.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/29/adji-sarr-poussee-a-fuir-le-senegal-apres-avoir-accuse-ousmane-sonko-de-viol-poursuit-son-combat-en-exil-les-juges-m-ont-sacrifiee-pour-que-la-paix-revienne_6826260_3212.html",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/30/les-bandes-dessinees-et-mangas-preferes-des-lecteurs-du-monde-en-2026_6826586_4355770.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Dix bons vins à offrir (ou s’offrir) pour les repas de fêtes",
-          "analyse": "Chef, sommeliers, cavistes… Dix professionnels du vin et de la restauration ouvrent leur bouteille préférée, et en parlent avec passion. De très jolies cuvées en rouge, blanc ou bulle, allant de 17,60 euros à 230 euros.",
+          "titre": "« Quand il voit les hôpitaux, il s’agite, il y a passé trop de temps » : Handico",
+          "analyse": "Expérimentées depuis 2015 dans près de 60 départements, ces consultations spécialisées dans le handicap devraient être généralisées progressivement à partir de 2027. Au centre hospitalier de Ville-Evrard, le dispositif Handiconsult permet aux patients d’avoir à leurs côtés une équipe médicale attent",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/m-styles/article/2026/12/29/dix-bons-vins-a-offrir-ou-s-offrir-pour-les-repas-de-fetes_6826155_4497319.html",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/30/quand-il-voit-les-hopitaux-il-s-agite-il-y-a-passe-trop-de-temps-handiconsult-une-solution-quand-le-handicap-entrave-le-parcours-de-soins_6826584_3224.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires pr",
-          "analyse": "Plus de la moitié des dossiers de surendettement sont déposés par des femmes. Ce déséquilibre est le reflet de situations familiales et professionnelles plus précaires.",
+          "titre": "Luca de Meo filmé en traitant certains clients de Kering de « vaches » à lait et",
+          "analyse": "Dans une vidéo d’une réunion interne publiée sur Instagram par un ancien responsable du groupe, le dirigeant italien compare des clients importants du groupe de luxe à des « vaches » à lait et les qualifie de « fous ».",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html",
           "niveau": "moyen"
         },
         {
-          "titre": "Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la m",
-          "analyse": "Pour des raisons encore inconnues, la jeune fille avait quitté la maison familiale située à Beauzemont, un village proche de Nancy, à 2 h 50 dans la nuit du 23 au 24 décembre, comme l’atteste une caméra de surveillance d’un voisin.",
+          "titre": "Alain Jérôme, présentateur emblématique des « Dossiers de l’écran », est mort",
+          "analyse": "Le journaliste, devenu une figure populaire du petit écran en animant l’émission de débat de 1967 à 1995, est mort le 29 décembre, à l’âge de 90 ans.",
           "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/29/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-de-l-adolescente-annonce-le-parquet-de-nancy_6826263_3224.html",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/alain-jerome-presentateur-emblematique-des-dossiers-de-l-ecran-est-mort_6826583_3382.html",
           "niveau": "moyen"
         }
       ]
@@ -75,10 +75,52 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "AI is making recruiters return to old talent-hunting ways",
-          "analyse": "Bot-generated CVs are eroding the value of digital applications",
+          "titre": "In praise of pessimistic newspapers",
+          "analyse": "Why do the media report more bad news than good?",
           "source": "Finance & economics",
-          "url": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Which stock markets did best in 2026?",
+          "analyse": "Eastern European bourses were at the head of the field",
+          "source": "Finance & economics",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "China’s modest tax reform reveals a worrying lack of fiscal courage",
+          "analyse": "Local governments need a new source of revenue",
+          "source": "Finance & economics",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "On the hunt for AI in productivity statistics",
+          "analyse": "Evidence is elusive, even in places that ought to be leading indicators",
+          "source": "Finance & economics",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/on-the-hunt-for-ai-in-productivity-statistics",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Big tobacco’s last big deal",
+          "analyse": "Japan Tobacco and Altria bid for Imperial Brands",
+          "source": "Business",
+          "url": "https://www.economist.com/business/2026/12/30/big-tobaccos-last-big-deal",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Surging electricity investment is transforming life in the global south",
+          "analyse": "Its power systems are developing very differently from those of the rich world",
+          "source": "Business",
+          "url": "https://www.economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "The chip war has entered a dangerous new phase",
+          "analyse": "America’s latest round of export controls is the toughest yet",
+          "source": "Business",
+          "url": "https://www.economist.com/business/2026/12/29/the-chip-war-has-entered-a-dangerous-new-phase",
           "niveau": "moyen"
         },
         {
@@ -86,48 +128,6 @@
           "analyse": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
           "source": "MarketWatch.com - Top Stories",
           "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "It pays to book your spring-break flight now — yes, during the holidays — if you",
-          "analyse": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
-          "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "My brother kindly took in our father — but now he’s evicting my sisters from our",
-          "analyse": "“He has given them until March 2027 to move out.”",
-          "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Here are the amounts you need to save — by income level — in 2027 if you want to",
-          "analyse": "The path starts with saving so much that it “hurts,” says one financial guru who retired at 34.",
-          "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "My late brother left 70% of his estate to his favorite charities. How can I undo",
-          "analyse": "“Both of my brothers have struggled with mental illness throughout their lives.”",
-          "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "These are the surprising, affordable places with strong job markets that young f",
-          "analyse": "Go West? Maybe. Go to a military town? Think about it.",
-          "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Gold could bottom well before the Fed stops raising rates — if it hasn’t already",
-          "analyse": "The November low of $3,426 an ounce for gold is “the most important technical reference point” in determining whether gold has already bottomed.",
-          "source": "MarketWatch.com - Top Stories",
-          "url": "https://www.marketwatch.com/story/gold-could-bottom-well-before-the-fed-stops-raising-rates-if-it-hasnt-already-b78d6126?mod=mw_rss_topstories",
           "niveau": "moyen"
         }
       ]
@@ -138,59 +138,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Praemia Healthcare cède les murs d’un hôpital privé pour 95 M€",
-          "analyse": "Pourquoi Praemia Healthcare cède-t-elle les murs de la Polyclinique de Limoges ? Comprendre les enjeux du rachat et la destination du produit de la vente.",
+          "titre": "SCPI Remake Kross : 11,8 M€ investis dans trois nouveaux actifs",
+          "analyse": "La SCPI Remake Kross investit 11,8 M€ dans trois actifs commerciaux et d’éducation en Italie et au Royaume-Uni.",
           "source": "MeilleureSCPI.com",
-          "url": "https://www.meilleurescpi.com/actualites/praemia-healthcare-cede-les-murs-d-un-hopital-prive-pour-95-meur/",
+          "url": "https://www.meilleurescpi.com/actualites/scpi-remake-kross-11-8-meur-investis-dans-trois-nouveaux-actifs/",
           "niveau": "moyen"
         },
         {
-          "titre": "La SCPI Iroko Atlas investit 18,5 M€ dans un retail park au Luxembourg",
-          "analyse": "La SCPI Iroko Atlas acquiert son premier actif au Luxembourg, un retail park de 6 906 m² affichant un rendement acte en main de 7,83 %.",
-          "source": "MeilleureSCPI.com",
-          "url": "https://www.meilleurescpi.com/actualites/la-scpi-iroko-atlas-investit-18-5-meur-dans-un-retail-park-au-luxembourg/",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Mandataires immobiliers : Vous avez dépassé le plafond de la micro-entreprise, v",
-          "analyse": "Vous avez réalisé une belle année et vos commissions dépassent le plafond de la micro-entreprise ? Pas de panique : vous n’êtes pas forcément obligé de changer de régime au 1er janvier.\nCet article Mandataires immobiliers : Vous avez dépassé le plafond de la micro-entreprise, voici ce qui vous atten",
+          "titre": "Crédit immobilier : Les taux atteignent désormais 4 % sur 25 ans selon le courti",
+          "analyse": "Emprunter coûte de plus en plus cher. En 2027, les acheteurs pourraient toutefois retrouver une marge de négociation sur les prix des logements.\nCet article Crédit immobilier : Les taux atteignent désormais 4 % sur 25 ans selon le courtier CAFPI est apparu en premier sur MySweetImmo.",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/29/mandataire-immobilier-plafond-micro-entreprise-2027/",
+          "url": "https://www.mysweetimmo.com/2026/12/30/taux-credit-immobilier-janvier-2027/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier de bureaux : « C’est le bon moment pour renégocier son bail », Matthi",
-          "analyse": "À Paris, 1,5 million de m² de bureaux classiques sont disponibles. Au micro d’Ariane Artinian, Matthieu Lalou (Spliit) explique ce que les entreprises peuvent négocier et comment les propriétaires peuvent limiter la vacance.\nCet article Immobilier de bureaux : « C’est le bon moment pour renégocier s",
+          "titre": "Comment éviter les surcoûts d’une rénovation électrique",
+          "analyse": "Devis, choix des fournitures, planning et aides financières : les bons réflexes pour maîtriser le budget de votre rénovation électrique.\nCet article Comment éviter les surcoûts d’une rénovation électrique est apparu en premier sur MySweetImmo.",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/29/bureaux-paris-flexibles-renegocier-bail-matthieu-lalou-spliit/",
+          "url": "https://www.mysweetimmo.com/2026/12/30/renovation-electrique-eviter-surcouts/",
           "niveau": "moyen"
         },
         {
-          "titre": "Impôts : Faut-il encore verser de l’argent sur son PER avant le 31 décembre ?",
-          "analyse": "Vous êtes imposé dans la tranche à 30 % ? En versant 3 000 euros sur votre plan d’épargne retraite avant le 31 décembre, vous pourriez économiser 900 euros d’impôt. Mais est-ce vraiment le bon calcul ?\nCet article Impôts : Faut-il encore verser de l’argent sur son PER avant le 31 décembre ? est appa",
+          "titre": "Immobilier neuf : Les chantiers de maisons individuelles rebondissent de 8,5 % e",
+          "analyse": "Les mises en chantier de logements repartent à la hausse en novembre, portées par les maisons individuelles. Les autorisations de construire peinent toujours à décoller.\nCet article Immobilier neuf : Les chantiers de maisons individuelles rebondissent de 8,5 % en novembre est apparu en premier sur M",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/29/impots-per-versement-31-decembre-2026/",
+          "url": "https://www.mysweetimmo.com/2026/12/30/immobilier-neuf-construction-logements-novembre-2026/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier à Grenoble : Les plafonds de loyers changent au 1er janvier",
-          "analyse": "408 euros pour un studio de 20 m², 876 euros pour un trois-pièces meublé : découvrez comment calculer votre plafond de loyer en 2027 dans la métropole grenobloise.\nCet article Immobilier à Grenoble : Les plafonds de loyers changent au 1er janvier est apparu en premier sur MySweetImmo.",
+          "titre": "Agents immobiliers : Et si vos vœux de bonne année vous rapportaient de nouveaux",
+          "analyse": "Les vœux de bonne année sont une belle occasion de renouer avec vos anciens clients et de décrocher de nouveaux mandats. Mais attention aux règles de prospection !\nCet article Agents immobiliers : Et si vos vœux de bonne année vous rapportaient de nouveaux mandats ? est apparu en premier sur MySweet",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/29/grenoble-encadrement-loyers-2027/",
+          "url": "https://www.mysweetimmo.com/2026/12/30/agents-immobiliers-voeux-2027-relancer-anciens-clients-prospection/",
           "niveau": "moyen"
         },
         {
-          "titre": "Immobilier neuf : Sogeprom nomme Luc Giannini et Ouissam Mokaddem à sa direction",
-          "analyse": "Deux départs à la retraite, deux nominations : Sogeprom renouvelle sa direction générale avec Luc Giannini pour les régions et Ouissam Mokaddem pour l’Île-de-France.\nCet article Immobilier neuf : Sogeprom nomme Luc Giannini et Ouissam Mokaddem à sa direction générale est apparu en premier sur MySwee",
+          "titre": "Immobilier locatif : Une nouvelle obligation fiscale pour les propriétaires bail",
+          "analyse": "Les propriétaires devront déclarer chaque année le montant de leurs loyers au fisc. Qui est concerné, quel montant indiquer et quelle échéance respecter ?\nCet article Immobilier locatif : Une nouvelle obligation fiscale pour les propriétaires bailleurs dès 2027 est apparu en premier sur MySweetImmo.",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/29/sogeprom-nominations-luc-giannini-ouissam-mokaddem/",
+          "url": "https://www.mysweetimmo.com/2026/12/30/immobilier-locatif-declaration-loyers-impots-2027/",
           "niveau": "moyen"
         },
         {
-          "titre": "Achat immobilier : Emménager avant d’obtenir son crédit et acheter à un prix fix",
-          "analyse": "Votre dossier est temporairement bloqué par la banque ? Le leasing immobilier donne du temps pour financer l’achat, mais l’opération a un coût.\nCet article Achat immobilier : Emménager avant d’obtenir son crédit et acheter à un prix fixé d’avance est apparu en premier sur MySweetImmo.",
+          "titre": "Passoire thermique : Comment boucler son plan de financement entre aides publiqu",
+          "analyse": "Rénover un logement mal isolé représente un investissement important. Heureusement, plusieurs aides publiques existent pour alléger la facture des propriétaires.\nCet article Passoire thermique : Comment boucler son plan de financement entre aides publiques et prêt dédié ? est apparu en premier sur M",
           "source": "MySweetImmo",
-          "url": "https://www.mysweetimmo.com/2026/12/29/leasing-immobilier-prix-achat-fixe-credit-lifento-hestia/",
+          "url": "https://www.mysweetimmo.com/2026/12/30/passoire-thermique-financer-renovation-energetique/",
+          "niveau": "moyen"
+        },
+        {
+          "titre": "Professionnels de l’immobilier : Les 5 leçons de 2026 pour aborder 2027",
+          "analyse": "Marché ralenti, négociations plus serrées, pouvoir d’achat en recul… Quels enseignements tirer de 2026 pour développer son activité immobilière, gagner des parts de marché et mieux accompagner ses clients en 2027 ?\nCet article Professionnels de l’immobilier : Les 5 leçons de 2026 pour aborder 2027 e",
+          "source": "MySweetImmo",
+          "url": "https://www.mysweetimmo.com/2026/12/29/bilan-immobilier-2026-perspectives-2027/",
           "niveau": "moyen"
         }
       ]
@@ -201,59 +201,59 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Cyberattaque ayant visé la Grande Loge de France : une enquête ouverte",
-          "analyse": "La section cybercriminalité du parquet de Paris a ouvert mardi une enquête à la suite de la revendication par le pirate informatique \"LunarisSec\" de données issues de la plateforme de la...",
+          "titre": "Paracétamol \"Made in France\" : du \"marketing politique\", selon un futur producte",
+          "analyse": "L&#039;annonce par le gouvernement d&#039;un paracétamol \"Made in France\" dès 2027 est une \"bonne nouvelle pour l&#039;activité\", mais cette relocalisation partielle relève \"du marketing politique\", a...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/cyberattaque-ayant-vise-la-grande-loge-de-france-une-enquete-ouverte-145754",
+          "url": "https://www.notretemps.com/depeches/paracetamol-made-in-france-du-marketing-politique-selon-un-futur-producteur-toulousain-145789",
           "niveau": "moyen"
         },
         {
-          "titre": "Libéré après une erreur de juges, un important narcotrafiquant en fuite",
-          "analyse": "Mouez Kattoursi, une figure du narcotrafic français, est recherché pour avoir violé son contrôle judiciaire et pris la fuite quelques jours après sa remise en liberté consécutive à une erreur de magis...",
+          "titre": "Le site de l'Assemblée nationale débranché après une cyberattaque",
+          "analyse": "Le site internet de l&#039;Assemblée nationale a été victime d&#039;une cyberattaque dans la nuit de mardi à mercredi et n&#039;était plus accessible mercredi matin, a constaté un journaliste de l&#039;AFP....",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/libere-apres-une-erreur-de-juges-un-important-narcotrafiquant-en-fuite-145746",
+          "url": "https://www.notretemps.com/depeches/le-site-de-l-assemblee-nationale-debranche-apres-une-cyberattaque-145785",
           "niveau": "moyen"
         },
         {
-          "titre": "Disparition de Mathis Jouanneau : le père sera jugé pour meurtre",
-          "analyse": "La cour d&#039;appel de Caen a confirmé mardi le renvoi du père de Mathis Jouanneau, un garçon de 8 ans disparu depuis 2011, pour un nouveau procès aux assises, cette fois-ci pour le meurtre de son fils, a...",
+          "titre": "Logement : la construction neuve progresse mollement en novembre",
+          "analyse": "Les ouvertures de chantiers de logements ont progressé de 1,5 % en novembre par rapport à octobre, tandis que le nombre de permis de construire est resté quasi stable, selon des données...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/disparition-de-mathis-jouanneau-le-pere-sera-juge-pour-meurtre-145745",
+          "url": "https://www.notretemps.com/depeches/logement-la-construction-neuve-progresse-mollement-en-novembre-145779",
           "niveau": "moyen"
         },
         {
-          "titre": "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse restent gelés ",
-          "analyse": "Les tarifs des trains Intercités Paris-Clermont-Ferrand et Paris-Orléans-Limoges-Toulouse (POLT) resteront gelés en 2027, pour la deuxième année consécutive, a indiqué le ministre des Tr...",
+          "titre": "Les cinémas français ont enregistré la meilleure fréquentation depuis le Covid e",
+          "analyse": "Avec près de 190 millions de spectateurs en 2026, les cinémas français ont enregistré leur meilleure année depuis le Covid, en rebond de 19% par rapport à l&#039;année dernière, selon les chiffres communiq...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-restent-geles-en-2027-145744",
+          "url": "https://www.notretemps.com/depeches/les-cinemas-francais-ont-enregistre-la-meilleure-frequentation-depuis-le-covid-en-2026-145778",
           "niveau": "moyen"
         },
         {
-          "titre": "Les missions du référent handicap en entreprise précisées par décret",
-          "analyse": "Tout employeur devra adresser au référent handicap en entreprise une lettre de mission précisant ses attributions et les moyens qui lui sont alloués pour faciliter l&#039;insertion profession...",
+          "titre": "À 102 ans, le dernier survivant des SAS veut encore \"sauter tout seul\" en parach",
+          "analyse": "Il est le dernier survivant des troupes de parachutistes SAS : Achille Muller, vétéran de la Seconde Guerre mondiale, de l&#039;Indochine et de l&#039;Algérie, fête vendredi ses 102 ans, avec la ferme intention...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/les-missions-du-referent-handicap-en-entreprise-precisees-par-decret-145743",
+          "url": "https://www.notretemps.com/depeches/a-102-ans-le-dernier-survivant-des-sas-veut-encore-sauter-tout-seul-en-parachute-145776",
           "niveau": "moyen"
         },
         {
-          "titre": "Macron, dans le \"déni\" sur l'après-Elysée, caressant l'espoir d'un retour",
-          "analyse": "\"J&#039;espère bien qu&#039;on a un futur, et la France et moi.\" Emmanuel Macron n&#039;en fait plus mystère, il n&#039;exclut pas de tenter un retour à l&#039;Elysée à l&#039;avenir. Mais que fera-t-il dans l&#039;immédiat, quand il q...",
+          "titre": "Le site de l'Assemblée nationale débranché après une cyberattaque",
+          "analyse": "Le site internet de l&#039;Assemblée nationale a été victime d&#039;une cyberattaque dans la nuit de mardi à mercredi et n&#039;était plus accessible mercredi matin, a constaté un journaliste de l&#039;AFP.Pendant plusie...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/macron-dans-le-deni-sur-l-apres-elysee-caressant-l-espoir-d-un-retour-145741",
+          "url": "https://www.notretemps.com/depeches/le-site-de-l-assemblee-nationale-debranche-apres-une-cyberattaque-145775",
           "niveau": "moyen"
         },
         {
-          "titre": "Animaux sauvages, coraux, ivoire : des trafics en expansion, selon les douanes f",
-          "analyse": "Animaux sauvages, plantes, ivoire, coraux sont au coeur de trafics en expansion, indiquent mardi les douanes françaises, qui ont \"intensifié les contrôles\" pour \"démanteler\" les réseaux.Quelque 139 pa...",
+          "titre": "Le site de l'Assemblée nationale débranché après une cyberattaque",
+          "analyse": "Le site internet de l&#039;Assemblée nationale a été victime d&#039;une cyberattaque dans la nuit de mardi à mercredi et n&#039;était plus accessible mercredi matin, a constaté un journaliste de l&#039;AFP....",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/depeches/animaux-sauvages-coraux-ivoire-des-trafics-en-expansion-selon-les-douanes-francaises-145739",
+          "url": "https://www.notretemps.com/depeches/le-site-de-l-assemblee-nationale-debranche-apres-une-cyberattaque-145774",
           "niveau": "moyen"
         },
         {
-          "titre": "Agirc-Arrco: votre espace personnel est inaccessible depuis le 20 décembre, quel",
-          "analyse": "L&#039;Agirc-Arrco procède à une opération de maintenance de son site internet depuis le 20 décembre pour renforcer la sécurité de ses services. Les assurés ne peuvent pas accéder à leur espace personnel.",
+          "titre": "Le site de l'Assemblée nationale inaccessible après une cyberattaque",
+          "analyse": "Le site internet de l&#039;Assemblée nationale a été modifié et rendu inaccessible après une cyberattaque, a constaté mercredi matin un journaliste de l&#039;AFP.\n            Le site affiche désor...",
           "source": "notretemps.com",
-          "url": "https://www.notretemps.com/retraite/ma-pension/agirc-arrco-votre-espace-personnel-est-inaccessible-depuis-le-20-decembre-quel-impact-sur-le-versement-des-pensions-de-janvier-145719",
+          "url": "https://www.notretemps.com/depeches/le-site-de-l-assemblee-nationale-inaccessible-apres-une-cyberattaque-145773",
           "niveau": "moyen"
         }
       ]
@@ -264,24 +264,24 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "La sobriété n’est plus taboue - 2026 vue par la rédaction",
-          "analyse": "L’année 2026 aura été marquée par d’importants chocs géopolitiques, venus renforcer nos vulnérabilités. Blocage du détroit d'Ormuz, pénuries, flambée des prix, tensions commerciales... Pour y faire face, les Etats, et en particulier l’Union européenne, ont placé la souveraineté au cœur de leurs poli",
+          "titre": "Le règlement européen contre la déforestation entre en vigueur, une première mon",
+          "analyse": "Après deux reports et plusieurs allègements, le règlement européen contre la déforestation (RDUE ou EUDR en anglais) entre en vigueur ce mercredi 30 décembre. Cette loi inédite interdit la commercialisation en Europe de produits comme l'huile de palme, le cacao, le café, le soja ou le bois lorsqu'il",
           "source": "Novethic",
-          "url": "https://www.novethic.fr/environnement/climat/la-sobriete-nest-plus-taboue-2026-vue-par-la-redaction",
+          "url": "https://www.novethic.fr/environnement/biodiversite/le-reglement-europeen-contre-la-deforestation-entre-en-vigueur-une-premiere-mondiale",
           "niveau": "moyen"
         },
         {
-          "titre": "En 2026, les dix plus grandes catastrophes climatiques ont coûté 136 milliards d",
-          "analyse": "Tous les ans, le climat bat de nouveaux records. Record de température en Europe, record de température des eaux de surface des océans… mais aussi, record en termes de coût des catastrophes climatiques dans le monde. Les dix événements climatiques les plus coûteux de l’année au niveau mondial ont ai",
+          "titre": "L'heure de l'adaptation a sonné - 2026 vue par la rédaction",
+          "analyse": "Plus une conférence de presse, plus une interview d’investisseur où l’été 2026 n’est pas mentionné. L’enchaînement d’événements climatiques extrêmes, provoqués par des températures anormalement élevées qui se sont installées dans la durée, a fait prendre conscience de l’impréparation de l’économie a",
           "source": "Novethic",
-          "url": "https://www.novethic.fr/environnement/climat/2026-dix-grandes-catastrophes-climatiques-coute-136-milliardsdollars",
+          "url": "https://www.novethic.fr/finance-durable/finance-verte/annee-ou-adaptation-finit-imposer-2026-vue-par-redaction",
           "niveau": "moyen"
         },
         {
-          "titre": "L’utilisation d’EnR dans l’UE toujours en deçà des objectifs",
-          "analyse": "Au troisième trimestre de 2026, les centrales EnR ont produit 50,7% de toute l’électricité générée dans l’UE, une hausse de\nL’article L&rsquo;utilisation d&rsquo;EnR dans l&rsquo;UE toujours en deçà des objectifs est apparu en premier sur GreenUnivers.",
+          "titre": "EDF Power Solutions va fournir 75 MW « à la demande » en Afrique du Sud",
+          "analyse": "EDF Power Solutions annonce la mise en service d’un important projet renouvelable hybride en Afrique du Sud, en partenariat\nL’article EDF Power Solutions va fournir 75 MW « à la demande » en Afrique du Sud est apparu en premier sur GreenUnivers.",
           "source": "GreenUnivers",
-          "url": "https://www.greenunivers.com/2026/12/lutilisation-denr-dans-lue-toujours-en-deca-des-objectifs-442721/",
+          "url": "https://www.greenunivers.com/2026/12/edf-power-solutions-va-fournir-75-mw-a-la-demande-en-afrique-du-sud-442745/",
           "niveau": "moyen"
         }
       ]
@@ -292,59 +292,17 @@
       "niveau_global": "moyen",
       "items": [
         {
-          "titre": "Immobilier : quand les statistiques des annonces contredisent les convictions de",
-          "analyse": "Les statistiques des annonces immobilières révèlent parfois un décalage entre les convictions des vendeurs et les attentes réelles du marché. Encore faut-il savoir les interpréter.",
+          "titre": "Vos messages WhatsApp peuvent apparaître sur l'appareil d'un inconnu : voici com",
+          "analyse": "Et si un inconnu lisait vos messages WhatsApp en temps réel sans que vous en soyez au courant ? Le GhostPairing permet à des cybercriminels de s'immiscer silencieusement dans votre vie privée.",
           "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/economie/immobilier/1561013-immobilier-quand-les-statistiques-des-annonces-contredisent-les-convictions-des-vendeurs/",
+          "url": "https://www.journaldunet.com/magazine/1560717-cd1-whatsapp-inconnu/",
           "niveau": "moyen"
         },
         {
-          "titre": "On est à combien de \"pipe\" ? : le mot que personne ne vous explique en arrivant ",
-          "analyse": "Pipe, pipe gen, available pipe : en marketing B2B, le même mot cache des réalités différentes. Petit lexique pour comprendre, et pour que sales et marketing parlent enfin de la même chose.",
+          "titre": "\"Coucou maman, c'est moi\" : Ce SMS de 5 mots peut vous coûter des milliers d'eur",
+          "analyse": "Des escrocs utilisent le nom de vos enfants pour soutirer de l'argent. Cette escroquerie revient par vagues depuis plusieurs mois.",
           "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/martech/1560897-on-est-a-combien-de-pipe-le-mot-que-personne-ne-vous-explique-en-arrivant-dans-le-marketing-b2b/",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Ce parcours est le plus long que l'on puisse parcourir à pied en ligne droite su",
-          "analyse": "Un calcul relie théoriquement la Chine au Portugal, avant de rencontrer la mer. Mais cette ligne de 11 241 kilomètres n'est ni une route ni un itinéraire praticable.",
-          "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/magazine/1560713-plus-long-parcours-ligne-droite/",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Une prise cachée dans les voitures est à l'origine de la moitié des vols selon l",
-          "analyse": "Cinq centimètres de large pour deux de hauteur, la petite prise OBD est ciblée par les voleurs pour démarrer les voitures.",
-          "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/magazine/1560711-cd1-prise-cachee-voiture/",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Cyberattaque revendiquée : que dire avant de savoir ?",
-          "analyse": "Un groupe revendique le vol de vos données avant que vous sachiez si c'est vrai. Avec NIS2, il faut notifier vite. Comment communiquer sans démentir trop tôt ni reprendre la version de l'attaquant ?",
-          "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/cybersecurite/1561019-cyberattaque-revendiquee-que-dire-avant-de-savoir/",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Quand la police demande des données en urgence, qui vérifie que c'est bien elle ",
-          "analyse": "Une demande frauduleuse peut partir d'une véritable messagerie de police. Pour protéger la personne en danger, les plateformes doivent pouvoir joindre le bon service en quelques minutes.",
-          "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/cybersecurite/1560999-quand-la-police-demande-des-donnees-en-urgence-qui-verifie-que-c-est-bien-elle/",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Souveraineté numérique et menace quantique : le paradoxe européen",
-          "analyse": "À force de vouloir renforcer sa souveraineté numérique, l'Europe risque-t-elle de prendre du retard dans sa préparation à la menace quantique ?",
-          "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/cybersecurite/1560763-souverainete-numerique-et-menace-quantique-le-paradoxe-europeen/",
-          "niveau": "moyen"
-        },
-        {
-          "titre": "Faut-il encore savoir pirater pour devenir cybercriminel ?",
-          "analyse": "Quand l'expertise technique devient facultative pour mener à bien une cyberattaque...",
-          "source": "JDN : Derniers contenus",
-          "url": "https://www.journaldunet.com/cybersecurite/1560761-faut-il-encore-savoir-pirater-pour-devenir-cybercriminel/",
+          "url": "https://www.journaldunet.com/magazine/1560715-bp1-sms-coucou-maman/",
           "niveau": "moyen"
         }
       ]
